@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-108",
+  "bookTitle": "Libro 108",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "¿Tom, por qué no has servido esa mesa de allá todavía?",
+      "back": "Why haven't you served that table over there yet, Tom?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "No he servido la mesa 5 todavía.",
+      "back": "I haven't served table 5 yet.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "María ya ha servido la mesa 10.",
+      "back": "Maria has already served table 10.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "Luke ha sido camarero en Mando's durante tres años.",
+      "back": "Luke's been a waiter in Mando's for 3 years.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "Helen ha sido camarera en Captain Greg's durante más o menos ocho meses.",
+      "back": "Helen's been a waiter in Captain Greg's for about 8 months.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "¿Cuánto tiempo has sido camarero en el Chicken Shack?",
+      "back": "How long have you been a server in the Chicken Shack?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "He estado sirviendo mesas en el restaurante del mercado que hay calle abajo desde julio.",
+      "back": "I've been waiting tables at the market restaurant down the road since July.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "¿Cuánto tiempo has estado sirviendo mesas?",
+      "back": "How long have you been waiting tables?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "Ha estado sirviendo mesas desde enero, desde que le despidieron de la fábrica.",
+      "back": "He's been waiting tables since January, since he got fired from the factory.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "¿Has trabajado de camarero alguna vez?",
+      "back": "Have you ever worked as a bartender?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "Jack nunca trabajó como camarero, pero le gustaría.",
+      "back": "Jack's never worked as a bartender, but he'd like to.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "Nunca quiso ser camarera. Siempre ha querido servir mesas.",
+      "back": "She's never wanted to be a bartender. She's always wanted to wait tables.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "He sido ayudante de camarero durante un año. ¿Cuándo puedo servir las mesas?",
+      "back": "I've been a bus-boy for a year now. When can I wait tables?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Venga, he estado trabajando de ayudante de camarero durante mucho tiempo. Quiero ser camarero.",
+      "back": "Come on, I've been working as a bus-boy for ages. I want to be a bartender.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "¿Cuánto tiempo has sido ayudante de camarero? ¿Y por qué quieres ser camarero?",
+      "back": "How long have you been a bus-boy? And why do you want to be a waiter?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Mary, escucha. Esos aperitivos se deberían servir en un plato de plata.",
+      "back": "Now, Mary, listen. Those appetizers should be served on a silver plate.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "Los aperitivos de cangrejo se deberían servir en un plato.",
+      "back": "The crab appetizers should be served on a plate.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "Esos aperitivos se deberían servir en un plato grande de cerámica.",
+      "back": "Those appetizers should be served on a large ceramic plate.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "Las salchichas pequeñas se deberían servir en una cesta.",
+      "back": "The cocktail sausages should be served in a basket.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "El puré de patatas se debería servir en un bol blanco.",
+      "back": "The mashed potatoes should be served in a white bowl.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "El vino se debería servir en un decantador.",
+      "back": "The wine should be served in a decanter.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "Esos aperitivos se pueden repartir durante el partido.",
+      "back": "Those snacks can be served around during the game.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "Los aperitivos pequeños se pueden repartir durante el concierto.",
+      "back": "Those cocktail sausages can be served around during the concert.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "Los aperitivos se pueden repartir en cestas durante el partido.",
+      "back": "The snacks can be served around in baskets during the game.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Los entrantes se tienen que servir treinta minutos antes que el segundo plato.",
+      "back": "The starters have to be served up thirty minutes before the main courses.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "El arroz se tiene que servir en un bol grande.",
+      "back": "The rice has to be served up in a big bowl.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "Los postres se tienen que servir antes de que se haga tarde.",
+      "back": "The desserts have to be served up before it gets too late.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "Las salchichas pequeñas se tienen que servir en un plato de plata.",
+      "back": "The cocktail sausages should be served on a silver plate.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Las chucherías se pueden servir durante el partido.",
+      "back": "The snacks can be served up during the game.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "El vino se puede servir en un decantador antes de que se sirvan los postres.",
+      "back": "The wine can be served in a decanter before the desserts are served up.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "Kim, ¿puedes actuar como secretaria para esta reunión?",
+      "back": "Kim, can you serve as secretary for this meeting?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "David, ¿puedes actuar como moderador para esta reunión?",
+      "back": "David, can you serve as chairperson for this meeting?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "Michael puede actuar como supervisor mientras Kim está de vacaciones.",
+      "back": "Michael can serve as supervisor while Kim's on holidays.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "Jimmy Carter fue presidente de EE.UU. desde 1977 hasta 1981.",
+      "back": "Jimmy Carter served as president of the USA from 1977 to 1981.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "¿Quién fue presidente de España desde 1976 hasta 1981?",
+      "back": "Who served as president of Spain from 1976 to 1981?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "Suárez fue presidente desde el 76 hasta el 81.",
+      "back": "Suárez served as president from 76 to 81.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "La derrota sirvió como ejemplo para los demás.",
+      "back": "The defeat served as an example to others.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "El juicio sirvió como ejemplo para futuros casos.",
+      "back": "The court case served as an example for future cases.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "El juicio es rompedor. Servirá como ejemplo para futuros casos.",
+      "back": "The case is groundbreaking. It will serve as an example for future cases.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "¡Que esta historia sirva de recordatorio de lo peligrosas que son las motocicletas!",
+      "back": "Let this story serve as a reminder of how dangerous motorbikes are!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "¡Que sirva de recordatorio de lo importante que es la familia!",
+      "back": "Let it serve as a reminder of how important the family is.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "¡Que esta derrota sirva como recordatorio de lo terrible que es la guerra!",
+      "back": "Let this defeat serve as a reminder of how terrible war is.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "Estas reglas generales sirven de base para una planificación en el futuro.",
+      "back": "These guidelines serve as the basis for planning in the future.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "La violencia no puede servir de base para una relación saludable.",
+      "back": "Violence can't serve as the basis for a healthy relationship.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "Que estas reglas generales sirvan de base para cómo trabajamos juntos en el futuro.",
+      "back": "Let these guidelines serve as the basis for how we work together in the future.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "La nueva tecnología nos sirve para mejorar nuestra productividad.",
+      "back": "The new technology helps us to improve our productivity.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "Las nuevas reglas generales nos sirven para desarrollar planes en el futuro.",
+      "back": "The new guidelines help us to develop future plans.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "El asesoramiento nos sirve para mejorar nuestra relación.",
+      "back": "The counseling helps us to improve our relationship.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "Estas tijeras sirven para recortar formas.",
+      "back": "These scissors are for cutting out shapes.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "Esos cuchillos sirven para cortar verduras.",
+      "back": "Those knives are for cutting vegetables.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "Los ordenadores en ese aula sirven para los alumnos que no tienen ordenadores en casa.",
+      "back": "The computers in that room are for students who don't have computers at home.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "Esas tijeras no sirven para recortar formas. Sirven para cortar el pelo.",
+      "back": "Those scissors aren't for cutting out shapes. They're for cutting hair.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "Esos cuchillos no sirven para cortar verduras. Sirven para cortar el pan.",
+      "back": "Those knives aren't for cutting vegetables. They're for cutting bread.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Esos ordenadores no son para los alumnos. Son para el personal.",
+      "back": "Those computers aren't for students. They're for staff.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "¡Espera, espera! ¡Esas tijeras no sirven para cortar el pelo!",
+      "back": "Wait, wait! Those scissors aren't suitable for cutting hair!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "Esa tecnología no sirve para su negocio (de usted).",
+      "back": "That technology isn't suitable for your business.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "El software que tenemos no sirve para tu negocio.",
+      "back": "The software we have isn't suitable for your business.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "Estas reglas generales no sirven para que las usen los gerentes.",
+      "back": "These guidelines aren't meant to be used by managers.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "Esta tecnología no sirve para negocios como el tuyo.",
+      "back": "This technology isn't meant for businesses like yours.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "Esos hoteles no sirven para mochileros.",
+      "back": "Those hotels aren't meant for backpackers.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "No te preocupes, hay un excelente servicio de autobuses desde el aeropuerto hasta el centro de la ciudad. Yo te recogeré allí.",
+      "back": "Don't worry, there's an excellent bus service from the airport to the city centre. I'll pick you up from there.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "No te preocupes, hay un buen servicio de trenes desde el centro de la ciudad a ese barrio.",
+      "back": "Not to worry, there's good train service from the city centre to that neighbourhood.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "Si no hay un servicio de autobús desde la estación de tren hasta mi casa, ¡no te preocupes! Yo te recogeré.",
+      "back": "If there isn't a bus service from the train station to my house, don't worry! I'll pick you up.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "Tuvimos que llevar el coche para la revisión de mantenimiento la semana pasada.",
+      "back": "We had to take our car in for a service last week.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "Llevé mi coche a la revisión de mantenimiento ayer. ¡Fueron 200 euros!",
+      "back": "I took my car in for a service yesterday. It was 200 euro!",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "Tengo que llevar mi coche a la revisión de mantenimiento la semana que viene. ¡Nos va a costar una fortuna!",
+      "back": "I need to take my car in for a service next week. It's going to cost a fortune!",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "El funeral se celebrará mañana a las 11.",
+      "back": "The funeral service will be held tomorrow at 11AM.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "El servicio conmemorativo para los soldados se llevará a cabo la semana que viene.",
+      "back": "The commemorative service for soldiers will be held next week.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "Fue un oficio hermoso.",
+      "back": "That was a beautiful service.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "Ese baño está fuera de servicio. Tendrá usted que utilizar el otro.",
+      "back": "That bathroom's out of order. You'll have to use the other one.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "Esta impresora está fuera de servicio. Tendrá usted que usar otra.",
+      "back": "This printer's out of order. You'll have to use another one.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "Vas a tener que usar otra máquina expendedora de billetes. Éstas están fuera de servicio.",
+      "back": "You'll have to use another ticket machine. These are out of order.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "¿Cuándo se incorporó él al servicio?",
+      "back": "When did he join the service?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "Él se incorporó al servicio justo antes de la Segunda Guerra Mundial.",
+      "back": "He joined the service just before the second World War.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "Ella se incorporó el servicio justo antes de la invasión.",
+      "back": "She joined the service just before the invasion.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "¿Cuándo se alistó Larry?",
+      "back": "When did Larry go into the service?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Nos alistamos cuando salimos de la escuela.",
+      "back": "We went into the service when we left school.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "Se alistaron nada más salir de la escuela secundaria.",
+      "back": "They went into the service straight out of secondary school.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Mi abuelo sirvió durante la Guerra Civil.",
+      "back": "My grandfather served during the Civil War.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "Mi padre sirvió durante la Primera Guerra Mundial y la Segunda Guerra Mundial.",
+      "back": "My father served during World War I and World War II.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "¿Tu abuelo sirvió durante la guerra?",
+      "back": "Did your grandfather serve during the war?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "-¿Sirvió tu padre? -Sí. Prestó treinta años de servicio a su país.",
+      "back": "- Did your father serve? - Yes, he did. He gave thirty years of service to his country.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "Prestaron veinte años de servicio a su país.",
+      "back": "They gave 20 years of service to their country.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "Bill Smith se alistó nada más salir de la escuela y prestó ocho años de servicio a su país.",
+      "back": "Bill Smith joined straight out of school and gave 8 years of service to his country.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "(Él) Sirvió 25 años en el ejército.",
+      "back": "He served 25 years in the army.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Mi abuelo estuvo en el ejército británico desde 1932 hasta 1938.",
+      "back": "My grandfather was in the British army from 1932 to 1938.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "-Me alisté justo antes de la Primera Guerra Mundial. -¿Estabas en el ejército?",
+      "back": "- I went into the service just before the first World War. - Were you in the army?",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "No estuve en el ejército. Estuve en la Marina.",
+      "back": "I wasn't in the army. I was in the navy.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Me uní a la Marina británica hace 15 años.",
+      "back": "I joined the British Navy 15 years ago.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "Presté ocho años de servicio a mi país en la Marina británica.",
+      "back": "I gave 8 years of service to my country in the British Navy.",
+      "sourcePage": 45
+    }
+  ]
+}

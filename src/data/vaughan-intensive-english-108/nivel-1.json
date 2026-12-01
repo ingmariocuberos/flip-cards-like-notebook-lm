@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-108",
+  "bookTitle": "Libro 108",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Lucille, ¿puedes atender a ese cliente, por favor?",
+      "back": "Lucille, can you serve that customer, please?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Greg, atiende a ese cliente, por favor.",
+      "back": "Greg, serve that customer, please.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "¿Puedes atender a ese cliente primero, por favor, Helen?",
+      "back": "Can you serve that customer first, please, Helen?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Helen, atiende a esas señoras primero, por favor.",
+      "back": "Helen, serve those ladies first, please.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "¿Ves a esas señoras? Por favor, atiéndelas.",
+      "back": "Do you see those ladies? Please, serve them.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "¿Puedes atender a esas señoras, Jack? Están esperando.",
+      "back": "Can you serve those ladies, Jack? They're waiting.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Esas señoras de allá están esperando, Fred. Por favor, atiéndelas.",
+      "back": "Those ladies over there are waiting, Fred. Please, serve them.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Atiende a esa clienta en la caja, por favor. Está esperando por allá.",
+      "back": "Serve that customer at the till, please. She's waiting over there.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "¿Ves a esa señora allá en la caja? ¿La puedes atender, por favor?",
+      "back": "Do you see that lady over there at the till? Can you serve her, please?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Por favor, atiende a esos señores en la caja de arriba.",
+      "back": "Please, serve those gentlemen at the till upstairs.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Esos señores que están allá en la caja están esperando. Ve a atenderles.",
+      "back": "Those gentlemen over there at the cash register are waiting. Go and serve them.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Ve a atender a esos señores, por favor, Dwayne.",
+      "back": "Go and serve those gentlemen, please, Dwayne.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Perdóneme, ¿señora? La atenderé en esta caja (EE.UU.).",
+      "back": "Excuse me, ma'am? I'll serve you at this cash register.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "Perdónenme, señoras. ¿Las puedo atender allá, por favor?",
+      "back": "Excuse me, ladies, can I serve you over there, please?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "Perdóneme, señor, Mark le atenderá en la caja (RU) de abajo.",
+      "back": "Excuse me, sir, Mark will serve you at the till downstairs.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "¿A qué hora sirven el desayuno?",
+      "back": "What time do you serve breakfast?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "¿A qué hora sirven la comida?",
+      "back": "What time do you serve lunch?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "¿A qué hora sirven la cena?",
+      "back": "What time do you serve dinner?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "El desayuno se sirve entre las 8 y las 10.",
+      "back": "Breakfast is served between 8am and 10am.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "La comida se sirve entre la 13 y las 15.",
+      "back": "Lunch is served between 1pm and 3pm.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "La cena se suele servir a las 20.",
+      "back": "Dinner is usually served at 8pm.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "El desayuno se sirve en el patio entre las 7 y las 11.",
+      "back": "Breakfast is served on the patio between 7am and 11am.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "La comida se sirve en el bar a las 14 en punto.",
+      "back": "Lunch is served in the bar at 2pm sharp.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "La cena se sirve en el comedor a las 20.30 en punto.",
+      "back": "Dinner is served in the dining room at 8:30pm sharp.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "¿Cuántos platos servirán?",
+      "back": "How many courses will they serve?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "Servirán dos platos en la comida.",
+      "back": "They'll serve two courses at lunch.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "Y servirán tres platos en la cena.",
+      "back": "And they'll serve three courses at dinner.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "Serviré la cena a los niños primero.",
+      "back": "I'll serve the children dinner first.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "Nos servirán la cena a las 20 en punto.",
+      "back": "They'll serve us dinner at 8pm sharp.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "Los camareros te servirán el desayuno entre las 9 y las 11.",
+      "back": "The waiters will serve you breakfast between 9am and 11am.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "No vayas a ese restaurante; ¡el servicio es terrible!",
+      "back": "Don't go to that restaurant; the service is terrible!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "No vayas a Kora Café; la comida es buena, pero el servicio es terrible.",
+      "back": "Don't go to Kora Café; the food is good but the service is terrible.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "No vayas allí. ¡El restaurante es bonito, pero el servicio es terrible!",
+      "back": "Don't go there. The restaurant is nice but the service is terrible!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "El servicio en ese restaurante es de campeonato.",
+      "back": "The service in that restaurant is top-class.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "La comida está regular, pero el servicio es de campeonato.",
+      "back": "The food is only ok but the service is top-class.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "¡Ve al Fink Bar; el servicio es de campeonato!",
+      "back": "Go to Fink Bar; the service there is top-class!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "El servicio es mejor en el Kora Café que en el Fink Bar.",
+      "back": "The service is better in Kora Café than in Fink Bar.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "El servicio es mejor en mi país que en el tuyo.",
+      "back": "The service is better in my country than in this country.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "El servicio es mejor en EE.UU. que en el Reino Unido.",
+      "back": "The service is better in the USA than in the UK.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "El servicio de atención al cliente es absolutamente de campeonato en EE.UU.",
+      "back": "The customer service is absolutely top-class in the USA.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "No vayas a M&F. El servicio de atención al cliente allí es pésimo.",
+      "back": "Don't go to M&F. The customer service there is absolutely terrible.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Los productos son baratos y el servicio de atención al cliente es absolutamente fantástico.",
+      "back": "The products are cheap and the customer service is absolutely fantastic.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "¡Diez sobre diez para el servicio de atención al cliente!",
+      "back": "Ten out of ten for customer service!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Uno sobre diez para el servicio de atención al cliente. ¡Absolutamente pésimo!",
+      "back": "One out of ten for service. Absolutely terrible!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "Ocho sobre diez para la comida y nueve sobre diez para el servicio. ¡Absolutamente de campeonato!",
+      "back": "Eight out of ten for food and nine out of ten for service. Absolutely top-class!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "Jim trabaja como sirviente en la Casa Blanca.",
+      "back": "Jim works as a servant in the White House.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "¡No quiero trabajar como sirviente!",
+      "back": "I don't want to work as a servant!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "No queremos trabajar como sirvientes. ¡Queremos trabajar como asistentes!",
+      "back": "We don't want to work as servants. We want to work as assistants!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "El mayordomo servirá té en el salón.",
+      "back": "The butler will serve tea in the living room.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "El mayordomo nos servirá café en el patio.",
+      "back": "The butler will serve us coffee on the patio.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "Nuestro mayordomo Jeremy nos servirá cócteles en el comedor.",
+      "back": "Our butler Jeremy will serve us cocktails in the dining room.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "Tenemos una criada excelente que se llama Agatha.",
+      "back": "We have an excellent maid called Agatha.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "¡Nuestra criada es excelente! Se llama Fran.",
+      "back": "Our maid is excellent. She's called Fran.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "Nuestra criada Agatha nos servirá café en el patio.",
+      "back": "Our maid Agatha will serve us coffee on the patio.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "Mi hijo Juan es funcionario en Madrid.",
+      "back": "My son, Juan, is a civil servant in Madrid.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Nuestro sobrino Aled es funcionario en el Departamento de Justicia.",
+      "back": "Our nephew, Aled, is a civil servant in the Department of Justice.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "Nuestra sobrina Claire trabaja como funcionaria en el Departamento de Defensa en Londres.",
+      "back": "Our niece, Claire, works as a civil servant in the Department of Defense in London.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "Trabajo como un esclavo de lunes a viernes.",
+      "back": "I work like a slave from Monday to Friday.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "Nuestra sobrina trabaja como una esclava en un restaurante en Barcelona.",
+      "back": "Our niece works like a slave in a restaurant in Barcelona.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "(Ella) No trabaja de esclava, sino como una esclava.",
+      "back": "She doesn't work as a slave, she works like a slave.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "El café de la calle Real es conocido por su servicio.",
+      "back": "The bistro on Royal Street is known for its service.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "El restaurante de la calle Norte es conocido por su servicio.",
+      "back": "The restaurant on North Street is known for its service.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Es conocido por su fantástico servicio.",
+      "back": "It's known for its fantastic service.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "El bar de Camo es bien conocido por su excelente servicio.",
+      "back": "Camo's bar is well-known for its excellent service.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "El panadero en la calle Camden es bien conocido por sus tartas, ¡y su servicio!",
+      "back": "The baker's on Camden Street is well-known for its cakes, and service!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "El carnicero en la calle Harcourt es bien conocido por su servicio al cliente.",
+      "back": "The butcher's on Harcourt Street is well-known for its customer service.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "Lemon's es famoso por sus camareros.",
+      "back": "Lemon's is famous for its waiters.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "Jumping Jack's es famoso por su servicio y sus cócteles.",
+      "back": "Jumping Jack's is famous for its service and its cocktails.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "-¿El restaurante es famoso por su comida o por su servicio? -Es famoso por sus camareros.",
+      "back": "- Is the restaurant famous for its food or its service? - It's famous for its waiters.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "Jumping Jack's tiene mala fama por su terrible servicio.",
+      "back": "Jumping Jack's is infamous for its terrible service.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Lemon's tiene mala fama por su mal servicio. No vayas ahí.",
+      "back": "Lemon's is infamous for its poor service. Don't go there.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "No te acerques a ese restaurante. Tiene mala fama por su mal servicio.",
+      "back": "Don't go near that restaurant. It's infamous for its poor service.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Los camareros de ese café son conocidos por su excelente servicio.",
+      "back": "The waiters in that bistro are known for their excellent service.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "Las camareras del restaurante en la Calle Helm son famosas por su servicio.",
+      "back": "The waitresses in the restaurant on Helm Street are famous for their service.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "Las criadas de ese hotel tienen mala fama por su mal servicio.",
+      "back": "The maids in that hotel are infamous for their poor service.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "Estoy muy contento de servir al Presidente.",
+      "back": "I'm very happy to serve the President.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Ella sirve al Presidente y está muy contenta de hacerlo.",
+      "back": "She serves the President and she's very happy to do it.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Él sirve al Presidente. Está contento de hacerlo.",
+      "back": "He serves the President. He's happy to do it.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "Él puede servir como Presidente dos legislaturas como máximo.",
+      "back": "He can serve as president for two terms, maximum.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "Ella puede servir como Presidenta durante ocho años como máximo.",
+      "back": "She can serve as president for 8 years, maximum.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "Él puede servir como Presidente una legislatura como máximo.",
+      "back": "He can serve as president for one more term, maximum.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "Él está sirviendo a su país en las Fuerzas Armadas.",
+      "back": "He's serving his country in the military.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Mi hermana está sirviendo a su país en el ejército.",
+      "back": "My sister is serving her country in the army.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "Están sirviendo a su país en la fuerza naval.",
+      "back": "They're serving their country in the navy.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "Él está sirviendo a su país fielmente.",
+      "back": "He's serving his country loyally.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "Él está sirviendo al Presidente fielmente y está contento de hacerlo.",
+      "back": "He's serving the President loyally and he's happy to do it.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "Él va a servir a su país fielmente más de una legislatura.",
+      "back": "He's going to serve his country loyally for one more term.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Los únicos a los que sirvo yo son mis clientes.",
+      "back": "The only people I serve are my clients.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "No sirvo a mi jefe, sirvo a mis clientes.",
+      "back": "I don't serve my boss, I serve my clients.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Él sirve a sus clientes fielmente.",
+      "back": "He serves his clients loyally.",
+      "sourcePage": 17
+    }
+  ]
+}
