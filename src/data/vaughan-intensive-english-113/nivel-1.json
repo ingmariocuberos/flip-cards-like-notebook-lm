@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-113",
+  "bookTitle": "Libro 113",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "James prepara el desayuno todos los días.",
+      "back": "James prepares breakfast every day.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Lucy prepara la cena una vez a la semana.",
+      "back": "Lucy prepares dinner once a week.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "(Ella) Prepara el almuerzo dos veces por semana.",
+      "back": "She prepares lunch twice a week.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "—¿Prepara ella el desayuno todos los días? —No, no lo hace.",
+      "back": "—Does she prepare breakfast every day? —No, she doesn't.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "—¿Preparas la cena dos veces por semana? —No, no lo hago.",
+      "back": "—Do you prepare dinner twice a week? —No, I don't.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "—¿Preparan el almuerzo un día sí y uno no? —Sí, lo hacen.",
+      "back": "—Do they prepare lunch every other day? —Yes, they do.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "¿Puedes preparar la cena?",
+      "back": "Can you prepare dinner?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "¿Puedes preparar algo de comida para esta noche?",
+      "back": "Can you prepare some food for tonight?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "¿Podemos preparar la comida juntos?",
+      "back": "Can we prepare the meal together?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Ella prepara comidas exquisitas.",
+      "back": "She prepares lovely meals.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Mi madre prepara almuerzos muy buenos.",
+      "back": "My mum prepares nice lunches.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "¡Tom prepara sabrosas comidas!",
+      "back": "Tom prepares tasty meals!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Mi padre prepara comidas muy aburridas.",
+      "back": "My dad prepares really boring meals.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "¡Mi hermana prepara almuerzos terribles!",
+      "back": "My sister prepares awful lunches.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "¡Tulissa prepara comidas realmente sosas!",
+      "back": "Tulissa prepares really bland meals!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "Nat y Dan están preparando sus bolsas.",
+      "back": "Nat and Dan are preparing their bags.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Su hermana (de ella) está preparando la habitación para el cumpleaños sorpresa de Jill.",
+      "back": "Her sister is preparing the room for Jill's surprise birthday party.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Mamá y papá están preparando los pinceles y las superficies para pintar la cocina.",
+      "back": "Mum and dad are preparing the brushes and surfaces to paint the kitchens.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Keelin no está preparando la medicina.",
+      "back": "Keelin isn't preparing the medicine.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "El doctor no está preparando al paciente para la operación.",
+      "back": "The doctor isn't preparing the patient for the operation.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "No están preparándoles para la prueba.",
+      "back": "They aren't preparing them for the test.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "¿Están preparando los marineros el barco para el viaje?",
+      "back": "Are the sailors preparing the ship for the voyage?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "¿Están preparando los técnicos el coche para la carrera?",
+      "back": "Are the technicians preparing the car for the race?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "¿Están preparando el avión para el despegue?",
+      "back": "Are they preparing the plane for take off?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Él se preparó para salir.",
+      "back": "He prepared to go out.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "Ella se preparó un café.",
+      "back": "She prepared herself a coffee.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "Ellos prepararon su equipaje para el viaje.",
+      "back": "They prepared the luggage for the trip.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "¿Están preparando sus bolsas?",
+      "back": "Are they preparing their bags?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "La enfermera preparó al paciente para la operación.",
+      "back": "The nurse prepared the patient for the operation.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "El coche no está preparado para la carrera.",
+      "back": "The car isn't prepared for the race.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "¿Quién está preparando la presentación?",
+      "back": "Who is preparing the presentation?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "¿Quién está preparando el documento?",
+      "back": "Who is preparing the document?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "¿Quién está preparando el dossier?",
+      "back": "Who is preparing the dossier?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "¿Cuándo van a preparar la sala de conferencias?",
+      "back": "When are they preparing the conference room?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "¿Cuándo va a preparar ella su discurso?",
+      "back": "When is she going to prepare her speech?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "¿Cuándo van a preparar su baile?",
+      "back": "When are they preparing their dance?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "¿Cómo estás preparando las notas?",
+      "back": "How are you preparing your notes?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "¿Cómo preparas una taza de té?",
+      "back": "How do you prepare a cup of tea?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "¿Cómo va a preparar él la presentación?",
+      "back": "How will he prepare the presentation?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "¿Por qué está (él) preparando una representación especial?",
+      "back": "Why is he preparing a special performance?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "¿Por qué estás preparando una cena?",
+      "back": "Why are you preparing a dinner party?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "¿Por qué están preparando una inspección?",
+      "back": "Why are they preparing an inspection?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "¿Cuándo va a preparar él su representación?",
+      "back": "When is he going to prepare his performance?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "¿Por qué está preparando él una presentación?",
+      "back": "Why is he preparing a presentation?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "¿Quién está preparando el discurso?",
+      "back": "Who is preparing the speech?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "—¿Están preparándose para el examen? —¡Por supuesto que sí!",
+      "back": "—Are they preparing for the test? —Of course they are!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "—¿Está él preparándose para el examen de esta tarde? —Creo que sí.",
+      "back": "—Is he preparing for the test this afternoon? —I think so.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "—¿Se están preparando para la prueba del lunes? —No creo.",
+      "back": "—Are they preparing for the test on Monday? —I don't think so.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "Él se está preparando para el examen de pasado mañana.",
+      "back": "He is preparing for the exam the day after tomorrow.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "Ella no se está preparando para el examen de la semana que viene.",
+      "back": "She isn't preparing for the exam next week.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "¿Se están preparando para el examen de mañana?",
+      "back": "Are they preparing for the exam tomorrow?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "¿Cómo se está preparando él para la carrera?",
+      "back": "How is he preparing for the race?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "¿Se está preparando ella para la carrera? Va a ser duro.",
+      "back": "Is she preparing for the race? It's going to be tough.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "¡Es una carrera dura! ¿Te estás preparando para ella?",
+      "back": "It's a tough race! Are you preparing for it?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "El país se está preparando para la guerra.",
+      "back": "The country is preparing for war.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "El ejército se está preparando para la guerra.",
+      "back": "The army is preparing for war.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "¿Se está preparando el gobierno para la guerra?",
+      "back": "Is the government preparing for war?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "¿Se está preparando ella para su viaje al extranjero?",
+      "back": "Is she preparing for her trip abroad?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "¿Se está preparando él para su viaje por todo el mundo?",
+      "back": "Is he preparing for his trip around the world?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "Se están preparando para el viaje a Chile.",
+      "back": "They are preparing for their trip to Chile.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Se van a preparar para la función en vivo de mañana.",
+      "back": "They're going to prepare for the live show tomorrow.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "Vamos a preparar la cena esta noche.",
+      "back": "We're going to prepare dinner tonight.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "(Ella) Se va a preparar para la entrevista de la semana que viene.",
+      "back": "She's going to prepare for the interview next week.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "No nos vamos a preparar en absoluto para la entrevista; estamos muy ocupados.",
+      "back": "We aren't going to prepare at all for the interview; we're too busy.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "Ella no se va a preparar en absoluto para sus exámenes finales; es muy perezosa.",
+      "back": "She isn't going to prepare at all for her finals; she's very lazy.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "No me voy a preparar en absoluto para la función en directo; ¡estoy muy ocupada!",
+      "back": "I'm not going to prepare at all for the live show; I'm too busy!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "¿Te vas a preparar para tu primer día?",
+      "back": "Are you going to prepare for your first day?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "¿Va a preparar ella la comida hoy?",
+      "back": "Is she going to prepare lunch today?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "¿Se van a preparar para su concierto?",
+      "back": "Are they going to prepare for their concert?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "Mañana prepararé algo para la comida.",
+      "back": "I'll prepare something for lunch tomorrow.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Nos prepararemos esta noche para el concierto.",
+      "back": "We'll prepare tonight for the concert.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "Se prepararán mañana para su primer día.",
+      "back": "They'll prepare tomorrow for their first day.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "No preparará la cena esta noche; está muy ocupada.",
+      "back": "She won't prepare dinner tonight; she's too busy.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "No se prepararán para la función en vivo; están muy ocupados.",
+      "back": "They won't prepare for the live show; they're too busy.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "No se preparará para su concierto; es muy perezoso.",
+      "back": "He won't prepare for his concert; he's very lazy.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "Están preparados para la reunión de hoy.",
+      "back": "They're prepared for the meeting today.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "No está preparado para su viaje al extranjero.",
+      "back": "He isn't prepared for his trip abroad.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "¿Estás preparado para el ensayo?",
+      "back": "Are you prepared for the rehearsal?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "Silvia y María están preparadas para sus exámenes finales.",
+      "back": "Silvia and Mary are both prepared for their finals.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "Ambas están preparadas para la audición.",
+      "back": "Both of them are prepared for the audition.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "Ambos estamos preparados para la conferencia telefónica.",
+      "back": "We are both prepared for the conference call.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "Ninguno de los dos está suficientemente preparado para sus exámenes finales.",
+      "back": "Neither of them is prepared enough for their finals.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Ninguno de nosotros está suficientemente preparado para el ensayo.",
+      "back": "Neither of us is prepared enough for the rehearsal.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "Ninguno de los dos estáis preparados para vuestros exámenes finales.",
+      "back": "Neither of you is prepared for your finals.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "Todos ellos están muy bien preparados para la presentación de español.",
+      "back": "All of them are really well prepared for their Spanish presentation.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "Están todos muy bien preparados para la reunión de hoy.",
+      "back": "They are all very well prepared for the meeting today.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "Todos nosotros estamos preparados para el espectáculo de hoy.",
+      "back": "All of us are prepared for the show today.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Ninguno de ellos está preparado para el ensayo de hoy.",
+      "back": "None of them is prepared for the rehearsal today.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "Ninguno de nosotros está preparado para la conferencia telefónica de esta noche.",
+      "back": "None of us is prepared for the conference call tonight.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Ninguno de vosotros estáis preparados para la audición.",
+      "back": "None of you is prepared for the audition.",
+      "sourcePage": 17
+    }
+  ]
+}
