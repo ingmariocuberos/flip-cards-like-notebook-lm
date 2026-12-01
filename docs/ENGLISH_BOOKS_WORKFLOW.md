@@ -252,3 +252,6 @@ El libro 102 tiene 83 páginas individuales; `sources/english/Libro 102.ocr.txt`
 
 
 El libro 103 tiene 82 páginas individuales; `sources/english/Libro 103.ocr.txt`, sin dividir. Verbo estrella: "to explain". Focus Points en el layout habitual. 90 tarjetas por nivel. Correcciones de OCR: «We aren't finished the project»→«We haven't finished» (p15), «Fran has already it explain everything»→«has already explained» (p33), «Des the decision require explanation?»→«Does the decision require an explanation?» (p17); transcripciones fonéticas restituidas (`/ekssspléinnn/`→explain, `/ekssspléinddd/`→explained, `/máadelddd/`→muddled, `/vvvéiggg/`→vague).
+
+
+El libro 104 tiene 82 páginas individuales; `sources/english/Libro 104.ocr.txt`, sin dividir. Verbo estrella: "to suggest". Focus Points en el layout habitual. 90 tarjetas por nivel. Correcciones: «Des anyone have»→Does (p13), «Des evidence suggest»→Does (p17); en la p69 el libro descuadra el pronombre («él cooperará» / «they'll cooperate») y se alineó el español a «ellos».

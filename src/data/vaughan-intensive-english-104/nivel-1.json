@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-104",
+  "bookTitle": "Libro 104",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Sugiero éste.",
+      "back": "I suggest this one.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Sugiero éste y éste.",
+      "back": "I suggest this one and this one.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "Sugiero éste, pero no éste.",
+      "back": "I suggest this one but not this one.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Ella sugiere ése.",
+      "back": "She suggests that one.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "Él sugiere ése y ése.",
+      "back": "He suggests that one and that one.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "Él sugiere éste, pero no ése.",
+      "back": "He suggests this one but not that one.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Sugiero los azules.",
+      "back": "I suggest the blue ones.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Ella sugiere los verdes, pero no los naranjas.",
+      "back": "She suggests the green ones but not the orange ones.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "Tom sugiere los españoles, pero no los portugueses.",
+      "back": "Tom suggests the Spanish ones but not the Portuguese ones.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Sugerimos ésos, pero no éstos.",
+      "back": "We suggest those ones but not these ones.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Sugieren estos azules, pero no esos azules.",
+      "back": "They suggest these blue ones but not those blue ones.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Ella sugiere estos españoles, pero no esos portugueses.",
+      "back": "She suggests these Spanish ones but not those Portuguese ones.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Sugiero a esos chicos para el trabajo.",
+      "back": "I suggest those guys for the job.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "Ella sugiere a esos chicos para el trabajo.",
+      "back": "She suggests those guys for the job.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "Sugerimos a aquellos chicos de allá.",
+      "back": "We suggest those guys over there.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "Te sugiero que tengas cuidado.",
+      "back": "I suggest that you be careful.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Te sugiero que tengas cuidado con tu dinero.",
+      "back": "I suggest that you be careful with your money.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Te sugiero que tengas cuidado con tu cartera en el centro de la ciudad.",
+      "back": "I suggest that you be careful with your wallet in the city centre.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Te sugiero que vayas al doctor.",
+      "back": "I suggest you go to the doctor.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "¡Te sugiero que vayas al dentista de inmediato!",
+      "back": "I suggest you go to the dentist right now!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "¡Te sugiero que vayas a la óptica de inmediato!",
+      "back": "I suggest you go to the optician right now!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "-¿Qué sugieres? -Te sugiero que pidas dinero prestado.",
+      "back": "-What do you suggest? -I suggest that you borrow the money.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "-¿Qué sugieres? -Te sugiero que le pidas dinero prestado al banco.",
+      "back": "-What do you suggest? -I suggest that you borrow the money from the bank.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "-¿Qué sugieres? -Te sugiero que pidas dinero prestado a tus padres.",
+      "back": "-What do you suggest? -I suggest that you borrow the money from your parents.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Te sugerimos que tomes una decisión de inmediato.",
+      "back": "We suggest you make a decision right away.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "Te sugerimos que tomes la decisión de inmediato.",
+      "back": "We suggest you make the decision right away.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "Te sugerimos que tomes una decisión tan pronto como puedas.",
+      "back": "We suggest you make your decision as soon as you can.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "Te sugiero firmemente que pidas dinero prestado y vayas al dentista.",
+      "back": "I strongly suggest you borrow the money and go to the dentist.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "Te sugiero firmemente que tengas cuidado con tu cartera en el centro de la ciudad.",
+      "back": "I strongly suggest you be careful with your wallet in the city centre.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "-¿Qué sugieres? -Te sugerimos firmemente que repases los ejercicios.",
+      "back": "-What do you suggest? -We strongly suggest you review the exercises.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "¿Qué insinúas? ¡Eso es muy maleducado!",
+      "back": "What are you suggesting? That's very rude!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "¿Perdona? ¿Qué insinúas?",
+      "back": "Excuse me? What are you suggesting?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "¿Qué narices estás insinuando? ¡Eso es muy maleducado!",
+      "back": "What on earth are you suggesting? That's so rude!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "¿Insinúa (él) que es demasiado tarde?",
+      "back": "Is he suggesting that it's too late?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "¿Insinúa María que es demasiado difícil para nosotros?",
+      "back": "Is María suggesting that it's too difficult for us?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "¿Insinúa Colm que es demasiado caro para nosotros?",
+      "back": "Is Colm suggesting that it's too expensive for us?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "¿Insinúas que estoy gordo? ¡Qué cara tienes!",
+      "back": "Are you suggesting I'm fat? How dare you!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "¿Insinúas que no lo puedo hacer? ¡Qué cara tienes!",
+      "back": "Are you suggesting I can't do it? How dare you!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "¡¿Cómo te atreves a insinuar que es demasiado difícil para mí?! ¿Insinúas que no lo puedo hacer?",
+      "back": "How dare you suggest that it's too difficult for me. Are you suggesting I can't do it?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "Creo que (él) insinúa que ella necesita perder peso.",
+      "back": "I think he's suggesting she needs to lose weight.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "Creo que el médico insinúa que necesitas perder peso.",
+      "back": "I believe the doctor's suggesting you need to lose weight.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Creo que insinúas que necesito perder peso. ¡Cómo te atreves!",
+      "back": "I believe you're suggesting I need to lose weight. How dare you!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "¡Desde luego que no insinúo que necesites perder peso!",
+      "back": "I'm certainly not suggesting you need to lose weight!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Desde luego que no insinúo que no lo puedas hacer.",
+      "back": "I'm certainly not suggesting you can't do it.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "-¿Insinúas que estoy gordo? -¡Desde luego que no insinúo eso!",
+      "back": "-Are you suggesting that I'm fat? -I'm certainly not suggesting that!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "¡Es una excelente sugerencia!",
+      "back": "That's an excellent suggestion!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "¡Es una terrible sugerencia!",
+      "back": "That's a terrible suggestion!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "¡Qué sugerencia más interesante!",
+      "back": "What an interesting suggestion!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "No sé qué hacer. ¿Alguna sugerencia?",
+      "back": "I don't know what to do. Any suggestions?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "No sé por dónde empezar. ¿Alguna sugerencia?",
+      "back": "I don't know where to start. Any suggestions?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "¿Alguna otra sugerencia? Aún no sé qué hacer.",
+      "back": "Any more suggestions? I still don't know what to do.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "-¿Alguien tiene una sugerencia? -Sí, yo.",
+      "back": "-Does anyone have a suggestion? -Yes, I do.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "Derek tiene una interesante sugerencia.",
+      "back": "Derek has an interesting suggestion.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "¿Alguien tiene alguna otra sugerencia?",
+      "back": "Does anyone have any more suggestions?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "¿Puedo hacer una sugerencia? Dejemos de pelear.",
+      "back": "Can I make a suggestion? Let's stop fighting.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Escucha, ¿puedo hacer una sugerencia rápida? Salgamos afuera.",
+      "back": "Listen, can I make a quick suggestion? Let's go out.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "-¿Alguien quiere hacer una sugerencia? -Sí, yo. Pidamos el dinero prestado.",
+      "back": "-Does anyone want to make a suggestion? -Yes, I do. Let's borrow the money.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "¡Escuchad! Tengo una sugerencia que hacer. ¡Dejemos de pelear!",
+      "back": "Listen up! I have a suggestion to make. Let's stop fighting.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "¡Escuchad! Helen tiene una sugerencia que hacer.",
+      "back": "Listen up. Helen has a suggestion to make.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "¿Alguien tiene alguna sugerencia que hacer?",
+      "back": "Does anyone have any suggestions to make?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Los estudios sugieren un cambio de temperatura.",
+      "back": "Studies suggest a change in temperature.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "Los estudios sugieren un aumento de la temperatura del agua.",
+      "back": "Studies suggest a rise in water temperature.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Los estudios sugieren un aumento de la temperatura de la Tierra.",
+      "back": "Studies suggest a rise in the earth's temperature.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "Las pruebas sugieren una caída de la popularidad.",
+      "back": "Evidence suggests a drop in popularity.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "Las pruebas sugieren una caída del interés.",
+      "back": "Evidence suggests a drop in interest.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "Las pruebas sugieren una caída del desempleo.",
+      "back": "Evidence suggests a drop in unemployment.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "¿Sugieren los resultados un aumento o un descenso de la contaminación?",
+      "back": "Do the results suggest a rise in pollution or a drop in pollution?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "¿Sugieren los resultados un aumento de los beneficios?",
+      "back": "Do the results suggest a rise in profit?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "¿Sugieren los resultados una bajada de los niveles de oxígeno?",
+      "back": "Do the results suggest a drop in oxygen levels?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "Todos creen que la temperatura está subiendo, pero los informes sugieren otra cosa.",
+      "back": "Everyone thinks the temperature is increasing but the report suggests otherwise.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Todos creen que el desempleo está disminuyendo, pero los informes sugieren otra cosa.",
+      "back": "Everyone thinks unemployment is decreasing but the report suggests otherwise.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "Todos creen que los niveles de oxígeno están aumentando, pero los resultados sugieren otra cosa.",
+      "back": "Everyone thinks oxygen levels are increasing but results suggest otherwise.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Todos los estudios parecen sugerir un aumento en las temperaturas.",
+      "back": "All the studies seem to suggest a rise in temperature.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "El informe parece sugerir que el desempleo está disminuyendo.",
+      "back": "The report seems to suggest unemployment is decreasing.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "Las pruebas parecen sugerir lo contrario.",
+      "back": "Evidence seems to suggest otherwise.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "¿Qué sugieres, éste o ése?",
+      "back": "What do you suggest, this one or that one?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "¿Por qué sugieres éstos pero no ésos?",
+      "back": "Why do you suggest these ones but not those ones?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "¿Por qué Tom siempre sugiere esos chicos para el trabajo?",
+      "back": "Why does Tom always suggest those guys for the job?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "¿Sugieres que pida prestado el dinero del banco o de mis padres?",
+      "back": "Do you suggest I borrow the money from the bank or from my parents?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "-¿Qué sugieres que diga? -¡Sugiero que no digas nada!",
+      "back": "-What do you suggest I say? -I suggest you say nothing!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "¿Sugieres que tome la decisión en seguida?",
+      "back": "Do you suggest I make the decision right away?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "¿Insinúas que estoy gordo? ¡Cómo te atreves!",
+      "back": "Are you suggesting that I'm fat? How dare you!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "¿Qué insinúas? ¿Que necesito perder peso?",
+      "back": "What are you suggesting? That I need to lose weight?!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "¿Él está insinuando que no puedo hacerlo? ¡Cómo se atreve!",
+      "back": "Is he suggesting that I can't do it? How dare he!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "¿Alguien quiere hacer una sugerencia?",
+      "back": "Does anyone want to make a suggestion?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "¿Tienes una sugerencia que hacer, Carla?",
+      "back": "Do you have a suggestion to make, Carla?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "¿Tenéis algunas sugerencias, chicos?",
+      "back": "Do you have any suggestions, guys?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "¿Qué sugiere el estudio?",
+      "back": "What does the study suggest?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "¿La evidencia sugiere un aumento en el paro?",
+      "back": "Does evidence suggest a rise in unemployment?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "¿El informe sugiere otra cosa?",
+      "back": "Does the report suggest otherwise?",
+      "sourcePage": 17
+    }
+  ]
+}

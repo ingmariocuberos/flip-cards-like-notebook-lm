@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-104",
+  "bookTitle": "Libro 104",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "Escucha, esa hora no me viene bien. ¿Puedes sugerir otra?",
+      "back": "Listen, that time's not going to work for me. Could you suggest another slot?",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-002",
+      "front": "A las cinco no me viene bien. ¿No puedes sugerirme otro momento?",
+      "back": "5 o'clock doesn't work for me. Couldn't you suggest another slot?",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-003",
+      "front": "¿No tiene otros huecos el doctor? El que me has sugerido no me viene bien.",
+      "back": "Doesn't the doctor have any other free slots? The one you suggested won't work for me.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-004",
+      "front": "El único hueco que me sugirió fue a las dos y media y no me viene bien.",
+      "back": "The only opening he suggested was half two and that doesn't suit me.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-005",
+      "front": "-Tenemos un hueco a las 6. -¿Me puedes sugerir otro? ¡Ése no me viene bien!",
+      "back": "-We have an opening at 6. -Could you suggest another? That doesn't suit me!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-006",
+      "front": "-El único otro hueco que puedo sugerir es a las 3. -¡Ése no me viene bien tampoco!",
+      "back": "-The only other opening I could suggest is at 3. -That doesn't suit me either!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-007",
+      "front": "-¡Perdón, pero el lunes no me viene bien! -Vale, ¿puedo sugerir el martes en su lugar?",
+      "back": "-Sorry but Monday's no good for me! -Alright, can I suggest Tuesday instead?",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-008",
+      "front": "¿Puedes sugerir otro día? El sábado no me viene bien.",
+      "back": "Could you suggest another day? Saturday's no good for me.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-009",
+      "front": "Lamentablemente, el viernes no le viene bien al señor Williams. ¿Puedes sugerir otro hueco?",
+      "back": "Unfortunately, Friday's no good for Mr. Williams. Could you suggest another opening?",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-010",
+      "front": "Agradezco la sugerencia, pero no creo que ese hotel vaya a cubrir nuestras necesidades.",
+      "back": "I appreciate the suggestion but I don't think that hotel will fit our needs.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-011",
+      "front": "Dudo de que una autocaravana vaya a cubrir nuestras necesidades, pero es una sugerencia interesante.",
+      "back": "I doubt that a camper van will fit our needs but it's an interesting suggestion.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-012",
+      "front": "Agradezco la oferta, pero tu sala de conferencias no cubre nuestras necesidades. ¿Tenéis otras sugerencias?",
+      "back": "I appreciate the offer but your conference room won't fit our needs. Any other suggestions?",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-013",
+      "front": "¿No tiene otros huecos libres el doctor? Los que me sugeriste no me vienen bien.",
+      "back": "Doesn't the doctor have any other free slots? The ones you suggested won't work for me.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-014",
+      "front": "-Tenemos un hueco a las 6. -¿No puedes sugerir otro? ¡Ése no me viene bien!",
+      "back": "-We have an opening at 6. -Could you suggest another? That doesn't suit me!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-015",
+      "front": "Agradezco la sugerencia, pero no creo que el hotel cubra nuestras necesidades.",
+      "back": "I appreciate the suggestion but I don't think that hotel will fit our needs.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-016",
+      "front": "¿Podría atreverme a sugerir una estrategia completamente diferente?",
+      "back": "Could I be so bold as to suggest a completely different approach?",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-017",
+      "front": "Esa estrategia está anticuada. ¿Podría atreverme a sugerir que intentemos algo nuevo?",
+      "back": "That approach is old-fashioned. Could I be so bold as to suggest that we try something new?",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-018",
+      "front": "¿Podría atreverme a sugerir que descartemos esa estrategia y volvamos a empezar?",
+      "back": "Could I be so bold as to suggest that we scrap that approach and start again?",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-019",
+      "front": "Me atrevería incluso a sugerir que necesitamos reducir la mano de obra a la mitad.",
+      "back": "I would go so far as to suggest that we need to cut the workforce in half.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-020",
+      "front": "¿Te atreverías incluso a sugerir que necesitamos descartar el plan entero?",
+      "back": "Would you go so far as to suggest that we need to scrap the whole plan?",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-021",
+      "front": "No me atrevería a sugerir que canceláramos el evento, pero deberíamos posponerlo.",
+      "back": "I wouldn't go so far as to suggest we call the event off but maybe we should postpone it.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-022",
+      "front": "La sugerencia de Leo en relación con la necesidad de mejorar la productividad era muy interesante.",
+      "back": "Leo's suggestion regarding the need to improve productivity was interesting.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-023",
+      "front": "La sugerencia en relación con nuestra estrategia acerca de las horas extra es válida.",
+      "back": "Finance's suggestion regarding our approach to overtime is valid.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-024",
+      "front": "Tu sugerencia acerca del pago de horas extra se tendrá en cuenta.",
+      "back": "Your suggestion regarding overtime pay will be taken into account.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-025",
+      "front": "La decisión del departamento financiero será interesante a la luz de las sugerencias que hicimos.",
+      "back": "Finance's decision will be interesting in light of the suggestions we made.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-026",
+      "front": "Pues no me sorprendería si descartaran el plan a la luz de nuestras sugerencias.",
+      "back": "Well, I wouldn't be surprised if they scrapped the plan in light of our suggestions.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-027",
+      "front": "Hemos decidido recortar la mano de obra a la mitad siguiendo la sugerencia de recursos humanos.",
+      "back": "We've decided to cut the work force in half in light of HR's suggestions.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-028",
+      "front": "De acuerdo, Phil, ¿puedes hacer un seguimiento de esa sugerencia, por favor?",
+      "back": "Alright, Phil, can you follow up on that suggestion, please?",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-029",
+      "front": "Necesitamos que alguien haga un seguimiento de esas sugerencias antes de la siguiente reunión.",
+      "back": "We need someone to follow up on those suggestions before the next meeting.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-030",
+      "front": "¿Crees que harán un seguimiento de nuestra sugerencia sobre el pago de las horas extra?",
+      "back": "Do you think they'll follow up on our suggestions regarding overtime pay?",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-031",
+      "front": "Pinceladas como ésas son propias del período impresionista.",
+      "back": "Brush strokes like that are suggestive of the Impressionist period.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-032",
+      "front": "La tensión alta es indicio de problemas de corazón.",
+      "back": "High blood pressure is suggestive of heart problems.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-033",
+      "front": "Una pérdida de peso tan repentina sugiere un desorden alimenticio.",
+      "back": "Such sudden weight loss is suggestive of an eating disorder.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-034",
+      "front": "Lola hizo un gesto muy insinuante y se alejó caminando.",
+      "back": "Lola made a very suggestive gesture and walked off.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-035",
+      "front": "Él hizo un comentario insinuante y se alejó. ¡Eso es acoso sexual!",
+      "back": "He made a suggestive remark and walked off. That's sexual harassment!",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-036",
+      "front": "Le echó una mirada insinuante y se alejó lentamente.",
+      "back": "She gave him a suggestive look and walked off slowly.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-037",
+      "front": "Roxanne guiñó el ojo de manera provocativa y se marchó.",
+      "back": "Roxanne winked suggestively and strolled off.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-038",
+      "front": "Mientras se marchaba, ella se dio la vuelta y lo miró de manera insinuante.",
+      "back": "As she strolled off, she turned around and looked at him suggestively.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-039",
+      "front": "Vestirse de manera provocativa en el lugar de trabajo está estrictamente prohibido.",
+      "back": "Dressing suggestively in the workplace is strictly forbidden.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-040",
+      "front": "¡Eres tan influenciable! Ten cuidado porque se aprovecharán de ti.",
+      "back": "You're so suggestible! Be careful or they'll take advantage of you.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-041",
+      "front": "No le dejes solo, tiene sólo cinco años y todavía es muy influenciable.",
+      "back": "Don't leave him alone, he's only five and he's still very suggestible.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-042",
+      "front": "Se metió en las drogas porque es muy influenciable.",
+      "back": "He got involved in drugs because he's so suggestible.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-043",
+      "front": "Un aumento de peso así de repentino sugiere un problema de tiroides.",
+      "back": "Such sudden weight gain is suggestive of a thyroid problem.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-044",
+      "front": "¡Su forma de andar es bastante provocativa!",
+      "back": "The way she moves is quite suggestive!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-045",
+      "front": "Vigila a tu hermano pequeño. Todavía es muy influenciable.",
+      "back": "Watch out for your little brother. He's still very suggestible.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-046",
+      "front": "Hay muchas pruebas que indican que el gobierno fue negligente.",
+      "back": "There's a lot of evidence to suggest that the government was negligent.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-047",
+      "front": "Hay una buena cantidad de pruebas que sugieren que ha habido juego sucio.",
+      "back": "There's a good amount of evidence to suggest foul play.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-048",
+      "front": "Hay muchas pruebas que sugieren que ha habido corrupción.",
+      "back": "There's plenty of evidence to suggest corruption.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-049",
+      "front": "Hay pocos indicios que indiquen un nuevo acercamiento en su estilo.",
+      "back": "There's little that suggests a new approach in its style.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-050",
+      "front": "Hay pocos indicios en su construcción que indiquen que se haya escatimado.",
+      "back": "There's little in its construction that suggests skimping.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-051",
+      "front": "Hay muy pocos rasgos en su diseño que indiquen innovación.",
+      "back": "There's little in its design that suggests innovation.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-052",
+      "front": "Esperemos. Hay muy pocas cosas que indiquen que necesitamos actuar ahora.",
+      "back": "Let's hold off. There's little to suggest that we need to act now.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-053",
+      "front": "Había pocos indicios de que hubieran estado ahí, por lo que nos fuimos.",
+      "back": "There was little to suggest that they'd been there so we left.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-054",
+      "front": "Había pocos indicios de que hubiera estado trabajando bien, así que la despedimos.",
+      "back": "There was little to suggest she'd been working well so we let her go.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-055",
+      "front": "No hay nada que indique que el ámbito del proyecto necesite ampliarse.",
+      "back": "There's nothing to suggest the scope of the project needs to be wider.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-056",
+      "front": "Él dijo que no hay nada que sugiera que ha habido corrupción en ningún nivel.",
+      "back": "He said that there's nothing to suggest corruption at any level.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-057",
+      "front": "Afortunadamente, no había nada que indicara un juego sucio de ningún tipo.",
+      "back": "Thankfully, there was nothing to suggest foul play of any sort.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-058",
+      "front": "No hay nada que indique un aumento. Tampoco hay nada que indique un descenso.",
+      "back": "There's nothing to suggest an increase. Nor is there anything to suggest a decrease.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-059",
+      "front": "No hay nada que indique que seremos despedidos. Tampoco hay nada que indique que seguiremos.",
+      "back": "There's nothing to suggest we'll be fired. Nor is there anything to suggest we'll be kept on.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-060",
+      "front": "No hay nada que indique que ellos cooperarán. Tampoco hay nada que indique que no lo harán.",
+      "back": "There's nothing to suggest they'll cooperate. Nor is there anything to suggest they won't.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-061",
+      "front": "Propusimos trasladar la conferencia a Londres, pero nos lo echaron por tierra.",
+      "back": "We proposed moving the conference to London, but they shot us down.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-062",
+      "front": "¿Cómo podrías incluso pensar en proponer trasladarlo a Londres?",
+      "back": "How could you even think of proposing moving it to London?",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-063",
+      "front": "¿Podría atreverme a proponer que traslademos la conferencia a Londres?",
+      "back": "Could I be so bold as to propose that we move the conference to London?",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-064",
+      "front": "Ocurrieron un par de cosas la semana pasada que dieron a entender que había habido juego sucio.",
+      "back": "A couple of things happened that week that hinted at foul play.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-065",
+      "front": "Él dio a entender que haría otra obra el año que viene, pero no nos lo confirmó.",
+      "back": "He hinted at putting on another play next year but he wouldn't confirm it.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-066",
+      "front": "Ellos dieron a entender que bajarían los sueldos, pero no confirmaron nada.",
+      "back": "They hinted at lowering salaries but they wouldn't confirm anything.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-067",
+      "front": "Mira, has estado soltando indirectas todo el mes. ¡Sé lo que quieres para tu cumpleaños!",
+      "back": "Look, you've been dropping hints all month. I know what you want for your birthday!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-068",
+      "front": "Creo que él va a pedirle la mano. Ha estado soltando indirectas durante un tiempo.",
+      "back": "I think he's going to propose. He's been dropping hints for a while.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-069",
+      "front": "Han estado soltando indirectas sobre que puede que haya una vacante en el departamento financiero en breve.",
+      "back": "They've been dropping hints that there might be an opening in Finance soon.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-070",
+      "front": "Sally dejó caer que su jefe podría estar buscando más personal.",
+      "back": "Sally let on that her boss might be looking for more staff.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-071",
+      "front": "¿Dejaron caer que podrían poner otro musical el año que viene?",
+      "back": "Did they let on that they might put on another musical next year?",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-072",
+      "front": "Dejaron caer que iban a ir a la fiesta, pero al final no fueron.",
+      "back": "They let on that they were going to go to the party, but they never did.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-073",
+      "front": "Todo esto no sólo sugiere que ha habido corrupción, ¡sino que apesta a corrupción!",
+      "back": "The whole thing doesn't just suggest corruption, it smacks of corruption!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-074",
+      "front": "Era una presentación descuidada. ¡Apestaba a falta de preparación!",
+      "back": "It was a sloppy presentation. It smacked of a lack of preparation!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-075",
+      "front": "Organizar una reunión por la tarde de un viernes no sugiere que vayan a echar a alguien, ¡sino que apesta a ello!",
+      "back": "Calling a meeting on Friday evening doesn't suggest someone getting fired, it smacks of it!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-076",
+      "front": "Sé que no estás de acuerdo con la medida, pero será sugerida en la reunión de mañana.",
+      "back": "I know you don't agree with the measure, but it's going to be suggested in tomorrow's meeting.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-077",
+      "front": "Algo será sugerido en la quedada de mañana que sorprenderá a la gente.",
+      "back": "Something's going to be suggested at tomorrow's get-together that will surprise people.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-078",
+      "front": "¿Mi idea será sugerida en algún momento?",
+      "back": "Is my idea going to be suggested at any stage?",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-079",
+      "front": "Unas cuantas personas sugirieron que la empresa necesitaba diversificarse.",
+      "back": "It was suggested by a few people that the company needed to diversify.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-080",
+      "front": "Se sugirió que hiciésemos una quedada el domingo. ¿Qué piensas?",
+      "back": "It was suggested that we have a get-together on Sunday. What do you think?",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-081",
+      "front": "Papá sugirió que pasáramos la Navidad en el extranjero. ¿Tú qué piensas?",
+      "back": "Spending Christmas abroad was suggested by dad. What do you think?",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-082",
+      "front": "Se ha sugerido más de una vez que este comportamiento es inapropiado.",
+      "back": "It's been suggested more than once that his behaviour is inappropriate.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-083",
+      "front": "Se ha sugerido que ella se viste de manera muy provocativa.",
+      "back": "It's been suggested that she dressed too suggestively.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-084",
+      "front": "Esa idea se ha sugerido anteriormente. ¡No la llevarán a cabo!",
+      "back": "That idea's been suggested before. They won't go for it!",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-085",
+      "front": "Creo que habrían llevado a cabo la idea si se hubiese sugerido.",
+      "back": "I think they would have gone for the idea, if it had been suggested.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-086",
+      "front": "Si se hubiese sugerido, yo habría estado dispuesta a pasar la Navidad en el extranjero.",
+      "back": "If it had been suggested, I would have been up for spending Christmas abroad.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-087",
+      "front": "¿Crees que habrían aceptado la propuesta si se hubiese sugerido?",
+      "back": "Do you think they'd have gone for the proposal, if it had been suggested?",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-088",
+      "front": "La idea no se habría sugerido si tú no hubieses venido.",
+      "back": "The idea wouldn't have been suggested if you hadn't come.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-089",
+      "front": "Un cambio tan radical no se habría sugerido si hubiésemos generado beneficios.",
+      "back": "Such a radical change wouldn't have been suggested if we had made a profit.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-090",
+      "front": "No se hubiese sugerido ningún cambio si no hubieses estado en la conferencia.",
+      "back": "No changes would have been suggested if you hadn't been at the conference.",
+      "sourcePage": 73
+    }
+  ]
+}
