@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-119",
+  "bookTitle": "Libro 119",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Él admite el delito.",
+      "back": "He admits to the crime.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Vale, vale. ¡Admito que he robado tu plátano!",
+      "back": "OK, OK, I admit to stealing your banana!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "¿Van a admitir haberlo hecho?",
+      "back": "Are they going to admit to doing it?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Para que te dejen entrar en el edificio tienes que llamar al timbre.",
+      "back": "To be admitted into the building you have to ring the bell.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "Para que te dejen entrar en el club, tienes que decir la contraseña.",
+      "back": "To be admitted into the club, you have to say the password.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "Para que te dejen entrar en la fiesta, tienes que tener una invitación.",
+      "back": "To be admitted into the party, you have to have an invite.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "¡Me has ganado! Admito la derrota.",
+      "back": "You beat me! I admit defeat.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Yo soy mejor que tú. Admite la derrota.",
+      "back": "I'm better than you! Admit defeat.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "¡Me daré por vencido si realmente me ganas!",
+      "back": "I'll admit defeat if you actually beat me!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Le están ingresando en el hospital mientras hablamos.",
+      "back": "He is being admitted to hospital as we speak.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "¿Le van a ingresar en un centro para mayores?",
+      "back": "Is he going to be admitted to a care home?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Los están ingresando en la unidad de cuidados intensivos (UCI) ahora mismo.",
+      "back": "They are being admitted into intensive care as we speak.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Debo reconocer que tienes razón.",
+      "back": "I must admit you're right.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "Él debe reconocer que tenemos razón esta vez.",
+      "back": "He must admit we're right this time.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "¡Tienen que reconocer que ahora están equivocados!",
+      "back": "They have to admit they're wrong now!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "¡Este papel de cocina absorbe mucho líquido!",
+      "back": "This kitchen roll absorbs loads of liquid!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "El papel higiénico no absorberá esa agua; necesitas papel de cocina.",
+      "back": "Toilet roll won't absorb that water; you need kitchen roll.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Esta esponja absorbe el doble de humedad.",
+      "back": "This sponge absorbs twice the moisture.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Los niños siempre absorben todo lo que les rodea.",
+      "back": "Children always absorb everything around them.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "Los estudiantes absorben mucha información en sus clases.",
+      "back": "The students absorb lots of information in their classes.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "¡Estoy siempre absorbido por mis propios pensamientos!",
+      "back": "I'm always absorbed in my own thoughts!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "Ella está intentando encajar el golpe del accidente.",
+      "back": "She's trying to absorb the shock of the accident.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "Estas zapatillas deportivas ayudan a amortiguar los golpes cuando corres.",
+      "back": "These trainers help by absorbing the shock when you run.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "El parachoques amortigua los golpes en un accidente de coche.",
+      "back": "The bumper absorbs a lot of the shock in a car accident.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Los minerales se absorben por la piel.",
+      "back": "The minerals are absorbed into the skin.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "Las bacterias se absorben por el intestino.",
+      "back": "The bacteria are absorbed into the intestine.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "La pintura se absorbe por el material.",
+      "back": "The paint is absorbed into the material.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "Esta pastilla ayuda a tu cuerpo con la absorción de calcio.",
+      "back": "This pill helps your body with the absorption of calcium.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "¡Este papel de cocina promete absorción máxima!",
+      "back": "This kitchen roll promises maximum absorption!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "El café puede afectar a la absorción de hierro.",
+      "back": "Coffee can affect iron absorption.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "Le admiras, ¿no?",
+      "back": "You admire him, don't you?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "Él le admira, ¿no?",
+      "back": "He admires him, doesn't he?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "Ella les admira, ¿no?",
+      "back": "She admires them, doesn't she?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "¿Admiras su talento artístico (de él)?",
+      "back": "Do you admire his artistic talent?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "¿Él admira su ética laboral (de ellos)?",
+      "back": "Does he admire their work ethic?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "¿Le admiran o le envidian simplemente?",
+      "back": "Do they admire him or just envy him?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "Admiro mucho cómo Ian trata con la gente.",
+      "back": "I really admire how Ian relates to people.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "Cassandra admira mucho cómo John empatiza con la gente.",
+      "back": "Cassandra really admires how John empathizes with people.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "Helen admira mucho cómo su hermana maneja a la gente.",
+      "back": "Helen really admires how her sister deals with people.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "No los admiro en lo más mínimo.",
+      "back": "I don't admire them in the slightest.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "Ella no les admira en absoluto.",
+      "back": "She doesn't admire them at all.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Él no les admira en lo más mínimo.",
+      "back": "He doesn't admire them in the least.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "(Ella) No simplemente le admira, le idolatra.",
+      "back": "She doesn't just admire him, she idolizes him.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "(Él) La admira tanto que creo que la idolatra.",
+      "back": "He admires her so much that I think he idolizes her.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "(Ella) Le admira tanto, y él la idolatra.",
+      "back": "She really admires him, and he idolizes her.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "¡¿Cómo puede alguien abandonar gatitos?!",
+      "back": "How can anyone abandon kittens?!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "¡¿Cómo pueden unos padres abandonar a su propio hijo?!",
+      "back": "How can parents abandon their own child?!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "¡¿Qué tipo de persona abandona su coche en el medio de la carretera?!",
+      "back": "What kind of a person abandons their car in the middle of the road?!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "Vamos a abandonar el plan A y seguir con el plan B.",
+      "back": "We're abandoning plan A and going with plan B.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "El gobierno va a abandonar su política social progresiva.",
+      "back": "The government is abandoning their progressive social policy.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "Voy a abandonar mi idea de ir a Asia esta primavera.",
+      "back": "I'm abandoning my idea of going to Asia this spring.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "(Él) Dejó el curso después de dos meses.",
+      "back": "He abandoned the course after two months.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "(Ella) Dejó el colegio cuando tenía 16 años.",
+      "back": "She abandoned school when she was 16.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "(Él) Dejó la universidad después de dos cuatrimestres.",
+      "back": "He abandoned university after two terms.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "¡Fíjate en ese pobre gatito abandonado!",
+      "back": "Look at that poor abandoned kitten!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "¡Fíjate en esa casa abandonada! ¡Parece encantada!",
+      "back": "Look at that abandoned house! It looks haunted!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "¡Fíjate en ese coche abandonado en medio de la carretera!",
+      "back": "Check out that abandoned car in the middle of the road!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "Van a abandonar el partido por causa de la lluvia.",
+      "back": "They're abandoning the match because of the rain.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "Vamos a abandonar el plan por causa de los problemas.",
+      "back": "We're abandoning the plan because of the problems.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "(Ella) Va a abandonar el viaje por causa de sus compromisos laborales.",
+      "back": "She's abandoning the trip because of her work commitments.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Mi hermana siente adoración por su sobrina.",
+      "back": "My sister adores her niece.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "Mi hermano siente adoración por su sobrino.",
+      "back": "My brother adores his nephew.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Tanto mi hijo como mi hija sienten adoración por sus abuelos.",
+      "back": "My son and daughter both adore their grandparents.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "¡A Karl le encantan las palomitas y las golosinas!",
+      "back": "Karl adores popcorn and sweets!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "A Harry le encantan las carreras de Fórmula 1.",
+      "back": "Harry adores Formula 1 racing.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "A mi marido le encantan el baloncesto y las carreras de coches.",
+      "back": "My husband adores basketball and motor racing.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "Me encanta comer chocolate.",
+      "back": "I adore eating chocolate.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "A él le encanta ir a la playa.",
+      "back": "He adores going to the beach.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "Al tío Tim le encanta tocar el piano.",
+      "back": "Uncle Tim adores playing the piano.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "Clara tiene a su tía en un pedestal.",
+      "back": "Clara thinks the world of her aunt.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Thomas tiene a su tío Bruce en un pedestal.",
+      "back": "Thomas thinks the world of his Uncle Bruce.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "Mi mujer tiene a sus nietos en un pedestal.",
+      "back": "My wife thinks the world of her grandchildren.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Dean adora a sus primos. Los tiene en un pedestal.",
+      "back": "Dean adores his cousins. He thinks the world of them.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "¡Penny adora cualquier cosa que tenga que ver con las carreras de caballos!",
+      "back": "Penny adores anything to do with horse racing!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "Me gusta comer cosas saladas, pero me encantan los dulces.",
+      "back": "I like eating savory things but I adore sweet things.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "Nos aconsejan traer ropa de abrigo.",
+      "back": "They advise us to bring warm clothes.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Les aconsejo reservar los billetes pronto.",
+      "back": "I advise them to book their tickets early.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Ella les aconseja llegar allí pronto.",
+      "back": "She advises them to get there early.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "Les aconsejo no escucharle (a ella).",
+      "back": "I advise them not to listen to her.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "Ella nos aconseja no ir allí solos.",
+      "back": "She advises us not to go there alone.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "Les aconsejamos no comer carne allí.",
+      "back": "We advise them not to eat the meat there.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "Ella nos aconseja que no viajemos allí.",
+      "back": "She advises us against travelling there.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Él nos aconseja que no nos fiemos de ellos.",
+      "back": "He advises us against trusting them.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "Te aconsejo que no uses esa marca.",
+      "back": "I advise you against using that brand.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "Ella nos va a aconsejar sobre dónde ir.",
+      "back": "She is going to give us advice on where to go.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "Él nos va a aconsejar sobre qué comprar.",
+      "back": "He is going to give us advice on what to buy.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "Ellos nos van a aconsejar sobre cómo llegar allí.",
+      "back": "They are going to give us advice on how to get there.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "¡Necesito algún consejo!",
+      "back": "I need some advice!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "¿Tienes algún consejo para mí?",
+      "back": "Do you have any advice for me?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Tengo un consejo para ti... ¡Trae un abrigo!",
+      "back": "I have some advice for you... Bring a coat!",
+      "sourcePage": 17
+    }
+  ]
+}
