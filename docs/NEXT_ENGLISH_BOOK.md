@@ -1,8 +1,12 @@
-# Siguiente libro de inglés — prompt de arranque en sesión limpia
+# Siguientes libros de inglés — prompt de arranque en sesión limpia
 
 Pega esto tal cual en una sesión nueva (después de `/clear`). No hace falta nada más:
 
-> Procesa el siguiente libro de inglés pendiente siguiendo `docs/NEXT_ENGLISH_BOOK.md`.
+> Procesa los siguientes tres libros de inglés pendientes siguiendo `docs/NEXT_ENGLISH_BOOK.md`.
+
+Son **tres libros por sesión**, uno detrás de otro, repitiendo los pasos 1–5 completos
+para cada uno (incluido su propio commit y push). Si sólo quieres uno, pide «el siguiente
+libro» en singular.
 
 ---
 
@@ -79,13 +83,21 @@ git push origin main
 ```
 **Sin trailer de coautoría.**
 
-### 6. Parar
-Un libro por sesión. Al terminar, decirle al usuario que haga `/clear` y vuelva a pegar
-el prompt de arriba para el siguiente.
+### 6. Siguiente libro, o parar
+**Tres libros por sesión.** Al terminar un libro, volver al paso 1 con el siguiente
+(un commit y un push por libro, nunca los tres juntos). Entre libro y libro no hace
+falta releer esta guía ni reconstruir nada: el `.ocr.txt` del libro anterior ya no se
+necesita, así que no hay que volver a mirarlo.
+
+Después del tercero, decirle al usuario que haga `/clear` y vuelva a pegar el prompt
+de arriba para la siguiente tanda. Si un libro se atasca (OCR malo, pliegos 2-en-1,
+layout raro), terminar los que sí salgan, decir cuál ha quedado pendiente y por qué,
+y no gastar la sesión peleándose con él.
 
 ---
 
 ## Coste por libro (medido)
 ~40k tokens de entrada (el `.ocr.txt`) + ~8k de salida (el TSV) de contenido puro.
-Con el overhead del agente, una sesión limpia por libro se queda muy por debajo
-de lo que cuesta arrastrar 10 libros en el mismo contexto.
+Tres libros son unos ~145k de contenido, que caben de sobra en una sesión; lo que
+no cabe es la colección entera, así que el `/clear` cada tres libros sigue siendo
+necesario.
