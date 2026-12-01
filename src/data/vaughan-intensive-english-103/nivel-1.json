@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-103",
+  "bookTitle": "Libro 103",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "¡Por favor, déjame que te lo explique!",
+      "back": "Please, let me explain!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Sólo déjame que te lo explique, ¡por favor!",
+      "back": "Just let me explain, please!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "¡Déjale explicarlo!",
+      "back": "Let him explain!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "¡Puedo explicártelo!",
+      "back": "I can explain!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "Espera, espera, ¡puedo explicarlo!",
+      "back": "Wait, wait, I can explain!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "Lo prometo, ¡puedo explicarlo! Sólo déjame explicarlo, ¡por favor!",
+      "back": "I promise, I can explain! Just let me explain, please!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Espera un segundo. ¡Sólo déjame explicártelo!",
+      "back": "Hang on a minute. Just let me explain!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Puedo explicártelo si esperas sólo un minuto.",
+      "back": "I can explain if you just hang on a minute.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "¡Déjame explicártelo! Espera sólo un minuto, ¡por favor!",
+      "back": "Let me explain! Just hang on a minute, please!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Espera un minuto para que pueda explicártelo.",
+      "back": "Hang on a minute so that I can explain.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Sólo espera un segundo para que pueda explicártelo, ¡por favor!",
+      "back": "Just hang on a second so that I can explain, please!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Sólo espera un momento para que pueda explicártelo.",
+      "back": "Just hang on a moment so that I can explain.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "¡No hay necesidad de explicarlo! ¡Lo entiendo!",
+      "back": "No need to explain! I understand!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "Lo entiendo. ¡No hay necesidad de explicarlo!",
+      "back": "I get it. No need to explain!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "Está claro como el agua. ¡No hay necesidad de explicarlo!",
+      "back": "It's crystal clear. No need to explain!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "Liz va a explicar el plan.",
+      "back": "Liz is going to explain the plan.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Jerry va a explicar las razones.",
+      "back": "Jerry's going to explain the reasons.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Y Phyllis va a explicar los cambios.",
+      "back": "And Phyllis is going to explain the changes.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Déjame explicarte por qué soy infeliz.",
+      "back": "Let me explain why I'm unhappy.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "Puedo explicarte por qué ella es infeliz.",
+      "back": "I can explain why she's unhappy.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "Espera un minuto para que pueda explicarte por qué soy infeliz.",
+      "back": "Hang on a minute so that I can explain why I'm unhappy.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "¿Puedes explicarlo de nuevo, por favor?",
+      "back": "Can you explain it again, please?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "Pregúntale si puede explicarlo de nuevo.",
+      "back": "Ask him if he can explain it again.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "No puedo explicarlo de nuevo; no tengo tiempo.",
+      "back": "I can't explain it again; I don't have time.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Tengo que explicar algo.",
+      "back": "I have to explain something.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "Ella tiene que explicar algo.",
+      "back": "She has to explain something.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "Tenemos que explicar algo importante.",
+      "back": "We have to explain something important.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "No tienes que explicar nada. Lo entiendo.",
+      "back": "You don't have to explain anything. I get it.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "No hay necesidad de explicar nada. ¡Está claro como el agua!",
+      "back": "No need to explain anything. It's crystal clear!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "Lo entendemos. ¡No hay necesidad de explicar nada!",
+      "back": "We understand. No need to explain anything!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "¿Me puedes explicar este asunto?",
+      "back": "Can you explain the issue to me?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "¿Me puedes explicar este proceso?",
+      "back": "Can you explain the process to me?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "¿Me puedes explicar el problema, por favor?",
+      "back": "Can you explain the problem to me, please?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "Explícale el asunto a él cuando tengas la oportunidad.",
+      "back": "Explain the issue to him, when you get a chance.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "¿Puedes explicarle a él el proceso cuando tengas la oportunidad?",
+      "back": "Can you explain the process to him when you get a chance?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "Puedo explicarle a él el problema cuando tenga la oportunidad.",
+      "back": "I can explain the problem to him when I get a chance.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "Tengo que explicarte algo.",
+      "back": "I have to explain something to you.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "Tengo que explicarte algo importante.",
+      "back": "I have to explain something important to you.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "¿Puedes esperar un minuto? Tengo que explicarte algo.",
+      "back": "Can you hang on a minute? I have to explain something to you.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "¿Puedes explicárselo a ellos nuevamente, por favor?",
+      "back": "Can you explain it to them again please?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "Explícaselo de nuevo a ellos cuando tengas la oportunidad.",
+      "back": "Explain it to them again when you get a chance.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Tengo que volver a explicárselo a ellos.",
+      "back": "I have to explain it to them again.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "Puedo explicárselo a él, pero no a ella.",
+      "back": "I can explain it to him but I can't explain it to her.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Puedo explicarle el problema a ella cuando tenga la oportunidad.",
+      "back": "I can explain the problem to her when I get a chance.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "Pídele a ella que espere un segundo. Tengo que explicarle algo.",
+      "back": "Ask her to hang on a second. I have to explain something to her.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "Lo explicaré tan sencillamente como sea posible.",
+      "back": "I'm going to explain it as simply as possible.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "Es complicado, por lo que ella lo explicará tan sencillamente como sea posible.",
+      "back": "It's complicated so she's going to explain it as simply as possible.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "Lo vamos a explicar tan sencillamente como sea posible, no te preocupes.",
+      "back": "We're going to explain it as simply as possible, don't worry.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "Lo explicaré tan rápidamente como sea posible.",
+      "back": "I'll explain it as quickly as possible.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "Sé que tienes prisa. Lo explicaré tan rápidamente como sea posible.",
+      "back": "I know you're in a hurry. I'll explain it as quickly as possible.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "¿Lo explicarás tan rápidamente como sea posible? Tengo prisa.",
+      "back": "Will you explain it as quickly as possible? I'm in a hurry.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "Se lo explicaré a ella tan lentamente como sea posible.",
+      "back": "I'm going to explain it to her as slowly as possible.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "Ella me lo explicará tan lentamente como sea posible.",
+      "back": "She's going to explain it to me as slowly as possible.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "Se lo explicarán a él tan lentamente como sea posible. ¡No lo comprende!",
+      "back": "They're going to explain it to him as slowly as possible. He doesn't get it!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "Lo explicaré tan claramente como sea posible, pero no creo que ella lo entienda.",
+      "back": "I'll explain it as clearly as possible but I don't think she'll understand it.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Lo explicaremos tan claramente como sea posible, pero no creemos que lo entiendan.",
+      "back": "We'll explain it as clearly as possible but we don't think they'll get it.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "Se lo explicará a él tan claramente como sea posible. No lo entiende.",
+      "back": "She's going to explain it to him as clearly as possible. He doesn't understand it.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "Lo explicaré tan sencillo como pueda.",
+      "back": "I'm going to explain it as simply as I can.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "Ella me lo explicará tan lentamente como pueda.",
+      "back": "She's going to explain it to me as slowly as she can.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "Se lo explicaremos tan claramente como podamos, pero no creemos que lo entiendan.",
+      "back": "We'll explain it as clearly as we can but we don't think they'll get it.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "¡John! ¡Explícate!",
+      "back": "John! Explain yourself!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "Mary, ¿qué estás haciendo? ¡Explícate!",
+      "back": "Mary, what are you doing? Explain yourself!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Suzie, ¿qué está pasando? ¡Explícate!",
+      "back": "Suzie, what's going on? Explain yourself!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "¡Explícate enseguida!",
+      "back": "Explain yourself at once!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "Llegas tarde. ¡Explícate enseguida!",
+      "back": "You're late. Explain yourself at once!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "¿Qué está pasando aquí? ¡Explícate enseguida!",
+      "back": "What's going on here? Explain yourself at once!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "No hemos terminado el proyecto y ahora tenemos que dar explicaciones.",
+      "back": "We haven't finished the project and now we have to explain ourselves.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "Tenemos que explicarnos enseguida.",
+      "back": "We have to explain ourselves at once.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "Llegamos tarde al colegio y ahora tenemos que dar una explicación.",
+      "back": "We're late for school and now we have to explain ourselves.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "No tengo que explicarme. ¡No es mi culpa!",
+      "back": "I don't have to explain myself. It's not my fault!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Es mi culpa, por lo que ahora tengo que explicarme.",
+      "back": "It's my fault so now I have to explain myself.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "Pero si no es mi culpa. ¿Por qué tengo que explicarme?",
+      "back": "But it's not my fault. Why do I have to explain myself?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Creo que tengo algunas explicaciones que dar.",
+      "back": "I think I have some explaining to do.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "¡Llegas tarde de nuevo! Tienes algunas explicaciones que dar.",
+      "back": "You're late again! You have some explaining to do.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "¡No hemos terminado el proyecto y ahora tenemos algunas explicaciones que dar!",
+      "back": "We haven't finished the project and now we have some explaining to do!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "¡Ha sido una explicación perfecta!",
+      "back": "What a perfect explanation!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "¡Qué explicación tan útil! ¡Gracias!",
+      "back": "What a useful explanation! Thanks!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "¡Ha sido una explicación excelente!",
+      "back": "What an excellent explanation!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "¿Puedes darme una explicación, por favor?",
+      "back": "Can you give me an explanation, please?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "¿Puedes darles una explicación?",
+      "back": "Can you give them an explanation?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "¿Puedes darme una explicación de esta teoría?",
+      "back": "Can you give me an explanation of this theory?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "Necesitamos una breve explicación.",
+      "back": "We need a brief explanation.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Necesitamos una breve explicación de la teoría.",
+      "back": "We need a brief explanation of the theory.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "¿Puedes darme una breve explicación?",
+      "back": "Can you give me a brief explanation?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "Tu decisión requiere una explicación.",
+      "back": "Your decision requires an explanation.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "¿Requiere la decisión una explicación?",
+      "back": "Does the decision require an explanation?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "Creo que su decisión (de él) requiere de una explicación.",
+      "back": "I think his decision requires an explanation.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Tu decisión requiere una explicación adicional.",
+      "back": "Your decision requires further explanation.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "¿Requiere una explicación adicional?",
+      "back": "Does it require further explanation?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Creemos que necesita una explicación adicional.",
+      "back": "We think it requires further explanation.",
+      "sourcePage": 17
+    }
+  ]
+}

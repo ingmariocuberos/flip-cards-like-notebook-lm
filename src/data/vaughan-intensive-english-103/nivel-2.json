@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-103",
+  "bookTitle": "Libro 103",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "Tienes que explicármelo.",
+      "back": "You have to explain it to me.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "Ellos tienen que explicárnoslo.",
+      "back": "They have to explain it to us.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "Ella tiene que explicárselo a él.",
+      "back": "She has to explain it to him.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "No tengo que explicarles nada.",
+      "back": "I don't have to explain anything to them.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "No tienes que explicarles tu idea.",
+      "back": "You don't have to explain your idea to them.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "Ella no tiene que explicármelo.",
+      "back": "She doesn't have to explain it to me.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "No quiero explicarte el problema otra vez.",
+      "back": "I don't want to explain the problem to you again.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "Ellos no quieren explicarme eso otra vez.",
+      "back": "They don't want to explain that to me again.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "Ella no quiere explicarle a él el plan otra vez.",
+      "back": "She doesn't want to explain the plan to him again.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "No quiero tener que explicártelo otra vez.",
+      "back": "I don't want to have to explain it to you again.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "No queremos tener que explicárselo a ella otra vez.",
+      "back": "We don't want to have to explain that to her again.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "Ella no quiere tener que explicarme la programación otra vez.",
+      "back": "She doesn't want to have to explain the schedule to me again.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "No quiero tener que explicarte lo que está pasando otra vez.",
+      "back": "I don't want to have to explain what's going on to you again.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Ella no quiere explicarles lo que está pasando.",
+      "back": "She doesn't want to have to explain what's going on to them.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "Ella no quiere explicarle a ella lo que está pasando.",
+      "back": "She doesn't want to have to explain what's going on to her.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Él se lo explicó a ella despacio.",
+      "back": "He explained it to her slowly.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "Luego ella se lo explicó a él.",
+      "back": "Then, she explained it to him.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "Y luego, él nos lo explicó.",
+      "back": "And then, he explained it to us.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "Ella le explicó el problema a su marido pacientemente.",
+      "back": "She patiently explained the problem to her husband.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "Ella se lo explicó todo a su marido pacientemente.",
+      "back": "She patiently explained everything to her husband.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "Ella le explicó el horario a su marido pacientemente.",
+      "back": "She patiently explained the schedule to her husband.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "Ella se lo explicó a su marido y luego él se lo explicó a todos los demás.",
+      "back": "She explained it to her husband and then he explained it to everyone else.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "Ella le explicó el problema a todos los demás.",
+      "back": "She explained the issue to everyone else.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "Él le explicó el problema a todos los demás muy rápido.",
+      "back": "He explained the problem to everyone else very quickly.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Ya lo he explicado. ¡No tengo que decirlo otra vez!",
+      "back": "I've already explained. I don't have to say it again!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "Ella ya explicó tanto como pudo.",
+      "back": "She's already explained as much as she could.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "Ya lo han explicado todo, ¿no?",
+      "back": "They've already explained everything, haven't they?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "Ya lo he explicado algunas veces. ¡Espero que no tenga que decirlo otra vez!",
+      "back": "I've already explained it a few times. I hope I don't have to say it again!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Escucha, ya te lo he explicado algunas veces. ¿Por qué no lo entiendes?",
+      "back": "Listen, I've already explained it to you a few times. Why don't you understand?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Fran ya le ha explicado todo a su marido (de ella) algunas veces.",
+      "back": "Fran has already explained everything to her husband a few times.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "¿Puedes explicar qué está pasando?",
+      "back": "Could you explain what's happening?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "¿Puedes explicar qué piensas?",
+      "back": "Could you explain what you think?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "¿Puedes explicar qué diablos estabas pensando?",
+      "back": "Could you explain what on earth you were thinking?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "Yo tenía que explicar por qué nos decidimos contra ello.",
+      "back": "I had to explain why we decided against it.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "Tenían que explicar por qué se decidieron a favor de ello.",
+      "back": "They had to explain why they decided in favour of it.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "¿Tuviste que explicar por qué decidiste no aceptar el trabajo?",
+      "back": "Did you have to explain why you decided not to accept the job?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "¿Me puedes explicar dónde voy para coger el autobús a Valencia?",
+      "back": "Can you explain where I go to catch the bus to Valencia?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "¿Me puedes explicar dónde voy para coger un taxi al aeropuerto?",
+      "back": "Can you explain where I go to catch a taxi to the airport?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "¿Alguien me puede explicar dónde voy para coger un autobús al estadio?",
+      "back": "Can anyone explain where I go to catch a bus to the stadium?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "Ella explicó cómo llegar al estadio.",
+      "back": "She explained how to get to the stadium.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "Ella explicó cómo hacer una tarta de manzana.",
+      "back": "She explained how to make an apple pie.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "Explicaron cómo obtener más de los empleados.",
+      "back": "They explained how to get more out of our employees.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "Explicaron lo importante que era.",
+      "back": "They explained how important it was.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "Ella explicó lo importante que era estar allí a tiempo.",
+      "back": "She explained how important it was to be there on time.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "Él explicó lo sencillo que era obtener más de nuestros empleados.",
+      "back": "He explained how simple it was to get more out of our staff.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "¡Explica por qué no hiciste tus deberes!",
+      "back": "Explain why you didn't do your homework!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "¡Explica por qué no hiciste tus deberes! ¡Venga ya! ¡No tengo todo el día!",
+      "back": "Explain why you didn't do your homework! Come on! I don't have all day!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "Explícale a la clase por qué nunca haces tus deberes, James. No tenemos todo el día.",
+      "back": "Explain to the class why you never do your homework, James. We don't have all day!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "¿Puedes explicarme por qué narices olvidaste hacer tus deberes? ¡Otra vez!",
+      "back": "Can you explain why on earth you forgot to do your homework? Again!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "¿Puedes explicar por qué olvidaste traer tu ropa de gimnasia hoy?",
+      "back": "Can you explain why you forgot to bring your gym clothes today?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "¿Puedes explicar por qué olvidaste pedirle a tu madre que firmara la nota?",
+      "back": "Can you explain why you forgot to get your mother to sign the note?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "¿Podrías explicar por qué dejaste tu ropa de gimnasia nuevamente en casa, Matthew?",
+      "back": "Could you explain why you left your gym clothes at home again, Matthew?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "¿Podrías explicar por qué dejaste tu cuaderno nuevamente en casa?",
+      "back": "Could you explain why you left your notebook at home again?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "¿Podrías explicar por qué demonios dejaste tu mochila del colegio en casa?",
+      "back": "Could you please explain why on earth you left your school bag at home?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "¿Te importaría explicar por qué dejaste la pregunta 4 fuera?",
+      "back": "Would you mind explaining why you left question 4 out?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "¿Te importaría explicar por qué demonios dejaste la parte 2 fuera?",
+      "back": "Would you mind explaining why on earth you left part 2 out?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "¿Te importaría explicar por qué dejaste la página 2 fuera?",
+      "back": "Would you mind explaining why you left out page 2?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "¿Te importaría explicar por qué te saltaste la pregunta 4?",
+      "back": "Would you mind explaining why you skipped question 4?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "¿Te importaría explicar por qué demonios decidiste saltarte la página 2?",
+      "back": "Would you mind explaining why on earth you decided to skip page 2?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "¿Te importaría explicar por qué te saltaste la parte 1?",
+      "back": "Would you mind explaining why you skipped part 1?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "¿Me puedes dar una explicación clara del primer condicional?",
+      "back": "Can you give a clear explanation on the first conditional?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "¿Me puedes dar una explicación concisa del primer condicional?",
+      "back": "Can you give a concise explanation on the first conditional?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "¿Me puedes dar una explicación simple del primer condicional?",
+      "back": "Can you give a simple explanation on the first conditional?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "¿Podrías darme una explicación de cómo hacer una tortilla española?",
+      "back": "Could you please give an explanation of how to make Spanish omelet?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "¿Podrías darme una explicación de cómo hacer una tarta de chocolate?",
+      "back": "Could you please give an explanation of how to make a chocolate cake?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "¿Podrías darme una explicación de cómo hacer una ensalada mixta?",
+      "back": "Could you please give an explanation of how to make a mixed salad?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "¿Podrías dar una explicación sobre el uso de la voz pasiva en inglés?",
+      "back": "Could you provide an explanation on the use of the passive voice in English?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "Por favor, ¿podrías dar una explicación del uso del presente continuo en inglés?",
+      "back": "Could you please provide an explanation on the use of the present continuous in English?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "Por favor, ¿podrías dar una explicación del uso del presente simple en inglés?",
+      "back": "Could you please provide an explanation on the use of the present simple in English?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "¿Puedes explicar lo fácil que es hacer galletas?",
+      "back": "Can you provide an explanation of how easy it is to make biscuits?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "¿Puedes explicar lo difícil que es hacer una sopa de champiñones?",
+      "back": "Can you provide an explanation of how difficult it is to make mushroom soup?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "¿Puedes dar una explicación de lo importante que es leer todos los días?",
+      "back": "Can you please provide an explanation of how important it is to read every day?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "¿Te importaría dar una explicación detallada de lo que sucedió?",
+      "back": "Would you mind providing a detailed explanation of what happened?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "¿Te importaría dar una explicación detallada de lo que sucedió ayer?",
+      "back": "Would you mind providing a detailed explanation of what happened yesterday?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "¿Te importaría dar una explicación detallada de lo que sucedió la semana pasada?",
+      "back": "Would you mind providing a detailed explanation of what happened last week?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "Él se hizo entender bien.",
+      "back": "He got his idea across well.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Él no se está haciendo entender muy bien.",
+      "back": "He isn't getting his ideas across very well.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "¿Él se hizo entender?",
+      "back": "Did he get his idea across?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Él se confundió. No creo que se hiciera entender.",
+      "back": "He got muddled. I don't think he got his point across.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "Él se confundió mucho. No creo que se hiciera entender muy bien.",
+      "back": "He got very muddled. I don't think he got his point across well.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "Parece que él se confundió. ¿Crees que se hizo entender?",
+      "back": "It looks like he got muddled. Do you think he got his point across?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Ellos expresaron su idea claramente.",
+      "back": "They put across their idea clearly.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "No están expresando muy claramente su idea.",
+      "back": "They aren't putting their points across very clearly.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "¿Ellos expresaron claramente su idea?",
+      "back": "Did they put their idea across clearly?",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Se confundieron. Creo que no se entendieron con claridad.",
+      "back": "They got muddled. I don't think they came across clearly.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Se confundieron mucho. No se entendieron con claridad.",
+      "back": "They got very muddled. They didn't come across clearly.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "Creemos que se confundieron y no se entendieron con claridad.",
+      "back": "We thought they got muddled and that they didn't come across clearly.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Él se lo explicó a ella, pero creo que no se hizo entender.",
+      "back": "He explained it to her, but I don't think he got his idea across.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Ellos nos lo explicaron, pero no creo que expresaran bien su punto de vista.",
+      "back": "They explained it to us, but I don't think they put their idea across well.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "Se lo explicamos, pero no estamos seguros de que nos hiciésemos entender con claridad.",
+      "back": "We explained it to them, but we're not sure we got our point across clearly.",
+      "sourcePage": 45
+    }
+  ]
+}
