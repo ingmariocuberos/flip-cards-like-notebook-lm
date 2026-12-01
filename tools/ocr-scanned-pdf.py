@@ -8,6 +8,16 @@ import time
 from pathlib import Path
 
 
+def compiled_binary(script: Path) -> Path:
+    """Compile ocr-scanned-pages.swift once and reuse it on later runs."""
+    binary = script.parent / '.cache' / 'ocr-pages'
+    binary.parent.mkdir(exist_ok=True)
+    if not binary.exists() or binary.stat().st_mtime < script.stat().st_mtime:
+        print(f'Compiling {script.name}', flush=True)
+        subprocess.run(['swiftc', '-O', str(script), '-o', str(binary)], check=True)
+    return binary
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('pages', type=Path, help='Directory produced by render-scanned-pdf.py')
@@ -31,12 +41,10 @@ def main():
     if not pages:
         raise SystemExit('No PNG pages found')
     output = args.pages.with_name(args.pages.name.removesuffix('__pngs') + '.ocr.txt')
-    script = Path(__file__).with_name('ocr-scanned-pages.swift')
+    binary = compiled_binary(Path(__file__).with_name('ocr-scanned-pages.swift'))
 
     with tempfile.TemporaryDirectory(prefix='english-ocr-') as directory:
         temporary = Path(directory)
-        binary = temporary / 'ocr-pages'
-        subprocess.run(['swiftc', str(script), '-o', str(binary)], check=True)
         workers = max(1, min(args.workers, len(pages)))
         groups = [pages[index::workers] for index in range(workers)]
         processes = []

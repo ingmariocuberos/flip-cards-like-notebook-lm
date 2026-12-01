@@ -58,3 +58,4 @@ drive-download-*.zip
 
 # --- Notas internas (workflow privado, no compartir) ---
 sources/WORKFLOW.md
+tools/.cache/
