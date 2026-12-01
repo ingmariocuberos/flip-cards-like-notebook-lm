@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-109",
+  "bookTitle": "Libro 109",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Un, dos, tres... ¡Salta!",
+      "back": "One, two, three... jump!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "¿Estás lista? ¡Salta!",
+      "back": "Ready? Jump!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "¿Estás listo? Vale, un, dos, tres... ¡Salta!",
+      "back": "Are you ready? Ok, one, two, three... jump!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Salta por encima de la pared.",
+      "back": "Jump over the wall.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "Salta por encima de la valla.",
+      "back": "Jump over the fence.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "Salta por encima de la pared y luego salta por encima de la valla.",
+      "back": "Jump over the wall and then, jump over the fence.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Salta de la pared.",
+      "back": "Jump off the wall.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Venga, Lucy, ¡tírate!",
+      "back": "Come on, Lucy, just jump off!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "No es alto, ¡no te preocupes! ¡Simplemente tírate!",
+      "back": "It's not high, don't worry! Just jump off!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Sáltalo.",
+      "back": "Jump over it.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Sólo sáltalo.",
+      "back": "Just jump over it.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "No te preocupes, no es difícil. Simplemente sáltalo.",
+      "back": "Don't worry, it's not difficult. Just jump off it.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "¿Estás lista? Vale, ¡brinca!",
+      "back": "Are you ready? Ok, jump up and down!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "Brinca cinco veces.",
+      "back": "Jump up and down five times.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "Ahora brinca tres veces.",
+      "back": "Now jump up and down three times.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "No te saltes la cola. ¡Es de mala educación!",
+      "back": "Don't skip the queue. It's rude!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Señor, por favor, no se salte la cola. Es de mala educación.",
+      "back": "Don't skip the queue please, sir. It's rude.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Por favor, no se salte la cola, señor.",
+      "back": "Please, don't skip the queue, sir.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "¡Eh! No se salte la cola, señor.",
+      "back": "Hey! Don't jump the queue, sir.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "¡Eh, tú! Eso es de muy mala educación. No te saltes la cola.",
+      "back": "Hey you! That's very rude. Don't jump the queue.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "¡Eh, usted! ¡Señor! Por favor, no se salte la cola. ¡Es de muy mala educación!",
+      "back": "Hey you! Sir! Please don't jump the queue. It's very rude!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "¡Eh, te estoy viendo! No te saltes la cola.",
+      "back": "Hey, I can see you! Don't cut in line.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "Te estoy viendo, ¿sabes? Por favor, no te saltes la cola.",
+      "back": "I can see you, you know. Please, don't cut in line.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "Por favor, no te saltes la cola así. ¡Te estamos viendo!",
+      "back": "Please, don't cut in line like that. We can see you!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Por favor, ¡no te saltes la cola! Odio a la gente que hace eso.",
+      "back": "Please, don't cut in line! I hate people who do that.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "Por favor, ¡no hagas eso! Odio a la gente que se salta la cola así.",
+      "back": "Please don't do that! I hate people who jump the queue like that.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "Por favor, señor, ¡no haga eso! Es de muy mala educación. Odio a la gente que se salta la cola así.",
+      "back": "Please don't do that, sir. It's very rude. I hate people who skip the queue like that.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "Por favor, no te saltes la cola. Es de muy mala educación. ¡Odio cuando la gente hace eso!",
+      "back": "Please don't jump the queue. It's extremely rude. I hate it when people do that!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "Por favor, ¡no hagas eso! Odio cuando la gente se salta la cola así. ¡Es de muy mala educación!",
+      "back": "Please don't do that! I hate it when people skip the queue like that. It's extremely rude!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "¡Dios mío! ¡Odio cuando la gente se salta la cola! Por favor, ¡no hagas eso!",
+      "back": "Oh my god! I hate it when people cut in line! Please, don't do that!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "Jane está saltando a la comba en el jardín.",
+      "back": "Jane is skipping in the garden.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "-¿Dónde está Lucy? -Está saltando a la comba en el jardín.",
+      "back": "- Where's Lucy? - She's skipping in the garden.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "Aahhhh, ¡mira! Debbie está saltando a la comba en el jardín.",
+      "back": "Awww, look! Debbie's skipping in the garden.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "-¿Dónde están Tom y Sally? -Están saltando a la comba en el patio.",
+      "back": "- Where are Tom and Sally? - They're skipping rope in the yard.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "-¿Dónde están los niños? -No te preocupes; están saltando a la comba en el patio.",
+      "back": "- Where are the kids? - Don't worry; they're skipping rope in the yard.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "-¿Dónde están las niñas? -Aahhh, ¡mira! Están saltando a la comba en el patio.",
+      "back": "- Where are the girls? - Aww, look! They're skipping rope in the yard.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "Fíjate en Thomas. ¡Está dando saltitos en el patio!",
+      "back": "Look at Thomas. He's hopping around the patio!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "Lucy está dando saltitos en el jardín como un conejo. Creo que es un juego.",
+      "back": "Lucy's hopping around the garden like a rabbit. I think it's a game.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "-¿Dónde están Michael y Zach? -Están dando saltitos en el patio como conejos.",
+      "back": "- Where are Michael and Zach? - They're hopping around the patio like rabbits.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "-¿Qué está haciendo ella? -Está dando saltitos.",
+      "back": "- What is she doing? - She's hopping up and down.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "-¿Qué estás haciendo? -¡Estoy dando saltitos!",
+      "back": "- What are you doing? - I'm hopping up and down!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "-¿Qué están haciendo los niños? -Están dando saltitos como conejos.",
+      "back": "- What are the kids doing? - They're hopping up and down like rabbits.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "¿Por qué estás saltando con una pierna, Carmen?",
+      "back": "Why are you hopping on one leg, Carmen?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "¿Por qué David está saltando con una pierna?",
+      "back": "Why is David hopping on one leg?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "-¿Por qué Kirsty está saltando con una pierna? -Creo que es un juego.",
+      "back": "- Why is Kirsty hopping up and down on one leg? - I think it's a game.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "¡No puedo saltar más alto!",
+      "back": "I can't jump higher!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "¿Quién puede saltar más alto?",
+      "back": "Who can jump higher?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "¿Quién puede saltar más alto, Kristy o Lucy?",
+      "back": "Who can jump higher, Kristy or Lucy?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "¡Puedo saltar más alto que Lucy!",
+      "back": "I can jump higher than Lucy!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "Debbie puede saltar más alto que Lucy.",
+      "back": "Debbie can jump higher than Lucy.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "¿Quién puede saltar más alto que Freddy?",
+      "back": "Who can jump higher than Freddy?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "¡Mírame, papá! Puedo saltar más alto que él.",
+      "back": "Look at me, dad! I can jump higher than him.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "Podemos saltar más alto que ellos, mamá. ¡Míranos!",
+      "back": "We can jump higher than them, mum. Look at us!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "¡Míralo, Freddy! ¿Puedes saltar más alto que él?",
+      "back": "Look at him, Freddy! Can you jump higher than him?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "Puedo saltar más lejos que Debbie, pero no puedo saltar más lejos que Freddy.",
+      "back": "I can jump further than Debbie but I can't jump further than Freddy.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Sheila puede saltar más lejos que Oliver, pero no puede saltar más lejos que Helen.",
+      "back": "Sheila can jump further than Oliver but she can't jump further than Helen.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "Puedo saltar más lejos que ellos, pero no puedo saltar más lejos que él.",
+      "back": "I can jump further than them but I can't jump further than him.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "Nadie puede saltar más lejos que yo, mamá. ¡Soy la mejor!",
+      "back": "No one can jump farther than me, mum. I'm the best!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "-¿Puedes saltar más lejos que Neil? -¡Por supuesto que puedo! Soy el mejor.",
+      "back": "- Can you jump farther than Neil? - Of course I can! I'm the best.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "Nadie puede saltar más lejos que Kristy. ¡Ella es la mejor!",
+      "back": "No one can jump farther than Kristy. She's the best!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Su hijo hace pellas todos los días, señora Smith.",
+      "back": "Your son skips class every day, Mrs. Smith.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "Su hija hace pellas todos los viernes, señor O'Connor.",
+      "back": "Your daughter skips class every Friday, Mr. O'Connor.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Henry hace pellas todos los lunes, señora Keith.",
+      "back": "Henry skips class every Monday, Mrs. Keith.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "¡Él se salta la clase de Historia todo el tiempo!",
+      "back": "He skips History class all the time!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "¡Mi hija se salta la clase de Inglés todo el tiempo!",
+      "back": "My daughter skips English class all the time!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "Nuestro hijo Matthew se salta la clase de Arte todo el tiempo.",
+      "back": "Our son Matthew skips Art class all the time.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "¿Falta él a clases todos los días?",
+      "back": "Does he skip school every day?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "¿Falta Mary a clases todas las semanas?",
+      "back": "Does Mary skip school every week?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "¿Falta Mary a la clase de Arte y a la clase de Inglés?",
+      "back": "Does Mary skip Art class and English class?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "¿Con qué frecuencia se salta él la clase de Francés?",
+      "back": "How often does he skip his French class?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "¿Con qué frecuencia se salta tu hija la clase de Historia?",
+      "back": "How often does your daughter skip her history class?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "¿Con qué frecuencia se salta ella la clase de Alemán?",
+      "back": "How often does she skip her German class?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "¡Mi hijo no falta a clases! ¡Cómo te atreves!",
+      "back": "My son doesn't skip class! How dare you!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "Mi hijo falta a clases todo el tiempo, pero mi hija no falta a clases.",
+      "back": "My son skips class all the time but my daughter doesn't skip class.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "Harriet no falta a la clase de Francés, pero sí falta a la clase de Alemán.",
+      "back": "Harriett doesn't skip French class but she skips German class.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "¡Me voy a meter de un salto!",
+      "back": "I'm going to jump in!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "¡Mira! ¡Ella se va a meter de un salto!",
+      "back": "Look! She's going to jump in!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "¡Guau! El agua está tibia. ¡Me voy a meter de un salto!",
+      "back": "Wow! The water's warm. I'm going to jump in!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "¿Vas a saltar al lago?",
+      "back": "Are you going to jump into the lake?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "¿Va a saltar (él) al río? El agua está fría.",
+      "back": "Is he going to jump into the river? The water's cold.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "¿Van a saltar al agua?",
+      "back": "Are they going to jump into the water?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "¿Quién va a saltar a la piscina?",
+      "back": "Who's going to jump into the pool?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Venga, ¿quién va a saltar a la piscina conmigo?",
+      "back": "Come on, who's going to jump into the pool with me?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "¿Quién va a saltar primero a la piscina?",
+      "back": "Who's going to jump into the pool first?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "¡Él va a meterse de un salto en lo profundo!",
+      "back": "He's going to jump in at the deep end!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "Mira, mira, (ella) va a meterse de un salto en lo profundo.",
+      "back": "Look, look, she's going to jump in at the deep end.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "¡Oh, Dios mío! Los niños van a meterse de un salto en lo profundo.",
+      "back": "Oh my god! The kids are going to jump in at the deep end.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Parece ser que él va a meterse de un salto en la zona poco profunda.",
+      "back": "It looks like he's going to jump in at the shallow end.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "¡Oh, no! Parece que ellos se meterán de un salto en la zona poco profunda.",
+      "back": "Oh no! It looks like they're going to jump in at the shallow end.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "¡Oh, Dios mío! Parece ser que ella va a meterse de un salto en la zona poco profunda.",
+      "back": "Oh my god! It looks like she's going to jump in at the shallow end.",
+      "sourcePage": 17
+    }
+  ]
+}

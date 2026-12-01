@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-109",
+  "bookTitle": "Libro 109",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "Si yo fuese tú me lanzaría; no tienes nada que perder.",
+      "back": "If I were you I'd jump at the chance, you've got nothing to lose.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-002",
+      "front": "¡Si fuese tú, me lanzaría a por la oportunidad!",
+      "back": "If I were you, I'd jump at the chance!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-003",
+      "front": "A por ello; ¡cualquiera en su sano juicio se lanzaría a por una oportunidad como ésa!",
+      "back": "Go for it; anyone in their right mind would jump at a chance like that!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-004",
+      "front": "Los jefes están dispuestos a esperar un poco más. No quieren estropearlo por adelantarse a los acontecimientos.",
+      "back": "The bosses are keen to wait a while longer. They don't want to ruin it by jumping the gun.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-005",
+      "front": "Creo que es importante mostrar que estamos dispuestos, pero no nos adelantemos a los acontecimientos, ¿no?",
+      "back": "I think it's important to show that we are keen, but let's not jump the gun, shall we?",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-006",
+      "front": "El director está dispuesto a no precipitarse como con el último contrato. Creo que hay mucho riesgo.",
+      "back": "The director is keen not to jump the gun like with the last contract. I think there's a lot more at stake here.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-007",
+      "front": "Todo el mundo está subiéndose al carro con esta moda.",
+      "back": "Everyone's just jumping on the bandwagon with this trend.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-008",
+      "front": "Desde que esa modelo lo llevó puesto, todo el mundo se ha subido al carro.",
+      "back": "Ever since that model wore it, everyone has jumped on the bandwagon.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-009",
+      "front": "¡Por favor, parece ridículo independientemente de quién lo lleve puesto! ¡Para de subirte al carro!",
+      "back": "Oh come on, it looks ridiculous no matter whose wearing it! Stop jumping on the bandwagon!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-010",
+      "front": "Ella debería haber saltado de alegría, pero tuvo que guardarse las noticias.",
+      "back": "She ought to have been jumping for joy, but she had to keep the news to herself.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-011",
+      "front": "Me guardé las noticias porque no quería estropearlo para los demás, ¡pero por dentro estaba saltando de alegría!",
+      "back": "I kept the news to myself as I didn't want to spoil it for others, but inside I was jumping for joy!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-012",
+      "front": "¡Estaban saltando de alegría cuando escucharon la noticia! Sin embargo, les he dicho que no se lo cuenten a nadie.",
+      "back": "They were jumping for joy when they heard the news! However I've told them to keep it to themselves.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-013",
+      "front": "¡No saquemos conclusiones hasta que hablemos con las dos partes!",
+      "back": "Let's not jump to any conclusions until we've spoken to both sides!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-014",
+      "front": "No quiero sacar conclusiones, pero no pinta muy bien para el acusado.",
+      "back": "I don't want to jump to conclusions but it's not looking good for the defendant.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-015",
+      "front": "¡Parece que ella rompió con él, pero no quiero sacar conclusiones todavía!",
+      "back": "It looks like she split up with him but I don't want to go jumping to any conclusions just yet!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-016",
+      "front": "Yo solía pasar todas las tardes de verano jugando a rayuela.",
+      "back": "I used to spend every summer afternoon playing hopscotch.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-017",
+      "front": "Cuando era pequeña jugaba a rayuela en la calle con mis vecinos. ¡Los viejos tiempos!",
+      "back": "As a kid I used to play hopscotch on the street with my neighbours. Those were the days!",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-018",
+      "front": "¡Los viejos tiempos! Jugando a rayuela en el portal de mis vecinos.",
+      "back": "Those were the days! Playing hopscotch on my neighbours' driveway.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-019",
+      "front": "A Sally le encantaba saltar a la comba cada mañana antes de trabajar para subir la adrenalina.",
+      "back": "Sally loved using a jump rope every morning before work to get her adrenaline pumping.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-020",
+      "front": "¿Puedes prestarme tu comba? La mía se enredó en un arbusto.",
+      "back": "Can I borrow your skipping rope? Mine got tangled in a bush.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-021",
+      "front": "¡Mi amigo americano estaba hablando de «jump ropes» el otro día cuando al final entendí que estaba hablando de combas!",
+      "back": "My American friend was going on about jump ropes the other day when I finally twigged that he was talking about skipping ropes!",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-022",
+      "front": "El momento cumbre para mí fue el salto de altura. ¡Dwayne Smith es único!",
+      "back": "The highlight for me was the high jump. Dwayne Smith is one of a kind!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-023",
+      "front": "No hay otra mujer que haga el salto de altura como ella.",
+      "back": "There's no other woman who can do the high jump like she can.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-024",
+      "front": "Jill Clark es sin duda la mejor en el salto de altura.",
+      "back": "Jill Clark is without a doubt the best at high jump.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-025",
+      "front": "El salto de altura parece pan comido comparado con el triple salto.",
+      "back": "The high jump looks easy peasy compared to the triple jump.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-026",
+      "front": "Tienes que admitir que la final del triple salto tuvo una gran audiencia.",
+      "back": "You have to admit the final of the triple jump made for great viewing.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-027",
+      "front": "El triple salto nunca me interesó. Yo prefiero ver el salto de altura.",
+      "back": "The triple jump has never interested me. I prefer to watch the high jump.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-028",
+      "front": "Hacer puenting me aterroriza; ¡no me pillarías saltando de un acantilado!",
+      "back": "Bungee jumps scare the life out of me; you wouldn't catch me leaping from a cliff!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-029",
+      "front": "¡No lo pillarías haciendo un salto de bungee! Tiene mucho miedo a las alturas.",
+      "back": "You wouldn't catch him doing a bungee jump! He's terrified of heights.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-030",
+      "front": "Dile que puede hacer el salto en tándem si le preocupa hacer paracaidismo sola.",
+      "back": "Tell her she can always do the tandem jump if she's worrying about going skydiving on her own.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-031",
+      "front": "Tan pronto como llegué a casa, el perro comenzó a saltarme encima.",
+      "back": "As soon as I got in the house the dog started jumping up at me.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-032",
+      "front": "Justo al doblar la esquina de la calle, un perro se me abalanzó encima de la nada.",
+      "back": "Just as I turned the street corner, a dog jumped up at me out of nowhere.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-033",
+      "front": "Iba de camino a casa cuando un hombre se le abalanzó (a ella). Dijo que salió de la nada.",
+      "back": "She was on her way home and a guy just jumped at her. She said he came out of nowhere.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-034",
+      "front": "Ésa fue la parte más escalofriante de la película; ¡casi se me sale el corazón del pecho!",
+      "back": "That was the scariest part of the film; I jumped out of my skin!",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-035",
+      "front": "De repente una mujer sentada en la fila de detrás de mí saltó de su asiento y gritó.",
+      "back": "All of a sudden the woman in the row behind me jumped out of her seat and screamed.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-036",
+      "front": "Kelly saltó de su asiento y al hombre en la fila de al lado de la nuestra casi se le sale el corazón del pecho.",
+      "back": "Kelly jumped out of her seat and the guy on the row next to us jumped out of his skin.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-037",
+      "front": "Sufrió un asalto cuando volvía a casa desde la universidad. Al parecer el atacante saltó desde los arbustos.",
+      "back": "He was jumped on his way home from college, apparently the attacker jumped out of the bushes.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-038",
+      "front": "Me saltaron cuando volvía a casa desde la universidad. Gracias a Dios había unos cuantos testigos.",
+      "back": "I got jumped on the way home from college; thank God there were a few witnesses.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-039",
+      "front": "¿Había algún testigo cuando te asaltaron?",
+      "back": "Were there any witnesses there when you got jumped?",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-040",
+      "front": "No me extraña que gritara, ¡saltaste hacia la pobre niña!",
+      "back": "It's no wonder she screamed, you jumped out at the poor girl!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-041",
+      "front": "¿Te extraña que gritara? ¡Saltaste hacia mí en plena oscuridad!",
+      "back": "Is it any wonder I screamed? You jumped out at me in the pitch black.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-042",
+      "front": "¡Estaba oscuro y ella saltó hacia él! ¡No me extraña que gritara!",
+      "back": "It was pitch black and she jumped out at him! It's no wonder he screamed!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-043",
+      "front": "No entiendo ese programa; ¡son sólo personas saltando sobre otras para asustarlas!",
+      "back": "I don't get that programme; it's just people jumping out at other people to scare them!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-044",
+      "front": "¡No entiendo cuál es la gracia de ver cómo a las personas casi se les sale el corazón del susto!",
+      "back": "I don't understand the attraction of watching people jump out of their skin!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-045",
+      "front": "¡No entiendo ese programa! ¿Por qué querrías sentarte en plena oscuridad, esperando a que alguien salte sobre ti?",
+      "back": "I don't get that program! Why would you want to sit in the pitch black, waiting for someone to jump out at you?",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-046",
+      "front": "Si no me hubiera saltado tantas clases de Ciencias, ¡me sabría todo eso!",
+      "back": "If I hadn't skipped so many science classes, I'd know all about this!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-047",
+      "front": "Si no te hubieras saltado tantas clases de Educación Física, probablemente podrías correr más.",
+      "back": "If you hadn't skipped all those PE classes you'd probably be able to run a lot further.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-048",
+      "front": "¡Si no te hubieras saltado tantas clases de Inglés, podrías haber entrado a la universidad!",
+      "back": "If you hadn't skipped so many English classes, you might have got a place at college!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-049",
+      "front": "Cuando yo era joven, siempre me saltaba las clases. ¡No cometas el mismo error que yo!",
+      "back": "I was always cutting class when I was younger; don't make the same mistake I made!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-050",
+      "front": "Si pudiera volver atrás y cambiar una cosa sería no saltarme tantas clases.",
+      "back": "If there's one thing I could go back and change it would be not to cut so many classes.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-051",
+      "front": "¡No te saltes las clases! ¡Ésa es la única cosa que cambiaría si pudiese volver atrás!",
+      "back": "Don't cut class! That's the one thing I would go back and change if I could!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-052",
+      "front": "Los dos están constantemente saltándose clases. ¡Estoy harta!",
+      "back": "The pair of them are constantly playing hooky; I've had it up to here!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-053",
+      "front": "Ella está harta de su hijo pequeño, siempre se está saltando clases.",
+      "back": "She's had it up to here with her youngest, he's always playing hooky.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-054",
+      "front": "La mayor es encantadora, pero el menor siempre está saltándose clases. ¡Apuesto a que su pobre madre está harta!",
+      "back": "The eldest is a gem, but the youngest is always playing hooky. I bet their poor mother's had it up to here!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-055",
+      "front": "Los que deciden saltarse las clases el último día pagarán las consecuencias después de las vacaciones de verano.",
+      "back": "Those who decide to play truant on the last day of term will pay the consequences after the summer holidays.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-056",
+      "front": "Si alguien decide saltarse las clases el último día antes de las vacaciones, serán castigados en el próximo curso.",
+      "back": "If anyone decides to play truant on the last day before the holidays, they will be punished next term.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-057",
+      "front": "Puedes pensar que puedes saltarte las clases el último día del curso, ¡pero serás castigado después de las vacaciones!",
+      "back": "You may think you can play truant on the last day of term, but you'll be punished after the holidays!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-058",
+      "front": "Él se saltó la fianza y ahora le buscan por cinco cargos; no tiene excusa.",
+      "back": "He skipped bail so now he's wanted on five charges; he doesn't have a leg to stand on.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-059",
+      "front": "Ella se saltó la fianza; no tiene excusa.",
+      "back": "She skipped bail; she doesn't have a leg to stand on.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-060",
+      "front": "Le buscan por una acusación de ataque y se saltó la fianza; no tiene excusa.",
+      "back": "She's wanted on an assault charge and she skipped bail; she doesn't have a leg to stand on.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-061",
+      "front": "¡Estoy harto de esta canción! Salta a la siguiente pista.",
+      "back": "I'm sick of this song! Skip to the next track.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-062",
+      "front": "¿No estás harto de esta canción? Voy a saltar a mi pista favorita.",
+      "back": "Aren't you sick of this song? I'm going to skip to my favourite track.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-063",
+      "front": "Estoy harto de escuchar esta canción. Salta a la pista 8.",
+      "back": "I'm sick of hearing this song. Skip to track number 8.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-064",
+      "front": "-La pista 5 no deja de saltar. -¿Has intentado limpiarla?",
+      "back": "- Track 5 keeps skipping. - Have you tried wiping it?",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-065",
+      "front": "He intentado limpiar el DVD que me prestaste, pero sigue saltando.",
+      "back": "I tried wiping the DVD you lent me, but it still keeps skipping.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-066",
+      "front": "Si el CD salta, sóplalo y límpialo con un trapo.",
+      "back": "If the CD skips, blow on it and wipe it with a cloth.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-067",
+      "front": "El CD sigue saltando. Creo que está rayado. ¿Puedo tomar prestado tu MP3?",
+      "back": "This CD keeps skipping, I think it's scratched. Can I borrow your MP3?",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-068",
+      "front": "Deberías comprarte un MP3 en su lugar; no se pueden rayar, ¡por lo que las canciones nunca saltan!",
+      "back": "You should get an MP3 player instead; they can't get scratched so the songs never skip!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-069",
+      "front": "Creo que me voy a comprar un reproductor de MP3. ¡Estoy harto de que todos mis CD de hip-hop se rayen!",
+      "back": "I think I'm going to buy an MP3 player. I'm sick of all my hip-hop CDs getting scratched!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-070",
+      "front": "Cuando conocí a mi estrella favorita de hip-hop me dio un vuelco el corazón.",
+      "back": "When I met my favourite hip-hop star my heart skipped a beat.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-071",
+      "front": "Casi me desmayé cuando lo vi. ¡Me dio un vuelco el corazón!",
+      "back": "I nearly fainted when I saw him, my heart skipped a beat!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-072",
+      "front": "-¿Conociste finalmente al cantante de hip-hop? -Sí, y casi me desmayo. ¡El corazón me dio un vuelco!",
+      "back": "- Did you finally meet that hip-hop singer? - Yes, and I almost fainted. My heart skipped a beat!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-073",
+      "front": "-¡Este DVD no me permite saltar al menú principal! -Simplemente presiona saltar en el mando.",
+      "back": "- This DVD won't let me skip to the main menu! - Just press skip on the remote.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-074",
+      "front": "No quiero ver el menú principal, simplemente aprieta saltar y ve directo a la película.",
+      "back": "I don't want to see the main menu, just press skip and go straight to the film.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-075",
+      "front": "¿Puedes apretar saltar en el mando del DVD? Quiero ir directo a la película.",
+      "back": "Can you press skip on the DVD remote? I want to go straight to the film.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-076",
+      "front": "-¿Lo viste saltar? -Sí, saltó de un lado al otro y aterrizó justo en frente de mí.",
+      "back": "- Did you see him jump? - Yes, he leapt from one side to the other and landed right in front of me.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-077",
+      "front": "Él literalmente saltó de un vagón al otro. ¡Fue algo de otro mundo!",
+      "back": "He literally leapt from one carriage to another. It was out of this world!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-078",
+      "front": "Sólo Dios sabe cómo aterrizó de manera tan perfecta; ¡saltó desde el otro lado!",
+      "back": "God only knows how he landed so perfectly; he leapt from the other side!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-079",
+      "front": "Mi entrenador me tuvo haciendo estocadas en el gimnasio y ahora me duele todo.",
+      "back": "My trainer's had me doing lunges in the gym and now I'm aching all over.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-080",
+      "front": "Él me estaba mostrando cómo hacer estocadas apropiadamente y sus pantalones cortos se rajaron, ¡fue muy divertido!",
+      "back": "He was showing me how to lunge properly and his shorts ripped; it was hilarious!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-081",
+      "front": "No voy a hacer más estocadas en el gimnasio; es muy vergonzoso cuando todos te están mirando fijamente.",
+      "back": "I'm not going to lunge anymore in the gym; it's really embarrassing when everyone's staring at you.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-082",
+      "front": "El gato se abalanzó sobre el pájaro antes de que éste tuviera la opción de escaparse.",
+      "back": "The cat pounced on the bird before it had a chance to get away.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-083",
+      "front": "¿Cómo se escapó? ¡Pensé que el perro se le habría abalanzado de inmediato!",
+      "back": "How did it get away? I thought the dog would have pounced on it straight away!",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-084",
+      "front": "El perro de Emma se abalanzó sobre el ratón, pero logró escaparse, ¡gracias a Dios!",
+      "back": "Emma's dog pounced on the mouse but it managed to get away, thank God!",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-085",
+      "front": "Lo saqué a caminar hoy; estaba brincando alrededor de los campos, ¡muy feliz!",
+      "back": "I took him out for a walk today; he was bounding around in the fields, as happy as Larry!",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-086",
+      "front": "¡La deberías haber visto brincando alrededor con los otros cachorros, estaba muy feliz!",
+      "back": "You should have seen her bounding around with all the other puppies, she was as happy as Larry!",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-087",
+      "front": "Él estaba muy feliz hasta que el dueño de otro perro vino brincando hacia mí y me dijo que lo atara a la correa.",
+      "back": "He was as happy as Larry until another dog owner came bounding over to me and told me to put him on a lead.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-088",
+      "front": "Por su seguridad en la piscina, por favor no se tire en la parte poco profunda.",
+      "back": "For your safety in the pool please don't dive in the shallow end.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-089",
+      "front": "Tirarse en la parte poco profunda no está permitido. Por favor, salte en cualquier lado después de la línea amarilla.",
+      "back": "Diving in the shallow end is not permitted. Please dive anywhere after the yellow line.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-090",
+      "front": "Tirarse está restringido a la parte profunda de esta piscina. Por favor, mantenga la parte poco profunda para menores y nadadores menos experimentados.",
+      "back": "Diving is limited to the deep end of this pool. Please keep the shallow end for younger children and less experienced swimmers.",
+      "sourcePage": 73
+    }
+  ]
+}

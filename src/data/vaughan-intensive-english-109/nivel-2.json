@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-109",
+  "bookTitle": "Libro 109",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "(Ella) Corrió y saltó.",
+      "back": "She ran and jumped.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "(Él) Caminó, luego corrió y luego saltó.",
+      "back": "He walked, then he ran, and then he jumped.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "Los niños corrieron y se rieron y saltaron.",
+      "back": "The kids ran and laughed and jumped.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "Se rieron, hablaron y fueron por el jardín dando saltitos.",
+      "back": "They laughed, talked and skipped around the garden.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "Cuando éramos niños, corríamos e íbamos dando saltitos por el campo.",
+      "back": "When we were children, we ran and skipped around the fields.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "(Ella) Fue dando saltitos por la casa cuando le dije lo de las vacaciones.",
+      "back": "She skipped around the house when I told her about the holiday.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "El conejito saltó a la pata coja por los campos.",
+      "back": "The bunny hopped around the fields.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "El conejito saltó a la pata coja por el salón.",
+      "back": "The bunny rabbit hopped around the living room.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "El conejito saltó a la pata coja por la cocina y los niños se rieron.",
+      "back": "The bunny rabbit hopped around the kitchen and the children laughed.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "El niño saltó del sofá a la mesa del centro.",
+      "back": "The little boy jumped from the couch to the coffee table.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "(Ella) Saltó del tobogán a los columpios.",
+      "back": "She skipped from the slide to the swings.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "El conejo saltó de su bol de comida a su bol de agua.",
+      "back": "The rabbit hopped from his food bowl to his water bowl.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "Todos los niños saltaron cuando dije «¡ya!».",
+      "back": "All the kids jumped when I said \"go!\".",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Todos los niños saltaron por el salón como conejitos.",
+      "back": "All the kids hopped around the living room like bunny rabbits.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "Todas las niñas saltaron por el jardín hasta que se cansaron.",
+      "back": "All the girls skipped around the garden until they were tired.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Salta la valla.",
+      "back": "Jump over the hurdle.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "Salta el charco. ¡Es fácil!",
+      "back": "Jump over the puddle. It's easy!",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "Salta la puerta. ¡No es muy alta!",
+      "back": "Jump over the gate. It's not high!",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "Salté el charco y se me mojaron los zapatos.",
+      "back": "I jumped over the puddle and my shoes got wet.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "Mis pantalones se rompieron cuando salté la valla.",
+      "back": "My trousers got torn when I jumped over the fence.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "Mi camisa se rompió cuando salté la puerta.",
+      "back": "My t-shirt got torn when I jumped over the gate.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "¿Saltaste un muro? Tu camiseta está rota.",
+      "back": "Did you jump over a wall? Your t-shirt is torn.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "Tus zapatos están mojados. ¿Saltaste un charco?",
+      "back": "Your shoes are wet. Did you jump over a puddle?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "Mira, su blusa está rota. ¿Saltó (ella) el muro?",
+      "back": "Look, her blouse is torn. Did she jump over a wall?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Tuve que saltar un arroyo para escapar del perro.",
+      "back": "I had to jump over a stream to get away from the dog.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "Tuvieron que saltar una puerta para escapar de la policía.",
+      "back": "They had to jump over a gate to get away from the police.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "Tuvimos que saltar una charca para escapar de él. Nos mojamos los zapatos.",
+      "back": "We had to jump over a pond to get away from him. Our shoes got wet.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "Tuvimos que saltar un muro para alejarnos de la policía.",
+      "back": "We had to jump the wall to get away from the police.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Intenté saltar el charco y se me mojaron los zapatos.",
+      "back": "I tried to jump the puddle and my shoes got wet.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Intenté saltar la puerta en la oscuridad. Se mojó mi gorro y se rompió mi bolsa.",
+      "back": "I tried to jump the gate in the dark. My hat got wet and my bag got torn.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "-¿Me puedes llevar al centro? -¡Claro! ¡Súbete!",
+      "back": "- Can you give me a lift to the centre? - Sure! Hop in!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "-Necesito que me lleven a casa de Mark. -Yo te llevaré.",
+      "back": "- I need a lift to Mark's house. - I'll give you a lift; hop in!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "Súbete a un taxi y estarás en casa de Mark en diez minutos.",
+      "back": "Hop in a taxi and you'll be at Mark's house in ten minutes.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "Te puedo llevar a su casa. Puedes bajarte en Henry Street.",
+      "back": "I can give you a lift home. You can hop out on Henry Street.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "Si te bajas en Bond Street, te puedo llevar a su casa.",
+      "back": "If you hop out on Bond Street I can give you a lift home.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "-¡Necesito que me lleven a mi casa! -Yo te llevaré. Puedes bajarte en Damien Street.",
+      "back": "- I need a lift home! - I'll give you a lift. You can hop out on Damien Street.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "-¿Cómo llego a casa de Mark? -Coge el 47.",
+      "back": "- How do I get to Mark's house? - Hop on the 47.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "Es fácil llegar allí. Coge el 319 en Bond Street.",
+      "back": "It's easy to get there. Hop on the 319 on Bond Street.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "-¿Es fácil llegar al teatro? -Sí, coge el 612 o coge un taxi.",
+      "back": "- Is it easy to get to that theatre? - Yeah, hop on the 612 or hop in a taxi.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "Es fácil. Bájate en el cruce.",
+      "back": "It's easy. Hop off at the junction.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "Súbete en King's Cross y bájate en Camden.",
+      "back": "Hop on at King's Cross and hop off at Camden.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "Bájate en la estación antes de King's Cross para llegar a mi casa.",
+      "back": "Hop off at the station before King's Cross to get to my house.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "Asegúrate de bajarte en Dame Street.",
+      "back": "Make sure you hop off on Dame Street.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "Súbete en el 107, pero asegúrate de bajarte en Camden Road.",
+      "back": "Hop on the 107 but make sure you hop off on Camden Road.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "Súbete en el 107. Después bájate en Damien Street y súbete en un taxi para ir al aeropuerto.",
+      "back": "Hop on the 107. Then, hop off on Damien Street and hop in a cab to the airport.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "Creo que me saltaré la reunión.",
+      "back": "I think I'll skip the meeting.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "No estoy preocupado por ello. Creo que me saltaré la reunión.",
+      "back": "I'm not worried about it. I think I'll skip the meeting.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "Ella no está preocupada por el proyecto. Cree que se saltará la reunión.",
+      "back": "She's not worried about the project. She thinks she'll skip the meeting.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "No tengo hambre. Creo que me saltaré el desayuno.",
+      "back": "I'm not hungry. I reckon I'll skip breakfast.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "Tengo un poco de hambre, pero creo que me saltaré la cena.",
+      "back": "I'm a bit peckish but I reckon I'll skip dinner.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "Creo que me saltaré la comida. ¡Estoy llena!",
+      "back": "I reckon I'll skip lunch. I'm stuffed!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "Esto es tan aburrido. Me saltaré este capítulo.",
+      "back": "This is so boring. I'm going to skip this chapter.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "Me saltaré el capítulo de fútbol. ¡Es aburrido!",
+      "back": "I'm going to skip the chapter on football. Boring!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Creo que él se saltará el capítulo de música tradicional.",
+      "back": "I reckon he'll skip the chapter on traditional music.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "¡Espera, espera! ¡Nos saltamos un turno!",
+      "back": "Wait, wait! We skipped a turn!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "Creo que se saltaron un turno por accidente.",
+      "back": "I reckon they skipped a turn by accident.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "Me salté un turno porque no tenía buenas cartas.",
+      "back": "I skipped a turn because I didn't have any good cards.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "Escucha, si no estás interesado en el capítulo de fútbol, ¡sáltatelo!",
+      "back": "Listen, if you're not interested in the chapter on football, skip it!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "-No estamos interesados en el museo de arte. -Ok, nos lo saltaremos entonces.",
+      "back": "- We're not interested in the art museum. - Ok, well skip it then.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "Si no estás interesado en el fútbol, ¿por qué estás yendo al partido? ¡Sáltatelo!",
+      "back": "If you're not interested in football, why are you going to the match? Just skip it!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "Ha habido un gran salto en las ventas este mes.",
+      "back": "There's been a huge jump in sales this month.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "Ha habido un gran aumento en el desempleo este trimestre.",
+      "back": "There's been a huge jump in unemployment this quarter.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "Ha habido un gran aumento de solicitudes este año.",
+      "back": "There's been a huge jump in applications this year.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "Ha habido una seria caída en la venta de billetes.",
+      "back": "There's been a serious drop in ticket sales.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "¿Viste las noticias? Ha habido una seria caída en los precios.",
+      "back": "Did you see the news? There's been a serious drop in prices.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "Ha habido un serio descenso en el número de solicitudes.",
+      "back": "There's been a serious drop in the number of applicants.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "El número de solicitantes ha subido de 200 a 300.",
+      "back": "The number of applicants has jumped from 200 to 300.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "El precio del diésel ha subido de 1,30€ el litro a 1,36€ el litro.",
+      "back": "The price of diesel has jumped from €1.30 per litre to €1.36 per litre.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "El rango de aprobación ha subido del 55% al 70%.",
+      "back": "The pass rate has jumped from 55% to 70%.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "El importe de la deuda ha aumentado a 3 billones en sólo 2 años.",
+      "back": "The amount of debt has leapt to 3 billion in only 2 years.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "El número de solicitantes ha aumentado a 3 mil en sólo seis meses.",
+      "back": "The number of applicants has leapt to three thousand in only six months.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "El desempleo ha subido a un 21% en sólo 4 años.",
+      "back": "Unemployment has leapt to 21% in only 4 years.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "Los precios han caído bruscamente en un 25% en los últimos años.",
+      "back": "Prices have fallen sharply by 25% in recent years.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "La venta de billetes ha caído en un 9% en los últimos años.",
+      "back": "Ticket sales have fallen by 9% in the last few years.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "Las solicitudes han caído alrededor de un 20% desde el año pasado.",
+      "back": "Applications have fallen by around 20% since last year.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "¡Ella gritó mi nombre y salté!",
+      "back": "She screamed my name and I jumped!",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Salté cuando la escuché gritar mi nombre.",
+      "back": "I jumped when I heard her shout my name.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "Ella gritó tan fuerte que salté.",
+      "back": "She shouted so loudly that I jumped.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Hubo un fuerte estallido. ¡Me hizo saltar!",
+      "back": "There was a loud bang. It made me jump!",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "Escuchamos un fuerte y repentino estallido. Nos hizo saltar.",
+      "back": "We heard a loud and sudden bang. It made us jump.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "La tele se cayó y hubo un fuerte golpe. ¡La hizo saltar!",
+      "back": "The TV fell over and there was a loud bang. It made her jump!",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Estuvo bastante nerviosa unas semanas después del accidente.",
+      "back": "She was really jumpy for a few weeks after the accident.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "Él no estaba muy nervioso después del accidente; sólo cuidadoso.",
+      "back": "He wasn't really jumpy after the accident; just careful.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "Estabas bastante nerviosa después de lo que pasó, ¿no?",
+      "back": "You were very jumpy after what happened, weren't you?",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "¿Qué pasó que te puso tan nervioso?",
+      "back": "What happened to make you so jumpy?",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "No me gusta su manera de conducir; me pone nerviosa.",
+      "back": "I don't like the way he drives; it makes me jumpy.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "La forma en que gritan me pone nerviosa.",
+      "back": "The way they shout makes me jumpy.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Él me llevó al centro. Su forma de conducir me puso nervioso.",
+      "back": "He gave me a lift to the centre. The way he drove made me jumpy.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Me bajé del autobús y tuve un accidente. He estado nerviosa desde entonces.",
+      "back": "I hopped off the bus and had an accident. I've been jumpy since then.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "Mi madre siempre me grita cuando me salto el desayuno. ¡Y yo siempre salto cuando mi madre me grita!",
+      "back": "My mother always shouts at me when I skip breakfast. And I always jump when my mother shouts at me!",
+      "sourcePage": 45
+    }
+  ]
+}
