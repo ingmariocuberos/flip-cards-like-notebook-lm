@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-101",
+  "bookTitle": "Libro 101",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "Se peleaban mucho.",
+      "back": "They fought like cats and dogs.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "La pareja se peleaba mucho.",
+      "back": "The couple fought like cats and dogs.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "La pareja se peleaba mucho cuando estaban juntos.",
+      "back": "The couple fought like cats and dogs when they were together.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "Se pelearon durante horas.",
+      "back": "They fought for hours.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "Ella peleó durante horas porque ellos no bajaban la música.",
+      "back": "She fought for hours because they wouldn't turn down the music.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "Ellos se pelearon durante horas, pero no resolvieron nada.",
+      "back": "They fought for hours but they didn't resolve anything.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "Lucharon durante horas por su relación, pero fue en vano.",
+      "back": "They fought for hours for their relationship but to no avail.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "(Ella) Luchó por su relación, pero la verdad es que no tenía sentido porque él quería romper.",
+      "back": "She fought for their relationship but there was really no point because he wanted to break up.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "Lucharon por su relación, pero aun así rompieron al final.",
+      "back": "They fought for their relationship but they still broke up in the end.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "Se opusieron tajantemente a la decisión.",
+      "back": "They fought the decision.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "Se opusieron tajantemente a la decisión del alcalde de bajar los salarios.",
+      "back": "They fought the mayor's decision to lower wages.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "El sindicato se opuso tajantemente a la decisión de bajar los salarios.",
+      "back": "The union fought the decision to lower wages.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "Lucharon mucho para parar el cierre de la fábrica.",
+      "back": "They fought hard to stop the factory closure.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Lucharon mucho para evitar que sucediera.",
+      "back": "They fought really hard to stop it from happening.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "Lucharon mucho para parar la construcción de la autopista.",
+      "back": "They fought hard to stop them from building the motorway.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Está tan cansada de discutir con él por pequeñeces.",
+      "back": "She's so tired of fighting with him about little things.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "Están cansados de discutir por tonterías.",
+      "back": "They're tired of fighting about stupid little things.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "¿No se están cansando de discutir por tonterías?",
+      "back": "Aren't they getting tired of fighting about stupid little things?",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "Estoy harto de discutir con ella.",
+      "back": "I'm sick of fighting with her.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "Estoy harto de discutir con él todo el tiempo.",
+      "back": "I'm sick of fighting with him all the time.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "(Él) Se está hartando de discutir con ellos todo el tiempo.",
+      "back": "He's getting sick of fighting with them all the time.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "¿No te aburres de discutir por las mismas cosas?",
+      "back": "Aren't you bored of fighting about the same old things?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "¿No te aburres de discutir por los mismos asuntos?",
+      "back": "Aren't you bored of fighting about the same old issues?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "Se estaba aburriendo de discutir por las mismas cosas.",
+      "back": "He was getting bored of fighting about the same old things.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Estoy más que harta de discutir con la operadora telefónica; habla tú con ella.",
+      "back": "I'm sick and tired of fighting with the phone operator; you talk to her.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "Estoy más que harta de discutir por la misma cosa.",
+      "back": "I'm sick and tired of fighting about the same old thing.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "¿No estás más que harto de discutir con ella?",
+      "back": "Aren't you getting sick and tired of fighting with her?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "¡Basta ya de discutir, me voy!",
+      "back": "I've had enough of fighting, I'm off!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Me voy, Trevor. ¡Ya he tenido suficiente discusión contigo!",
+      "back": "I'm off Trevor; I've had enough of fighting with you!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Él ha tenido suficiente discusión y ha decidido hacer las maletas.",
+      "back": "He's had enough of fighting, so he's decided to pack his bags.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "A veces, luchar por tus derechos te mete en problemas.",
+      "back": "Sometimes fighting for your rights gets you into trouble.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "¿Crees que ella sabe que luchar por tus derechos a veces te mete en problemas?",
+      "back": "Do you think she knows that fighting for your rights sometimes gets you into trouble?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "¿Crees que luchar por tus derechos vale la pena?",
+      "back": "Do you think fighting for your rights is worth it?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "Tendrán que luchar por su libertad durante años.",
+      "back": "They'll have to fight for their freedom for years to come.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "Nunca se cansarán de luchar por su libertad.",
+      "back": "They'll never get tired of fighting for their freedom.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "Él tuvo que luchar por su libertad durante muchos años.",
+      "back": "He had to fight for his freedom for many years.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "Lucharé por mi patria durante años.",
+      "back": "I'll fight for my country for years to come.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "Luchó por su patria. Es un verdadero patriota.",
+      "back": "He fought for his country. He's a true patriot.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "¿Él luchó por su patria o luchó por su libertad?",
+      "back": "Did he fight for his country or did he fight for his freedom?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "Ella está luchando por aquello en lo que cree, pero es una lucha sin fin.",
+      "back": "She's fighting for what she believes in but it's a never-ending battle.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "Ella luchó por aquello en lo que creía, pero fue una batalla sin fin.",
+      "back": "She fought for what she believed in but it was a never-ending battle.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "Están luchando por aquello en lo que creen, pero estarán luchando durante muchos años más.",
+      "back": "They're fighting for what they believe in but they'll be fighting for many years to come.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "Él luchó por una causa digna.",
+      "back": "He fought for a worthy cause.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "Es difícil cuando estás luchando por una causa y nadie está escuchando.",
+      "back": "It's difficult when you're fighting for a cause and nobody's listening.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "Llevamos años luchando por esta causa, pero nadie ha estado escuchando.",
+      "back": "We've been fighting for this cause for years but nobody has been listening.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "Él lleva bastante tiempo luchando contra esta enfermedad.",
+      "back": "He's been fighting this illness for a good while.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "Él pasó bastante tiempo luchando contra la enfermedad, pero no sobrevivió.",
+      "back": "He fought the illness for a good while, but he didn't make it.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "Creo que él lleva un tiempo luchando contra la enfermedad.",
+      "back": "I think he's been fighting the illness for a while.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "Es más difícil combatir una infección cuando no tienes una buena dieta.",
+      "back": "It's harder to fight infection when you don't have a good diet.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "Es más difícil combatir una infección cuando tienes muy pocos nutrientes en la dieta.",
+      "back": "It's more difficult to fight infection when you have very few nutrients in your diet.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "Es más fácil combatir una infección si tomas vitaminas.",
+      "back": "It's easier to fight infection if you take vitamins.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "Es una luchadora nata.",
+      "back": "She's a born fighter.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "Es un luchador nato; se recuperó de la enfermedad muy rápidamente.",
+      "back": "He's a born fighter; he got over the illness really quickly.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "¡Es un luchador nato! Se recuperó en poco tiempo.",
+      "back": "He's a born fighter! He got over it in no time.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "¡Puede que sea viejo, pero está en plena forma!",
+      "back": "He may be old, but he's fighting fit!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "¿La has visto recientemente? Puede que esté enferma, pero está en plena forma.",
+      "back": "Have you seen her lately? She may be ill, but she's fighting fit.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "Fue estupendo verla de nuevo en plena forma.",
+      "back": "It was great to see her fighting fit again.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "Has de tener un espíritu luchador para recuperarte de una enfermedad así.",
+      "back": "You need to have a fighting spirit to get over an illness like that.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "Es más difícil combatir una enfermedad si no tienes un espíritu luchador.",
+      "back": "It's harder to fight an illness if you don't have a fighting spirit.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "Tuvo un espíritu luchador, pero desafortunadamente no sobrevivió.",
+      "back": "He had a fighting spirit, but unfortunately, he didn't make it.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "Él siempre peleó en contra de las reglas y regulaciones.",
+      "back": "He always fought against the rules and regulations.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "Le encanta pelear en contra de las reglas y regulaciones.",
+      "back": "He loves to fight against the rules and regulations.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "A pesar de que peleó en contra de las regulaciones, realmente no logró cambiar nada.",
+      "back": "Although he fought against the regulations, he didn't really manage to change anything.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "¿No ha peleado nadie en contra de su política de fumar en áreas públicas?",
+      "back": "Has nobody fought against their policy on smoking in public areas?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "¿Ha peleado alguien en contra de su política de permitir sólo 5 kilos de equipaje de mano?",
+      "back": "Has anyone fought against their policy on allowing only 5 kg of hand luggage?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "Peleamos en contra de la política de incrementar los precios de los vuelos.",
+      "back": "We fought against their policy on increasing the price of the flights.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "Pelearon valientemente por la libertad en contra del régimen de larga duración.",
+      "back": "They bravely fought for freedom against the long-standing regime.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "Ella valientemente se enfrentó a la oposición y luchó en contra del régimen en el lugar.",
+      "back": "She bravely confronted the opposition and fought against the regime in place.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "Pelear en contra de regímenes autoritarios es un negocio arriesgado.",
+      "back": "Fighting against authoritarian regimes is risky business.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "Estamos todos involucrados en la pelea en contra del crimen en nuestras calles.",
+      "back": "We are all involved in the fight against crime on our streets.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "Ellos pelearon duro en contra del crecimiento del crimen en su área.",
+      "back": "They fought hard against rise in crime in their area.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "A pesar de que pelearon duro en contra del crimen local, no lo pudieron detener.",
+      "back": "Although they fought hard against crime locally, they couldn't stop it.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "La lucha en contra de la desigualdad ha sido nuestro suplicio durante años.",
+      "back": "The fight against inequality has been our plight for years.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "Si no luchas por la desigualdad, podría convertirse en un problema. Necesitamos hacernos cargo de ella.",
+      "back": "If you don't fight inequality, it could become an issue. We need to address it.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "Si nos negamos a luchar en contra de la desigualdad, no podemos esperar que los problemas se vayan.",
+      "back": "If we refuse to fight inequality, we can't expect the problem to go away.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "Esos niños siempre están dándose puñetazos a la hora de la comida en el colegio.",
+      "back": "Those boys are always having fist fights at lunch time at school.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Empezó como una discusión, pero luego se convirtió en una pelea a puñetazos.",
+      "back": "It started out as an argument then it turned into a fist fight.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "Empezó como un desacuerdo, pero se convirtió en una pelea a puñetazos.",
+      "back": "It started out as a simple disagreement, and then it turned into a fist fight.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Stacey y Joanne se metieron en una pelea de chicas ayer.",
+      "back": "Stacey and Joanne got into a cat fight yesterday.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "No hay nada peor que ver a dos chicas peleándose.",
+      "back": "There's nothing worse than seeing two girls getting into a cat fight.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "Las peleas de chicas son horribles de ver. Siempre tengo que intervenir.",
+      "back": "Cat fights are horrible to watch. I always have to intervene.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Hay tantas peleas callejeras en ese barrio.",
+      "back": "There are so many street fights in that neighbourhood.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "No me siento seguro en ese barrio con todas esas peleas callejeras.",
+      "back": "I don't feel safe in this neighbourhood with all these street fights.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "Si veo otra pelea callejera, me iré del barrio.",
+      "back": "If I see another street fight, I'm leaving this neighbourhood.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Si empiezas una pelea con ese chico, te arrepentirás.",
+      "back": "If you pick a fight with that guy, you'll be sorry.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Te arrepentirías de haber comenzado una pelea con ese chico, es bastante duro.",
+      "back": "You'd be sorry you picked a fight with that guy, he's pretty tough.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "Él es bastante fuerte y muy protector con ella, así que no empieces una pelea.",
+      "back": "He's pretty tough and he's so protective of her so don't pick a fight!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "¿Quién empezó esta pelea?",
+      "back": "Who started this fight?",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Ella empezó la pelea, mamá. No fui yo, ¡honestamente!",
+      "back": "She started the fight, mum, it wasn't me, honest!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "Honestamente, yo no empecé la pelea, ¡él lo hizo!",
+      "back": "Honestly I didn't start the fight, mum; he did!",
+      "sourcePage": 45
+    }
+  ]
+}

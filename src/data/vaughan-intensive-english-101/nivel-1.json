@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-101",
+  "bookTitle": "Libro 101",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Discuten todo el tiempo.",
+      "back": "They fight all the time.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Discutimos todo el tiempo.",
+      "back": "We fight all the time.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "¿Por qué discutís vosotros dos todo el tiempo?",
+      "back": "Why do you two fight all the time?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Discutimos todos los días.",
+      "back": "We fight every day.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "John y Claire discuten todos los días.",
+      "back": "John and Claire fight every day.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "¿Por qué discuten todos los días?",
+      "back": "Why do they fight every day?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Discutimos constantemente.",
+      "back": "We fight constantly.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Discuten constantemente.",
+      "back": "They fight constantly.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "¿Por qué discutís constantemente vosotros dos?",
+      "back": "Why do you two fight constantly?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Discuten sin parar.",
+      "back": "They fight non-stop.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Claire y Andreas discuten sin parar.",
+      "back": "Claire and Andreas fight non-stop.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Estos dos discuten sin parar.",
+      "back": "Those two fight non-stop.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Siempre discuten cuando están cansados.",
+      "back": "They always fight when they're tired.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "Jack y Sarah siempre discuten cuando están cansados.",
+      "back": "Jack and Sarah always fight when they're tired.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "¿Por qué siempre discuten cuando están cansados?",
+      "back": "Why do they always fight when they're tired?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "¡Están peleando!",
+      "back": "They're fighting!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Están peleando. ¡Párales!",
+      "back": "They're fighting. Stop them!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "No estamos peleando, sólo estamos jugando.",
+      "back": "We're not fighting, we're only playing.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Todavía están discutiendo.",
+      "back": "They're still fighting.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "Todavía están discutiendo después de dos años.",
+      "back": "They're still fighting after two years.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "¿Por qué estáis los dos discutiendo todavía?",
+      "back": "Why are you both still fighting?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "Andy y su vecino están discutiendo.",
+      "back": "Andy and his neighbour are fighting.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "Joseph y Gareth están discutiendo.",
+      "back": "Joseph and Gareth are fighting.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "No estoy hablando con él. Estamos discutiendo.",
+      "back": "I'm not talking to him. We're fighting.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "¿Por qué estamos discutiendo?",
+      "back": "Why are we fighting?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "¿Por qué están discutiendo?",
+      "back": "Why are they fighting?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "¿Por qué están discutiendo todavía Gareth y Joseph?",
+      "back": "Why are Joseph and Gareth still fighting?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "¿Por qué siempre están discutiendo?",
+      "back": "Why are they always fighting?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "¿Por qué siempre están discutiendo sus padres (de ella)?",
+      "back": "Why are her parents always fighting?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "¿Por qué siempre están discutiendo Gareth y Joseph?",
+      "back": "Why are Joseph and Gareth always fighting?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "Se están peleando.",
+      "back": "They're having a fight.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "John y Stacey se están peleando.",
+      "back": "John and Stacey are having a fight.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "Se están peleando. No te metas.",
+      "back": "They're having a fight. Don't get involved.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "Hay una pelea en la calle.",
+      "back": "There's a fight in the street.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "Llama a la policía. Hay una pelea en la calle.",
+      "back": "Call the police. There's a fight in the street.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "Hay una pelea en la calle. No te metas.",
+      "back": "There's a fight in the street. Don't get involved.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "Nunca hay peleas en el colegio.",
+      "back": "There are never any fights at school.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "Siempre hay peleas en ese colegio.",
+      "back": "There are always fights at that school.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "No te metas en ninguna pelea en el colegio.",
+      "back": "Don't get involved in any fights at school.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "Voy a ganar esta pelea.",
+      "back": "I'm going to win this fight.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "No puedes ganar esta pelea.",
+      "back": "You can't win this fight.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Puedes ganar esta pelea. Confío en ti.",
+      "back": "You can win this fight. I believe in you.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "Nunca pierdo las peleas.",
+      "back": "I never lose fights.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "No vas a perder esta pelea.",
+      "back": "You're not going to lose this fight.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "No voy a perder esta pelea.",
+      "back": "I'm not going to lose this fight.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "Están peleándose por el mando a distancia.",
+      "back": "They're fighting over the remote.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "Están constantemente peleándose por el mando a distancia.",
+      "back": "They're constantly fighting over the remote.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "Están siempre peleándose por el mando a distancia.",
+      "back": "They're always fighting over the remote.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "Mark e Ian están peleándose por una mujer.",
+      "back": "Mark and Ian are fighting over a girl.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "Están peleándose por un hombre otra vez.",
+      "back": "They're fighting over a man again.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "Sandra y Tania están siempre peleándose por hombres.",
+      "back": "Sandra and Tania are always fighting over men.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "Stan e Yvonne siempre están peleándose por quién lava los platos.",
+      "back": "Stan and Yvonne are always fighting over who does the dishes.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "Están constantemente peleándose por quién hace las camas.",
+      "back": "They're constantly fighting over who makes the beds.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "Frank y Joanne siempre se pelean por quién barre el suelo.",
+      "back": "Frank and Joanne always fight over who sweeps the floors.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "Los niños siempre se pelean por la última galleta.",
+      "back": "The kids always fight over the last cookie.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Siempre están peleándose por los muffins.",
+      "back": "They're always fighting over the muffins.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "Sólo queda un trozo. Míralos pelearse por él.",
+      "back": "There's only one piece left. Watch them fight over it.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "Pelean por dinero todo el tiempo.",
+      "back": "They fight about money all the time.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "No quiero pelear por dinero todo el tiempo.",
+      "back": "I don't want to fight about money all the time.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "¿Por qué vosotros dos siempre peleáis por dinero?",
+      "back": "Why do you two always fight about money?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Ella se pelea constantemente con su prima.",
+      "back": "She constantly fights with her cousin.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "Él siempre se está peleando con su hermana.",
+      "back": "He's always fighting with his sister.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Ellos se pelean con sus vecinos todo el tiempo.",
+      "back": "They fight with their neighbours all the time.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "Ella está teniendo una pelea con su vecino.",
+      "back": "She's having a fight with her neighbour.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "Él está teniendo una pelea con su hermano. No te metas.",
+      "back": "He's having a fight with his brother. Don't get involved.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "Ellos están teniendo una pelea con sus vecinos. No te metas.",
+      "back": "They're having a fight with their neighbours. Don't get involved.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "No te pelees con tu hermano.",
+      "back": "Don't fight with your brother.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "No te pelees con ellos. Son más grandes que tú.",
+      "back": "Don't fight with them. They're bigger than you.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "No te pelees con tu vecino. Es más grande que tú.",
+      "back": "Don't fight with your neighbour. He's bigger than you.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "Él está peleándose con su compañero de habitación sobre quién debe pagar las facturas.",
+      "back": "He's fighting with his roommate over who has to pay the bills.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Ella está peleándose con su marido sobre quién tiene que lavar los platos.",
+      "back": "She's fighting with her husband over who has to do the dishes.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "No voy a entrar. Probablemente se estén peleando sobre algo otra vez.",
+      "back": "I'm not going in. They're probably fighting over something again.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Ella está peleándose con su marido por dinero.",
+      "back": "She's fighting with her husband about money.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "Ella y su mamá están peleándose por dinero.",
+      "back": "She and her mother are fighting about money.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "Harry y su señora siempre se pelean por cosas sin sentido.",
+      "back": "Harry and his wife always fight about pointless things.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "¡Dejad de pelear vosotros dos!",
+      "back": "Stop fighting you two!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Deja de pelear, ¿quieres?",
+      "back": "Stop fighting, will you?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "¡Dejad de pelear! No estáis resolviendo nada.",
+      "back": "Stop fighting! You're not solving anything.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "No nos peleemos; hoy no.",
+      "back": "Let's not fight; not today.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "No nos peleemos esta vez.",
+      "back": "Let's not fight this time.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "Sé que no estamos de acuerdo, pero no nos peleemos.",
+      "back": "I know we don't agree but let's not fight.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "No hay que pelearse.",
+      "back": "There's no need to fight.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Venga chicos, no hay que pelearse.",
+      "back": "Come on guys, there's no need to fight.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "Sé que no estáis de acuerdo, pero no hay que pelearse.",
+      "back": "I know you don't agree but there's no need to fight.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "¿Por qué nos estamos peleando otra vez?",
+      "back": "Why are we fighting again?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "¿Por qué nos estamos peleando en nuestro aniversario?",
+      "back": "Why are we fighting on our anniversary?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "¿Por qué se están siempre peleando? Tienen que dejar de pelearse.",
+      "back": "Why are they always fighting? They need to stop fighting.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "¿Por qué seguimos peleando por esto?",
+      "back": "Why are we still fighting about this?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "¿Por qué siguen peleando? ¡Son las dos de la noche!",
+      "back": "Why are they still fighting? It's 2am!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "¡No puedo creer que todavía se estén peleando! ¿Por qué siguen peleando?",
+      "back": "I can't believe they're still fighting! Why are they still fighting?",
+      "sourcePage": 17
+    }
+  ]
+}
