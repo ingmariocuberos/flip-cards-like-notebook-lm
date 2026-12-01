@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-99",
+  "bookTitle": "Libro 99",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "(Él) Me dejó su bolígrafo.",
+      "back": "I borrowed his pen.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "Le dejé mi portátil (a ella).",
+      "back": "She borrowed my laptop.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "A ella le dejé mi goma y a él le dejé mi portátil.",
+      "back": "She borrowed my rubber and he borrowed my laptop.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "¿Te acordaste de devolver el DVD que te dejaron?",
+      "back": "Did you remember to return the DVD you borrowed?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "¿Se acordó (ella) de devolver el CD que tomó prestado?",
+      "back": "Did she remember to return the CD she borrowed?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "Se acordaron de devolver la barbacoa que cogieron prestada, ¿no es así?",
+      "back": "They remembered to return the barbecue they borrowed, didn't they?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "(A él) Se le olvidó devolver los libros que tomó prestados de la biblioteca.",
+      "back": "He forgot to return the books he borrowed from the library.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "Si olvidas devolver los libros que tomaste prestados, ¡te van a multar!",
+      "back": "If you forget to return the books you borrowed, they're going to fine you!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "Te van a poner una multa muy alta si olvidas devolver los libros que tomaste prestados.",
+      "back": "They're going to fine you loads of money if you forget to return the books you borrowed.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "No te olvides de devolver el DVD que te dejé.",
+      "back": "Don't forget to return the DVD you borrowed.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "No te olvides de devolver los libros que cogiste de la biblioteca.",
+      "back": "Don't forget to return the books you borrowed from the library.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "No te olvidarás de devolver la barbacoa que te dejaron los Johnson, ¿verdad?",
+      "back": "You won't forget to return the barbecue you borrowed from the Johnsons, will you?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "Te he cogido el portátil. Espero que no te importe.",
+      "back": "I've borrowed your laptop. I hope you don't mind.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Te hemos cogido tus herramientas. Espero que no te importe.",
+      "back": "We've borrowed your tools. I hope you don't mind.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "Te he cogido tu reproductor de DVD para ver una película. Espero que no te importe.",
+      "back": "I've borrowed your DVD player to watch a film. I hope you don't mind.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Le presté mi bolígrafo (a él).",
+      "back": "I lent him my pen.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "Ella le dejó su regla (a él).",
+      "back": "She lent him her ruler.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "Le dejaron su barbacoa (a él).",
+      "back": "They lent him their barbecue.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "-¿Dónde está el martillo? -Se lo presté a Bob.",
+      "back": "-Where's the hammer? -I lent it to Bob.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "-¿Dónde están las herramientas? -Se las presté a Barbara.",
+      "back": "-Where are the tools? -I lent them to Barbara.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "-¿Dónde está la barbacoa? -Se la dejé a los vecinos.",
+      "back": "-Where's the barbecue? -I lent it to the neighbours.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "¿Por qué se lo prestaste (a ella)?",
+      "back": "Why did you lend it to her?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "¿Por qué se lo prestaste (a ellos)?",
+      "back": "Why did you lend it to them?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "¿Por qué se los prestaste (a ellos)?",
+      "back": "Why did you lend them to them?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "No se lo deberías haber prestado (a ella). No se acordará de devolverlo.",
+      "back": "You shouldn't have lent it to her. She won't remember to return it.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "Yo no se los debería haber prestado (a él). Se olvidará de devolverlos.",
+      "back": "I shouldn't have lent them to him. He'll forget to return them.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "No se lo deberían haber prestado (a ella). Nunca lo devolverá.",
+      "back": "They shouldn't have lent it to her. She'll never return it.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "Me lo dejaste porque necesitaba tomarlo prestado.",
+      "back": "You lent it to me because I needed to borrow it.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Ella nos lo dejó porque queríamos que nos lo prestara.",
+      "back": "She lent it to us because we wanted to borrow it.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Ella le dejó a él un tenedor y él le prestó un martillo a ella.",
+      "back": "He borrowed a fork from her and he lent a hammer to her.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "Siempre está dispuesta a echar una mano en el jardín.",
+      "back": "She's always willing to lend a hand in the garden.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "Es un buen tipo. Siempre está dispuesto a echar una mano.",
+      "back": "He's a good guy. He's always willing to lend a hand.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "Son un poco vagos. Nunca están dispuestos a echar una mano en casa.",
+      "back": "They're a bit lazy. They're never willing to lend a hand around the house.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "Chicos, ¿podríais echarnos una mano en la cocina?",
+      "back": "Could you guys lend us a hand in the kitchen?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "¿Podrías echarme una mano en el sótano?",
+      "back": "Could you lend me a hand in the basement?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "Claire, ¿podrías echarme una mano en casa?",
+      "back": "Claire, could you lend me a hand around the house?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "Me tranquiliza mucho saber que (ella) siempre está ahí para echar una mano.",
+      "back": "It's really reassuring to know that she's always there to lend a helping hand.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "Es bueno saber que el vicario siempre está ahí para echar una mano.",
+      "back": "It's good to know that the Vicar is always there to lend a helping hand.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "Es tranquilizador saber que el señor Sinclair está siempre ahí para echar una mano.",
+      "back": "It's reassuring to know that Mr Sinclair is always there to lend a helping hand.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "Ella siempre está ahí para escuchar cuando necesites hablar.",
+      "back": "She's always there to lend an ear whenever you need to talk.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "Creo que lo único que (él) necesita es alguien que le escuche.",
+      "back": "I think the only thing he needs is someone who can lend an ear.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "Siempre estoy aquí para escuchar cuando necesites hablar con alguien.",
+      "back": "I'm always here to lend an ear whenever you need to talk.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "Todos tenéis que dar vuestro apoyo durante este período de transición.",
+      "back": "You must all lend your support during this transition period.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "Estamos pasando muchos cambios y necesitamos que todos vosotros nos deis vuestro apoyo.",
+      "back": "We're going through a lot of changes and we need you all to lend your support.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "Estamos pasando un período de transición y necesitamos que todos vosotros nos deis vuestro apoyo.",
+      "back": "We're going through a transition period and we need you all to lend your support.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "Te presto mi cortacésped, siempre y cuando me lo devuelvas antes del viernes.",
+      "back": "I'll lend you my lawnmower as long as you give it back to me before Friday.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "Te puedo prestar mi DVD, siempre y cuando no lo rayes.",
+      "back": "I can lend you my DVD as long as you don't scratch it.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "Te presto mis herramientas, siempre y cuando no las pierdas.",
+      "back": "I'll lend you the tools as long as you don't lose them.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "Ella te presta el martillo, siempre y cuando prometas no dejarlo caer.",
+      "back": "She'll lend you the hammer as long as you promise not to drop it.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "Él te presta su portátil, siempre y cuando prometas no dejarlo caer.",
+      "back": "He'll lend you his laptop as long as you promise not to drop it.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "Te presto el cortacésped, siempre y cuando prometas devolverlo.",
+      "back": "I'll lend you the lawnmower as long as you promise to bring it back.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "Te puedo prestar las herramientas, siempre que no las pierdas.",
+      "back": "I can lend you the tools provided (that) you don't lose them.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "Le prestaré el DVD (a ella), siempre que prometa no rayarlo.",
+      "back": "I'll lend her the DVD provided (that) she promises not to scratch it.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Te prestaré el cortacésped, siempre que me lo devuelvas antes del sábado.",
+      "back": "I'll lend you the lawnmower provided (that) you bring it back before Saturday.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "No te lo presto, a no ser que lo cuides.",
+      "back": "You can't borrow it unless you take care of it.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "No le presto el cortacésped (a ella), a no ser que prometa devolverlo antes del viernes.",
+      "back": "She can't borrow the lawnmower unless she promises to bring it back before Friday.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "No le presto las herramientas (a él), a no ser que prometa no perderlas como la última vez.",
+      "back": "He can't borrow the tools unless he promises not to lose them like last time.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "Por supuesto que te los dejo. Pero asegúrate de no perderlos como la última vez.",
+      "back": "Sure, you can borrow them. Just make sure you don't lose them like last time.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "Por supuesto que te dejo el portátil. Pero asegúrate de no dejarlo caer.",
+      "back": "Of course you can borrow the laptop. Just make sure you don't drop it.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "Claro que te dejo el cortacésped. Pero asegúrate de devolvérmelo.",
+      "back": "You can borrow my lawnmower no problem. Just make sure you bring it back.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "Entonces, ¿tienes alguna idea de cuándo me vas a devolver el dinero que me pediste prestado?",
+      "back": "So, do you have any idea when you're going to pay me back that money you borrowed?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "¿Alguna idea de cuándo puedes devolverme el dinero que me pediste prestado?",
+      "back": "Any idea when you can pay me back that money you borrowed off me?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "¿Alguna idea de cuándo vas a devolverme el dinero que me pediste prestado?",
+      "back": "Any idea when you're going to pay me back that money you borrowed off me?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "¿Cuándo piensas devolverme el dinero que me pediste prestado?",
+      "back": "When do you plan to pay me back the money you borrowed off me?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "¿Cuándo piensas devolverles aquel dinero que les pediste prestado?",
+      "back": "When do you plan to pay them back that money you borrowed off them?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "Siento tener que preguntar, pero, ¿cuándo piensas devolverme el dinero que te presté?",
+      "back": "I'm sorry to have to ask, but when do you plan to pay me back the money I lent you?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "Odio tener que preguntar pero, ¿cuándo crees que me puedes devolver el dinero que te presté?",
+      "back": "I hate having to ask, but when do you think you can pay me back the money I lent you?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "Realmente odio preguntar pero, ¿cuándo crees que puedes devolverme esos 100$ que te presté?",
+      "back": "I really hate to ask, but when can you pay me back those $100 I lent you?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "Odio preguntar pero, ¿te acuerdas de esos 2.000$ que te presté? Bueno, los necesito de vuelta.",
+      "back": "I hate to ask, but you know the $2,000 I lent you? Well, I need it back.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "¿Crees que, por casualidad, podrías devolverme el dinero que te presté?",
+      "back": "Do you think you could pay me back that money I lent you by any chance?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "¿Crees que hay alguna posibilidad de que me devolvieras el dinero que me pediste prestado?",
+      "back": "Do you think you could pay me back that money you borrowed by any chance?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "¡Hola, Claire! Escucha, una cosita, ¿crees que podrías devolverme los 200$ que te presté?",
+      "back": "Hi Claire! Listen, one thing, do you think you could pay me back that $200 I lent you?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "¿Hay alguna posibilidad de que me devuelvas el dinero que me pediste prestado?",
+      "back": "Any chance of paying me back that money you borrowed off me?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "¿Cómo estás? Escucha, una cosa, ¿hay alguna posibilidad de que me devuelvas el dinero que te presté?",
+      "back": "How are you?! Listen, one thing, any chance of paying me back that money I lent you?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "¿Hay alguna posibilidad de que me devuelvas el dinero que te presté? ¡De verdad, siento preguntar! ¡Lo siento!",
+      "back": "Any chance of paying me back that money I lent you? I really hate to ask! Sorry!",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "Tengo que dejar de pedir dinero prestado. Siempre estoy endeudado con mis amigos.",
+      "back": "I need to stop borrowing money. I'm always in debt with my friends.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Tengo que dejar de pedir dinero prestado. Siempre estoy endeudado con los bancos.",
+      "back": "I have to stop borrowing money! I'm always in debt with the banks.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "¡Siempre estoy endeudado! Tengo que dejar de pedir dinero prestado y empezar a pagarle al banco.",
+      "back": "I'm always in debt! I have to stop borrowing and start paying money back to the bank!",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Él pierde amigos a menudo, porque les pide dinero prestado y nunca se lo devuelve.",
+      "back": "He loses friends a lot because he borrows from them and never pays them back.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "No le pidas dinero prestado a tus amigos si no se lo puedes devolver. Podrías perderlos.",
+      "back": "Don't borrow from your friends if you can't pay them back. You could lose them.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "No le prestes dinero a tus amigos. Puedes perderlos si no te lo devuelven.",
+      "back": "Don't lend to friends. You might lose them if they don't pay you back.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Siempre les presto mis cosas a mis amigos, ¡pero nunca me las devuelven!",
+      "back": "I always lend my things to my friends but I never get them back!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "Ella siempre les presta dinero a sus amigos, pero nunca se lo devuelven.",
+      "back": "She always lends money to her friends but she never gets it back.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "He dejado de prestarles mis cosas a otros porque nunca me las devuelven.",
+      "back": "I've stopped lending my stuff to others because I never get it back.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Ha discutido con su mujer porque él ha pedido prestado demasiado dinero al banco.",
+      "back": "He's fallen out with his wife because he's borrowed too much from the bank.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "(Ella) Se ha distanciado de todos sus amigos porque nunca devuelve las cosas que le prestan.",
+      "back": "She's fallen out with all her friends because she never gives back the stuff they lend her.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "Ella discute con su hermana todo el tiempo porque siempre está pidiéndole prestada su ropa.",
+      "back": "She falls out with her sister all the time because she's always borrowing her clothes.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Siempre ando corta de dinero porque siempre estoy devolviendo el dinero que pedí prestado.",
+      "back": "I'm always short of money because I'm always paying back money I borrowed.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "No puedo prestarte nada porque ando corta de dinero.",
+      "back": "I can't lend you any money because I'm short of money.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "Ando corta de dinero porque acabo de devolverle a mi padre los 200$ que me prestó.",
+      "back": "I'm short of money because I've just paid my dad back the $200 he lent me.",
+      "sourcePage": 45
+    }
+  ]
+}

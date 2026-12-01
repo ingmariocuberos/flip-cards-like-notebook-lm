@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-99",
+  "bookTitle": "Libro 99",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "¡Hola, Will! ¿Me podrías prestar 50$, por favor? Te los devuelvo el día que cobremos.",
+      "back": "Hi Will! Could I possibly borrow $50, please? I'll pay you back on payday.",
+      "sourcePage": 56
+    },
+    {
+      "id": "s3-002",
+      "front": "¡Hola, Victor! Lamento tener que preguntar, ¿pero podrías prestarme 750$? Te los devuelvo el día en que cobremos.",
+      "back": "Hi Victor! Sorry to ask, but could I possibly borrow $750? I'll pay you back on payday.",
+      "sourcePage": 56
+    },
+    {
+      "id": "s3-003",
+      "front": "Tengo un pequeño favor que pedirte. ¿Podrías prestarme 50$ para esta noche?",
+      "back": "I have a tiny favour to ask you. Could I possibly borrow $50 for tonight?",
+      "sourcePage": 56
+    },
+    {
+      "id": "s3-004",
+      "front": "Hola Lily, lamento tener que pedirlo pero, tú no me podrías prestar algo de dinero, ¿no?",
+      "back": "Hi Lily, sorry to ask but you couldn't lend me some money, could you?",
+      "sourcePage": 56
+    },
+    {
+      "id": "s3-005",
+      "front": "Tú no me podrías prestar 10 libras hasta el viernes, ¿verdad?",
+      "back": "You couldn't lend me a tenner until Friday, could you?",
+      "sourcePage": 56
+    },
+    {
+      "id": "s3-006",
+      "front": "Hola Megan, ¡qué guapa estás hoy! Escucha, no me podrías prestar 50$, ¿no?",
+      "back": "Hey Megan, you look nice today! Listen, you couldn't lend me $50, could you?",
+      "sourcePage": 56
+    },
+    {
+      "id": "s3-007",
+      "front": "Por casualidad no tendrás 500$ que me pudieses prestar, ¿no?",
+      "back": "You wouldn't by any chance have $500 you could lend me, would you?",
+      "sourcePage": 57
+    },
+    {
+      "id": "s3-008",
+      "front": "Hola Andy, ¿cómo estás? Escucha, por casualidad no tendrás 20$ que me pudieses prestar, ¿no?",
+      "back": "Hi Andy, how are you?! Listen, you wouldn't by any chance have $20 you could lend me, would you?",
+      "sourcePage": 57
+    },
+    {
+      "id": "s3-009",
+      "front": "Qué guapo/a estás hoy. Escucha, por casualidad no tendrás 40$ que me pudieses prestar, ¿no?",
+      "back": "You look nice today! Listen, you wouldn't by any chance have $40 you could lend me, would you?",
+      "sourcePage": 57
+    },
+    {
+      "id": "s3-010",
+      "front": "¿Hay alguna posibilidad de que me prestases un euro para la máquina de café?",
+      "back": "Is there any chance I could borrow a euro for the coffee machine?",
+      "sourcePage": 57
+    },
+    {
+      "id": "s3-011",
+      "front": "Hola, Dave, ¡estás muy guapo hoy! Escucha, ¿hay alguna posibilidad de que me pudieses prestar 50$?",
+      "back": "Hi Dave, you look handsome today! Listen, is there any chance I could borrow $50 off you?",
+      "sourcePage": 57
+    },
+    {
+      "id": "s3-012",
+      "front": "¡Hola, Sue! ¡Estás guapísima! Por cierto, ¿hay alguna posibilidad de que me pudieses prestar 100$?",
+      "back": "Hi Sue! You look amazing! Oh, by the way, is there any chance I could borrow $100 off you?",
+      "sourcePage": 57
+    },
+    {
+      "id": "s3-013",
+      "front": "Lamento tener que pedirlo, ¿pero podrías prestarme 50$, por favor?",
+      "back": "I hate to have to ask but please, can I borrow $50?",
+      "sourcePage": 57
+    },
+    {
+      "id": "s3-014",
+      "front": "Lamento tener que pedirlo, pero por casualidad no tendrías 50$ que me pudieras prestar, ¿no?",
+      "back": "I hate to have to ask but you wouldn't by any chance have $50 you could lend me, would you?",
+      "sourcePage": 57
+    },
+    {
+      "id": "s3-015",
+      "front": "Lamento tener que pedirlo pero, ¿hay alguna posibilidad de que me pudieses prestar 50$ hasta el día en que cobremos?",
+      "back": "I hate to have to ask, but is there any chance I could borrow $50 until payday?",
+      "sourcePage": 57
+    },
+    {
+      "id": "s3-016",
+      "front": "Tenemos que recurrir a un préstamo para cubrir algunos costes a corto plazo.",
+      "back": "We have to resort to borrowing in order to cover some short-term costs.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-017",
+      "front": "Yo no quería tener que recurrir a un préstamo, pero es la única manera de cubrir nuestros costes.",
+      "back": "I didn't want to have to resort to borrowing, but it's the only way we can cover our costs.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-018",
+      "front": "Tenemos que recurrir a un préstamo para cubrir nuestros costes a corto plazo. Lo devolveremos más tarde.",
+      "back": "We have to resort to borrowing to cover our short-term costs. We'll pay it back later.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-019",
+      "front": "Endeudarnos sería nuestro último recurso. Esperemos que no llegue a eso.",
+      "back": "Borrowing money would be our last resort. Let's hope it doesn't come to that.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-020",
+      "front": "No queríamos endeudarnos, pero es nuestro último recurso.",
+      "back": "We didn't want to borrow any money, but it's our last resort.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-021",
+      "front": "Yo preferiría no pedir préstamos del banco, pero lo consideraría como último recurso.",
+      "back": "I'd rather not borrow any money from the bank, but I'd consider it as a last resort.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-022",
+      "front": "No tienen más remedio que pedir un préstamo al banco o rehipotecar la casa.",
+      "back": "They have no option other than to borrow from the bank or re-mortgage the house.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-023",
+      "front": "Tienen un problema de flujo de efectivo a corto plazo. No tienen más remedio que pedir un préstamo al banco.",
+      "back": "They have a short-term cash flow problem. They have no option other than to borrow from the bank.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-024",
+      "front": "No tenemos más remedio que pedir un préstamo al banco. Sólo es un problema de flujo de efectivo a corto plazo.",
+      "back": "We have no option other than to borrow from the bank. It's just a short-term cash flow problem.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-025",
+      "front": "Me temo que no nos queda más remedio que endeudarnos.",
+      "back": "I'm afraid we've been left with no choice other than to borrow.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-026",
+      "front": "No les queda más remedio que rehipotecar la casa.",
+      "back": "They've been left with no choice other than to re-mortgage the house.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-027",
+      "front": "No les queda más remedio que endeudarse. Es su último recurso.",
+      "back": "They've been left with no choice other than to borrow. It's their last resort.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-028",
+      "front": "Necesito pedir otro préstamo para agrupar todas mis deudas en un único préstamo.",
+      "back": "I need to take out another loan in order to consolidate all my debts.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-029",
+      "front": "No tenemos más remedio que pedir un gran préstamo para agrupar todos nuestros otros préstamos.",
+      "back": "We have no option other than to take a big loan out to consolidate all our other loans.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-030",
+      "front": "Será más fácil pagar todas las deudas por tus tarjetas de crédito si agrupas todas tus deudas.",
+      "back": "It'll be easier to pay off all your credit card bills if you consolidate your debts.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-031",
+      "front": "Pues, ya que te ofreces, me ayudaría mucho si me prestaras 250 dólares.",
+      "back": "Well, since you offered, it'd really help me out if you could lend me $250.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-032",
+      "front": "¡Qué amable por tu parte! Pues ya que te ofreces, estaría muy agradecido si me prestaras 150 dólares.",
+      "back": "How kind of you! Well, since you offered, I'd really be grateful if you could lend me $150.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-033",
+      "front": "¡Muchísimas gracias por ofrecerte! Pues, ya que te ofreces, me encantaría que me prestaras 2.500 dólares.",
+      "back": "Thank you so much for offering! Well, since you offered, I'd love to borrow $2,500.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-034",
+      "front": "¡Qué amable de tu parte ofrecerte! En realidad, me ayudaría mucho si me prestaras 900 dólares.",
+      "back": "Oh, it's so kind of you to offer! In reality, it'd really help me out if you lent me $900.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-035",
+      "front": "Fue muy amable de tu parte ofrecerte a prestarme el dinero, pero de verdad que no puedo pedirte prestado más.",
+      "back": "It was very kind of you to offer to lend me the money, but I really can't borrow any more.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-036",
+      "front": "¡Qué amable de tu parte ofrecerte! Pues la verdad es que me ayudaría mucho si me prestaras 100 dólares.",
+      "back": "How kind of you to offer! Well in fact, it would really help me if you could lend me $100.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-037",
+      "front": "Pues ya que te ofreces, me ayudaría mucho si me prestaras unos 400 dólares.",
+      "back": "Well, since you're offering, it would really help me out if you could lend me about $400.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-038",
+      "front": "¡Qué amable por tu parte! Pues ya que te ofreces, ¿podría pedirte prestados 850 dólares?",
+      "back": "That's so kind of you! Well, since you're offering, could I borrow $850?",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-039",
+      "front": "Normalmente no te lo pediría, pero ya que te ofreces, me ayudaría mucho si me pudieras prestar 100 dólares.",
+      "back": "Normally I wouldn't ask, but since you're offering, it'd really help me out if you could lend me $100.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-040",
+      "front": "Eres muy bueno por ofrecerte a prestarme ese dinero, pero bajo ningún concepto podría aceptarlo.",
+      "back": "You're so good to offer to lend me that money, but I simply couldn't accept.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-041",
+      "front": "Creo que estaré bien, pero eres muy bueno por ofrecerte a prestarme el dinero.",
+      "back": "I think I'll be fine but it was so good of you to offer to lend me that money.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-042",
+      "front": "¡Gracias Karen, qué buena eres por ofrecerte! De hecho, me vendrá bien que me prestaras unos cuantos cientos.",
+      "back": "Oh thanks Karen, you're so good to offer! In fact I really could do with borrowing a few hundred.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-043",
+      "front": "Odio pedírtelo, pero ya que has sido tan amable, ¿te importaría prestarme 800 dólares?",
+      "back": "I really hate to ask, but since you've been so kind to offer, would you mind lending me $800?",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-044",
+      "front": "¡Oh, gracias, Marilyn! Pues ya que has sido tan amable de ofrecerte, me encantaría que me prestaras 1.000 dólares.",
+      "back": "Oh, thanks, Marilyn! Well, since you've been so kind to offer, I'd love to borrow $1,000.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-045",
+      "front": "De acuerdo. Ya que has sido tan amable de ofrecerte, ¿te importaría prestarme 850 dólares?",
+      "back": "Ok then. Since you've been so kind to offer, would you mind lending me $850?",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-046",
+      "front": "Si él expresa su opinión en las reuniones, le dará mucho peso a la causa.",
+      "back": "If he voices his opinions at the meetings, it will lend a lot of weight to the cause.",
+      "sourcePage": 66
+    },
+    {
+      "id": "s3-047",
+      "front": "Ella es muy influyente. Su presencia en la cumbre le daría mayor peso a la causa.",
+      "back": "She's very influential. Her presence at the summit would lend weight to the cause.",
+      "sourcePage": 66
+    },
+    {
+      "id": "s3-048",
+      "front": "Si logramos que él exprese sus opiniones en la entrevista, le dará peso a nuestra causa.",
+      "back": "If we get him to voice his opinions at the interview, it'll lend weight to our cause.",
+      "sourcePage": 66
+    },
+    {
+      "id": "s3-049",
+      "front": "El estilo en el que está escrito el libro se presta a una variedad de interpretaciones.",
+      "back": "The style in which the book was written lends itself to a variety of interpretations.",
+      "sourcePage": 66
+    },
+    {
+      "id": "s3-050",
+      "front": "El estilo ambiguo en el que se escribió se presta a diversas interpretaciones.",
+      "back": "The ambiguous style in which it was written lends itself to many different interpretations.",
+      "sourcePage": 66
+    },
+    {
+      "id": "s3-051",
+      "front": "La actitud positiva del público hacia las nuevas tecnologías se presta a una mayor innovación en la industria tecnológica.",
+      "back": "The public's positive attitude toward new technology lends itself to further innovation in the IT industry.",
+      "sourcePage": 66
+    },
+    {
+      "id": "s3-052",
+      "front": "Los colores primarios oscuros no son adecuados para este salón.",
+      "back": "This living room doesn't lend itself to dark, primary colours.",
+      "sourcePage": 67
+    },
+    {
+      "id": "s3-053",
+      "front": "No creo que tu chaqueta sea adecuada para ocasiones formales.",
+      "back": "I don't think that your jacket lends itself to formal occasions.",
+      "sourcePage": 67
+    },
+    {
+      "id": "s3-054",
+      "front": "Su (de ella) comedor no es adecuado para cenas formales.",
+      "back": "Her dining room doesn't lend itself to formal dinners.",
+      "sourcePage": 67
+    },
+    {
+      "id": "s3-055",
+      "front": "Debido a la demanda de madera, los bosques del mundo tienen los días contados.",
+      "back": "Due to the demand for timber, the world's rainforests are living on borrowed time.",
+      "sourcePage": 67
+    },
+    {
+      "id": "s3-056",
+      "front": "Mi bisabuela tiene 96 años y ahora bromea con que tiene los días contados.",
+      "back": "My great grandmother is 96 now and she jokes about living on borrowed time.",
+      "sourcePage": 67
+    },
+    {
+      "id": "s3-057",
+      "front": "Gracias a los avances médicos, su enfermedad está bajo control. Se podría decir que tiene los días contados.",
+      "back": "Thanks to medical advances, his illness is under control. You could say he's living on borrowed time.",
+      "sourcePage": 67
+    },
+    {
+      "id": "s3-058",
+      "front": "Ella está a punto de cumplir 100 años y siempre está bromeando con que tiene los días contados.",
+      "back": "She's about to turn 100 and she's always joking about living on borrowed time.",
+      "sourcePage": 67
+    },
+    {
+      "id": "s3-059",
+      "front": "El estilo de escritura utilizado se presta a una variedad de interpretaciones.",
+      "back": "The style of writing used lends itself to a variety of interpretations.",
+      "sourcePage": 67
+    },
+    {
+      "id": "s3-060",
+      "front": "Espero que podamos contar con tu apoyo, porque definitivamente le daría peso a la causa.",
+      "back": "I hope we can count on your support because it would definitely lend weight to the cause.",
+      "sourcePage": 67
+    },
+    {
+      "id": "s3-061",
+      "front": "Prestar es el acto de dar dinero bajo la condición de que será devuelto.",
+      "back": "Lending is the act of giving money under the agreement that it will be returned.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-062",
+      "front": "Los préstamos excesivos por parte de los bancos pueden causar problemas a largo plazo.",
+      "back": "Excessive lending by banks can cause problems in the long-run.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-063",
+      "front": "Prestar dinero es una práctica adoptada por la mayoría de las instituciones.",
+      "back": "Lending is a practice adopted by most financial institutions.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-064",
+      "front": "Un prestamista es una persona u organización que presta dinero a aquellos que lo necesitan.",
+      "back": "A lender is a person or organization that lends money to those who need it.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-065",
+      "front": "Sólo me sirvo de prestamistas para necesidades de crédito a corto plazo.",
+      "back": "I only use lenders for short-term credit needs.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-066",
+      "front": "Algunos prestamistas son compasivos y otros son implacables.",
+      "back": "Some lenders are compassionate and others are ruthless.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-067",
+      "front": "Los prestatarios piden dinero prestado a los prestamistas.",
+      "back": "Borrowers borrow money from lenders.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-068",
+      "front": "Preferiría ser prestamista mucho antes que prestatario.",
+      "back": "I'd much rather be a lender than a borrower.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-069",
+      "front": "Los prestatarios deben prometer devolver el dinero que piden prestado a las instituciones financieras.",
+      "back": "Borrowers must promise to pay back the money they borrow from financial institutions.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-070",
+      "front": "Los acreedores son personas u organizaciones que prestan dinero a la gente.",
+      "back": "Creditors are people or organizations that lend money to people.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-071",
+      "front": "Los acreedores son también conocidos como prestamistas.",
+      "back": "Creditors are also known as lenders.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-072",
+      "front": "He pedido prestado demasiado dinero. Tengo una lista muy larga de acreedores.",
+      "back": "I've borrowed too much money. I have a really long list of creditors.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-073",
+      "front": "Los deudores son los que piden dinero prestado a los acreedores.",
+      "back": "Debtors are those who borrow money from creditors.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-074",
+      "front": "Preferiría ser acreedor que deudor por razones claras.",
+      "back": "I'd much rather be a creditor than a debtor, for obvious reasons.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-075",
+      "front": "¿Shirley, podrías llamar a todos estos deudores por favor y perseguirles para que paguen?",
+      "back": "Shirley, could you ring all these debtors please and chase them for payment?",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-076",
+      "front": "He decidido alquilar por un tiempo, porque estoy dudando si solicitar una hipoteca.",
+      "back": "I've decided to rent for a while because I'm not sure about getting a mortgage.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-077",
+      "front": "Ella va a alquilar un apartamento en la ciudad ya que sólo va a estar un año allí.",
+      "back": "She's renting an apartment in the city since she's only going to be there for a year.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-078",
+      "front": "Yo que tú alquilaría un piso propio. Compartir hoy en día es una pesadilla.",
+      "back": "If I were you I'd rent a place on my own. Sharing these days is a nightmare.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-079",
+      "front": "Sí que hace falta alquilar un coche para poder hacer un tour de la isla.",
+      "back": "You really need to hire a car in order to be able to tour the island.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-080",
+      "front": "El transporte público allí es terrible. Más te valdría alquilar un coche.",
+      "back": "Public transport there is terrible. You'd be much better off hiring a car.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-081",
+      "front": "Yo que tú alquilaría una furgoneta para el fin de semana y trasladaría todas mis cosas antes del lunes.",
+      "back": "If I were you, I'd hire a van for the weekend and shift all my stuff before Monday.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-082",
+      "front": "Ella trabaja en una agencia inmobiliaria y está especializada en alquilar oficinas.",
+      "back": "She works in a letting agency and specializes in letting office space.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-083",
+      "front": "Se alquilan oficinas. 2.500 metros cuadrados. Por favor, llame al 555 6565.",
+      "back": "Space to let. 2,500 Square Metres. Please call 555 6565.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-084",
+      "front": "Él ni siquiera trabaja. Gana dinero alquilando oficinas que posee en la ciudad.",
+      "back": "He doesn't even work. He earns money by letting office space that he owns in the city.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-085",
+      "front": "El banco se ha ofrecido a prestarme suficiente dinero para agrupar todas mis deudas en un único préstamo.",
+      "back": "The bank's offered to loan me enough money to consolidate all my debts.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-086",
+      "front": "Ella va a dejarme el resto del dinero que necesito para pagar la entrada de la casa.",
+      "back": "She's going to loan me the rest of the money that I need for the house deposit.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-087",
+      "front": "Yo que tú pediría un préstamo para agrupar todas mis deudas en un único préstamo.",
+      "back": "If I were you, I'd take out a loan in order to consolidate all my other debts.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-088",
+      "front": "Siempre estoy prestando mis DVDs y nunca me los devuelven.",
+      "back": "I'm always lending out my DVDs and I never get them back.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-089",
+      "front": "No te puedo prestar ninguno de mis CDs, porque ya los he prestado todos.",
+      "back": "I can't lend you any of my CDs because I've already lent them all out.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-090",
+      "front": "No debiste prestarlo. No tenías derecho a prestarlo.",
+      "back": "You shouldn't have lent it out. It wasn't yours to lend out.",
+      "sourcePage": 71
+    }
+  ]
+}

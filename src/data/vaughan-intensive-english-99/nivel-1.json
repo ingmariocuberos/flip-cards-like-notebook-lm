@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-99",
+  "bookTitle": "Libro 99",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Por favor, ¿me puedes prestar un euro?",
+      "back": "Please, can I borrow a euro?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-002",
+      "front": "Por favor, ¿me puedes dejar una regla?",
+      "back": "Please, can we borrow a ruler?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-003",
+      "front": "Por favor, ¿me puedes prestar una goma?",
+      "back": "Please, can I borrow a rubber?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-004",
+      "front": "Por favor, ¿me puedes prestar tu regla?",
+      "back": "Please, can I borrow your ruler?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-005",
+      "front": "Por favor, ¿me puedes prestar tu goma?",
+      "back": "Please, can I borrow your rubber?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-006",
+      "front": "¿Me puedes prestar tu regla, por favor?",
+      "back": "Can I borrow your ruler, please?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-007",
+      "front": "Por favor, ¿puedes dejarnos algunas maletas?",
+      "back": "Please, can we borrow some suitcases?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-008",
+      "front": "¿Puedes prestarnos algunas herramientas, por favor?",
+      "back": "Can we borrow some tools, please?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-009",
+      "front": "Por favor, ¿puedes dejarme algo de dinero?",
+      "back": "Please can I borrow some money?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-010",
+      "front": "¿Tienes una regla que me puedas prestar, por favor?",
+      "back": "Do you have a ruler I can borrow, please?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-011",
+      "front": "¿Tienes una goma que me puedas dejar, por favor?",
+      "back": "Do you have a rubber I can borrow, please?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-012",
+      "front": "¿Tienes un euro que me puedas prestar, por favor?",
+      "back": "Do you have a euro I can borrow, please?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-013",
+      "front": "¿Tienes una regla de sobra que me puedas prestar, por favor? (con «borrow»)",
+      "back": "Do you have a spare ruler I can borrow, please?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-014",
+      "front": "¿Tienes una goma de sobra que me puedas dejar, por favor?",
+      "back": "Do you have a spare rubber I can borrow, please?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-015",
+      "front": "No tengo regla. ¿Tienes una de sobra que me puedas prestar, por favor?",
+      "back": "I don't have a ruler. Do you have a spare one I can borrow, please?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-016",
+      "front": "¿Me prestas un boli, por favor?",
+      "back": "Please, can you lend me a pen?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-017",
+      "front": "¿Me prestas un euro, por favor?",
+      "back": "Please, can you lend me a euro?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-018",
+      "front": "¿Me prestas una regla, por favor?",
+      "back": "Please, can you lend me a ruler?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-019",
+      "front": "Por favor, ¿me prestas unas maletas?",
+      "back": "Please, can you lend us some suitcases?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-020",
+      "front": "Por favor, ¿me prestas un poco de dinero?",
+      "back": "Please, can you lend me some money?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-021",
+      "front": "Por favor, ¿me prestas unos muebles?",
+      "back": "Please, can you lend me some furniture?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-022",
+      "front": "¿Tienes una regla que me puedas prestar?",
+      "back": "Do you have a ruler you can lend me?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-023",
+      "front": "¿Tienes una goma que me pudieras prestar, por favor?",
+      "back": "Do you have a rubber you could lend me, please?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-024",
+      "front": "¿Tienes un euro que me pudieras prestar, por favor?",
+      "back": "Do you have a euro you could lend me, please?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-025",
+      "front": "¿Tienes una goma de sobra que me puedas prestar?",
+      "back": "Do you have a spare rubber you can lend me?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-026",
+      "front": "¿Tienes una regla de sobra que me puedas prestar, por favor? (con «lend»)",
+      "back": "Do you have a spare ruler you can lend me, please?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-027",
+      "front": "¿Tienes un boli de sobra que me puedas prestar, por favor?",
+      "back": "Do you have a spare pen you can lend me, please?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-028",
+      "front": "-No tengo boli. -Te presto el mío.",
+      "back": "-I don't have a pen. -I can lend you mine.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-029",
+      "front": "-No tengo goma. -No te preocupes; yo te presto la mía.",
+      "back": "-I don't have a rubber. -Don't worry; I can lend you mine.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-030",
+      "front": "-No tengo dinero. -No te preocupes; yo te presto algo.",
+      "back": "-I don't have any money. -No problem; I can lend you some.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-031",
+      "front": "A veces presto dinero a los amigos, pero yo nunca les pido dinero prestado.",
+      "back": "Sometimes I lend money to friends, but I never borrow money from them.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-032",
+      "front": "A veces les presta dinero a los amigos, pero él nunca necesita pedirles dinero prestado.",
+      "back": "Sometimes he lends money to friends, but he never needs to borrow money from them.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-033",
+      "front": "Nunca pido dinero prestado, pero siempre estoy prestando dinero a mis amigos.",
+      "back": "I never borrow money, but I'm always lending money to my friends.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-034",
+      "front": "No les pido cosas prestadas a mis amigos.",
+      "back": "I don't borrow things from my friends.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-035",
+      "front": "No les pido cosas prestadas ni a mis amigos ni a mi familia.",
+      "back": "I don't borrow stuff from my friends or from my family.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-036",
+      "front": "Nunca le pido dinero prestado a nadie, pero a veces les pido libros prestados a mis amigos.",
+      "back": "I never borrow money from anyone, but sometimes I borrow books from my friends.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-037",
+      "front": "Nunca presto dinero a los demás, pero a veces pido dinero prestado.",
+      "back": "I never lend money to others, but sometimes I borrow money.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-038",
+      "front": "Ocasionalmente pido dinero prestado, pero nunca le presto dinero a nadie.",
+      "back": "Occasionally I borrow money, but I never lend money to anyone.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-039",
+      "front": "Nunca tengo dinero, así que siempre pido dinero prestado.",
+      "back": "I never have any money, so I'm always borrowing money.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-040",
+      "front": "Prefiero pedir dinero prestado que prestar dinero.",
+      "back": "I prefer to borrow money than to lend money.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-041",
+      "front": "Preferimos prestar dinero que pedir dinero prestado.",
+      "back": "We prefer to lend money than to borrow money.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-042",
+      "front": "No me gusta prestar mis libros a otra gente. Prefiero pedirlos prestados.",
+      "back": "I don't like to lend my books to other people. I prefer to borrow them.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-043",
+      "front": "Te puedo prestar mi CD si me dejas ese DVD.",
+      "back": "I can lend you my CD, if you let me borrow that DVD.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-044",
+      "front": "Te prestaré mi libro si me dejas este DVD.",
+      "back": "I'll lend you my book, if you let me borrow this DVD.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-045",
+      "front": "Te puedo prestar 100 dólares si me dejas tu coche este fin de semana.",
+      "back": "I can lend you $100, if you let me borrow your car this weekend.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-046",
+      "front": "Necesito que me prestes dinero para decorar mi cocina.",
+      "back": "I need to borrow some money to decorate my kitchen.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-047",
+      "front": "Él necesita pedir dinero prestado para decorar su baño.",
+      "back": "He needs to borrow some money to decorate his bathroom.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-048",
+      "front": "Necesitamos pedir dinero prestado para decorar la casa.",
+      "back": "We need to borrow some money to decorate the house.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-049",
+      "front": "Necesitamos pedir dinero prestado para pagar la factura de la luz.",
+      "back": "We need to borrow some money to pay the electricity bill.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-050",
+      "front": "Necesito que me prestes dinero para pagar la factura del gas.",
+      "back": "I need to borrow some money to pay the gas bill.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-051",
+      "front": "Ella necesita pedir dinero prestado para pagar su factura telefónica.",
+      "back": "She needs to borrow the money to pay her phone bill.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-052",
+      "front": "Me van a prestar dinero para pagar mi matrícula.",
+      "back": "I'm borrowing some money to pay for my tuition.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-053",
+      "front": "Ella va a pedir el dinero prestado para pagar sus tasas de matrícula.",
+      "back": "She's borrowing the money to pay her tuition fees.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-054",
+      "front": "Él no va a pedir el dinero prestado para pagar su matrícula; lo va a pedir para pagar las facturas.",
+      "back": "He isn't borrowing the money to pay for his tuition; he's borrowing it to pay his bills.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-055",
+      "front": "Le voy a prestar el dinero para ayudarlo a decorar su cocina.",
+      "back": "I'm lending him the money to help him decorate his kitchen.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-056",
+      "front": "Ella le va a prestar el dinero para ayudarlo a pagar las tasas de la matrícula.",
+      "back": "She's lending him the money to help him pay his tuition fees.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-057",
+      "front": "Él me va a prestar el dinero para ayudarme a pagar mis facturas.",
+      "back": "He's lending me the money to help me pay my bills.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-058",
+      "front": "No puedo prestarte dinero. Ya voy a pedir dinero prestado yo para pagar las facturas.",
+      "back": "I can't lend you any money. I'm already borrowing money to pay the bills.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-059",
+      "front": "Ella no puede prestarle dinero. Ya va a pedir dinero prestado ella para decorar la casa.",
+      "back": "She can't lend him any money. She's already borrowing money to decorate the house.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-060",
+      "front": "Ellos no pueden prestarte dinero. Ya van a pedir dinero prestado ellos para pagar la tasa de mi matrícula.",
+      "back": "They can't lend you any money. They're already borrowing money to pay my tuition fees.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-061",
+      "front": "No puedo seguir prestándote dinero.",
+      "back": "I can't keep lending you money.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-062",
+      "front": "Siempre estás pidiendo dinero prestado. No puedo seguir prestándote dinero.",
+      "back": "You're always borrowing money. I can't keep lending you money.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-063",
+      "front": "Siempre estás pidiendo prestados mis DVDs. No puedo seguir prestándotelos.",
+      "back": "You're always borrowing my DVDs. I can't keep lending them to you.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-064",
+      "front": "Me temo que no te puedo prestar más dinero.",
+      "back": "I'm afraid I can't lend you any more money.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-065",
+      "front": "Me temo que no te puedo prestar más dinero. Aún me debes 250$.",
+      "back": "I'm afraid I can't lend you any more money. You still owe me $250.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-066",
+      "front": "Aún me debes 400$. Me temo que no te puedo prestar más dinero.",
+      "back": "You still owe me $400. I'm afraid I can't lend you any more money.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-067",
+      "front": "No pienso prestarte más libros míos.",
+      "back": "I'm not lending you any more of my books.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-068",
+      "front": "No pienso prestarte más DVDs míos.",
+      "back": "I'm not lending you any more of my DVDs.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-069",
+      "front": "No pienso prestarte más dinero, porque aún me debes 250$.",
+      "back": "I'm not lending you any more money because you still owe me $250.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-070",
+      "front": "No puedes seguir pidiendo dinero prestado a tus amigos.",
+      "back": "You can't keep borrowing money from your friends.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-071",
+      "front": "No puedes seguir pidiendo dinero prestado a tu familia, Carol.",
+      "back": "You can't keep borrowing money from your family, Carol.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-072",
+      "front": "Él no puede seguir pidiendo dinero prestado a sus amigos y familiares.",
+      "back": "He can't keep borrowing money from his friends and family.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-073",
+      "front": "No puedo seguir pidiendo dinero prestado a mis amigos.",
+      "back": "I can't keep borrowing money from my friends.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-074",
+      "front": "No puedo seguir pidiendo dinero prestado a mis amigos y mi familia.",
+      "back": "I can't keep borrowing money from my friends and family.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-075",
+      "front": "Eres muy amable al ofrecerte, pero no puedo seguir pidiendo dinero prestado a los demás.",
+      "back": "It's very kind of you to offer, but I can't keep borrowing money from others.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-076",
+      "front": "¿Me puedes echar una mano?",
+      "back": "Can you lend me a hand?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-077",
+      "front": "¿Me puedes echar una mano en la cocina?",
+      "back": "Can you lend me a hand in the kitchen?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-078",
+      "front": "Chicos, ¿me podéis echar una mano en el jardín?",
+      "back": "Can you guys lend me a hand in the garden?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-079",
+      "front": "-Tengo mucho trabajo que hacer. -¿Te puedo echar una mano?",
+      "back": "-I have a lot of work to do. -Can I lend you a hand?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-080",
+      "front": "-Necesito volver a trabajar. -¿Te puedo echar una mano?",
+      "back": "-I need to get back to work. -Can I lend you a hand?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-081",
+      "front": "-Voy a trabajar en el jardín. -¿Te podemos echar una mano?",
+      "back": "-I'm going to work in the garden. -Can we lend you a hand?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-082",
+      "front": "Te puedo echar una mano con eso si quieres.",
+      "back": "I can lend you a hand with that if you want.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-083",
+      "front": "¿Me puedes echar una mano con esto, por favor?",
+      "back": "Can you lend me a hand with this please?",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-084",
+      "front": "Por favor, ¿me puedes echar una mano con estos libros?",
+      "back": "Please can you lend me a hand with these books?",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-085",
+      "front": "Échame una mano, ¿quieres?",
+      "back": "Lend me a hand, will you?",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-086",
+      "front": "Échame una mano con esto, ¿quieres?",
+      "back": "Lend me a hand with this, will you?",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-087",
+      "front": "Échame una mano en la cocina, ¿quieres?",
+      "back": "Lend me a hand in the kitchen, will you?",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-088",
+      "front": "Échame una mano con esto y yo te echaré una mano después.",
+      "back": "Lend me a hand with this and I'll lend you a hand later.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-089",
+      "front": "Échale una mano en la cocina (a él) y él te echará una mano en el jardín.",
+      "back": "Lend him a hand in the kitchen and he'll lend you a hand in the garden.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-090",
+      "front": "Échale una mano con sus deberes (a ella) y ella te echará una mano con los tuyos.",
+      "back": "Lend her a hand with her homework and she'll lend you a hand with yours.",
+      "sourcePage": 18
+    }
+  ]
+}
