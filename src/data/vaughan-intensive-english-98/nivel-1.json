@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-98",
+  "bookTitle": "Libro 98",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Quiero conocer a alguien rico.",
+      "back": "I want to meet someone rich.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-002",
+      "front": "Ella quiere conocer a alguien famoso.",
+      "back": "She wants to meet someone famous.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-003",
+      "front": "Ella quiere conocer a alguien rico y famoso.",
+      "back": "She wants to meet someone rich and famous.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-004",
+      "front": "Van a conocer al presidente.",
+      "back": "They're going to meet the president.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-005",
+      "front": "Ella va a conocer al director ejecutivo.",
+      "back": "She's going to meet the CEO.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-006",
+      "front": "Ella va a conocer a un actor.",
+      "back": "She's going to meet an actor.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-007",
+      "front": "Él va a encontrarse con Philip por primera vez.",
+      "back": "He's going to meet Philip for the first time.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-008",
+      "front": "Esta será la primera vez que me reúno con el CEO.",
+      "back": "This will be the first time I meet the CEO.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-009",
+      "front": "Voy a encontrarme con él por primera vez.",
+      "back": "I'm going to meet him for the first time.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-010",
+      "front": "Se van a conocer mañana.",
+      "back": "They're going to meet each other tomorrow.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-011",
+      "front": "Se van a encontrar por primera vez.",
+      "back": "They're going to meet for the first time.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-012",
+      "front": "Mañana se van a encontrar por primera vez.",
+      "back": "Tomorrow, they're going to meet each other for the first time.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-013",
+      "front": "(Ella) Por fin le va a conocer mañana.",
+      "back": "She's finally going to meet him tomorrow.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-014",
+      "front": "Por fin se van a conocer mañana.",
+      "back": "They're finally going to meet tomorrow.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-015",
+      "front": "Por fin conoceré al director ejecutivo mañana.",
+      "back": "I'm finally meeting the CEO for the first time tomorrow.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-016",
+      "front": "Hola. ¡Encantado/a!",
+      "back": "Hello. Pleased to meet you.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-017",
+      "front": "Encantado. Me llamo Paul.",
+      "back": "Pleased to meet you. My name's Paul.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-018",
+      "front": "Me llamo Laura. Encantada.",
+      "back": "My name's Laura. Pleased to meet you.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-019",
+      "front": "-Paul, ella es Hannah. Hannah, él es Paul. -Hola, Hannah. Encantado.",
+      "back": "-Paul, this is Hannah. Hannah, this is Paul. -Hello, Hannah. Pleased to meet you.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-020",
+      "front": "-Jane, te presento a Luke. -Encantada, Luke. -Igualmente.",
+      "back": "-Jane, this is Luke. -Pleased to meet you, Luke. -You too.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-021",
+      "front": "-Y él es Álvaro. -Hola Álvaro, encantado/a. -Igualmente.",
+      "back": "-And this is Álvaro. -Hi Álvaro, pleased to meet you. -You too.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-022",
+      "front": "-Craig, permíteme presentarte a Layla. -Hola, Layla. Encantado.",
+      "back": "-Craig, let me introduce you to Layla. -Hi, Layla. Pleased to meet you.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-023",
+      "front": "-Josephine, permíteme presentarte a Ian. -Hola, Ian. Encantado.",
+      "back": "-Josephine, let me introduce you to Ian. -Hi, Ian. Pleased to meet you.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-024",
+      "front": "-Álvaro, permíteme presentarte a Paul. -Hola, Paul. Encantado.",
+      "back": "-Álvaro, let me introduce you to Paul. -Hello, Paul. Pleased to meet you.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-025",
+      "front": "-Hola. Me llamo Laura. Y perdón, ¿cómo te llamas tú? -Me llamo Josephine, encantada.",
+      "back": "-Hi. My name's Laura. And sorry, what's your name? -My name's Josephine, pleased to meet you.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-026",
+      "front": "-Hola. Me llamo Craig. Y perdón, ¿tú cómo te llamas? -Me llamo Tim. Encantado.",
+      "back": "-Hello. My name's Craig. And sorry, what's your name? -My name's Tim. Pleased to meet you.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-027",
+      "front": "-Hola, me llamo Josephine. Y perdón, ¿tú cómo te llamas? -Me llamo Paul. Encantado.",
+      "back": "-Hello, my name's Josephine. And sorry, what's your name? -My name's Paul. Pleased to meet you.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-028",
+      "front": "-Encantado/a. -Igualmente.",
+      "back": "-Pleased to meet you. -Likewise.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-029",
+      "front": "-Hola, Hannah. Encantado/a. -Igualmente.",
+      "back": "-Hello Hannah. Pleased to meet you. -Likewise.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-030",
+      "front": "-Hannah, él es Craig. Craig, ella es Hannah. -Encantado Hannah. -Igualmente.",
+      "back": "-Hannah, this is Craig. Craig, this is Hannah. -Nice to meet you Hannah. -Likewise.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-031",
+      "front": "Quedamos en la biblioteca.",
+      "back": "Meet me at the library.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-032",
+      "front": "Nos vemos en la oficina de correos.",
+      "back": "I'll meet you at the post office.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-033",
+      "front": "¿Me esperas en la estación?",
+      "back": "Can you meet me at the station?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-034",
+      "front": "Te veo en el andén.",
+      "back": "Meet me on the platform.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-035",
+      "front": "Nos vemos en el andén.",
+      "back": "I'll meet you on the platform.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-036",
+      "front": "¿Me esperas en el tren?",
+      "back": "Can you meet me on the train?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-037",
+      "front": "Quedamos justo fuera de la estación.",
+      "back": "Meet me outside the station.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-038",
+      "front": "Nos vemos justo fuera de la oficina de correos.",
+      "back": "I'll meet you just outside the post office.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-039",
+      "front": "Nos vemos justo fuera de la estación, donde está la oficina de correos.",
+      "back": "I'll meet you outside the station where the post office is.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-040",
+      "front": "Quedamos al lado del río.",
+      "back": "Meet me by the river.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-041",
+      "front": "¿Me esperas por donde la estatua?",
+      "back": "Can you meet me by the statue?",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-042",
+      "front": "¿Me esperas por donde el cajero automático que está dentro de la estación?",
+      "back": "Can you meet me by the cash machine in the station?",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-043",
+      "front": "¿Me esperas frente a la cafetería?",
+      "back": "Can you meet me opposite the cafe?",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-044",
+      "front": "Quedamos frente a la estación.",
+      "back": "Meet me opposite the station.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-045",
+      "front": "Nos vemos frente a la biblioteca.",
+      "back": "I'll meet you opposite the library.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-046",
+      "front": "Quedamos allí el domingo.",
+      "back": "Meet me there on Sunday.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-047",
+      "front": "Quedamos allí a las 5 de la tarde.",
+      "back": "Meet me there at 5pm.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-048",
+      "front": "Quedamos allí el domingo a las 5 de la tarde.",
+      "back": "Meet me there on Sunday at 5pm.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-049",
+      "front": "Espera en frente de la estación y me reuniré allí contigo.",
+      "back": "Wait opposite the station and I'll meet you there.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-050",
+      "front": "Espera en frente del banco y me reuniré allí contigo.",
+      "back": "Wait for me opposite the bank and I'll meet you there.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-051",
+      "front": "¿Puedes esperarme en la puerta del café? Te veo ahí en 5 minutos.",
+      "back": "Can you wait for me outside the café? I'll meet you there in 5 minutes.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-052",
+      "front": "-Philip, estoy en la estación. ¿Dónde estás? -Quédate donde estás y quedamos ahí.",
+      "back": "-Philip, I'm at the station. Where are you? -Stay where you are and I'll meet you there.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-053",
+      "front": "-Estoy aquí. ¿Dónde estás? -Voy de camino. Quédate donde estás y quedamos ahí.",
+      "back": "-I'm here. Where are you? -I'm on my way. Stay where you are and I'll meet you there.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-054",
+      "front": "-Joe, estoy en el cine. No te encuentro. -Voy de camino. Quédate donde estás y quedamos ahí.",
+      "back": "-Joe, I'm at the cinema. I can't find you. -I'm on my way. Stay where you are and I'll meet you there.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-055",
+      "front": "-Estoy en el andén. ¿Dónde estás? -No te muevas. Quedamos ahí.",
+      "back": "-I'm on the platform. Where are you? -Don't move. I'll meet you there.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-056",
+      "front": "-Estoy en el tren. ¿Dónde estás? -No te muevas. Quedamos ahí en 5 minutos.",
+      "back": "-I'm on the train. Where are you? -Don't move. I'll meet you there in 5 minutes.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-057",
+      "front": "-Estoy en el tren. ¿Dónde estás tú? -Estoy a 5 minutos. No te muevas. Quedamos ahí.",
+      "back": "-I'm on the train. Where are you? -I'm 5 minutes away. Don't move. I'll meet you there.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-058",
+      "front": "Está al lado del río. Me voy a reunir con él allí.",
+      "back": "He's by the river. I'm going to meet him there.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-059",
+      "front": "Está al lado de la estatua. Él se encontrará con ella ahí.",
+      "back": "She's by the statue. He's going to meet her there.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-060",
+      "front": "Están en la oficina de correos, al lado de la puerta. Anne se encontrará con ellos allí.",
+      "back": "They're in the post office by the door. Anne's going to meet them there.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-061",
+      "front": "Quedemos.",
+      "back": "Let's meet up.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-062",
+      "front": "Quedemos pronto.",
+      "back": "Let's meet up soon.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-063",
+      "front": "Quedemos el sábado.",
+      "back": "Let's meet up on Saturday.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-064",
+      "front": "Quedemos otra vez.",
+      "back": "Let's meet up again.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-065",
+      "front": "Vamos a volver a quedar pronto.",
+      "back": "We're meeting up again soon.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-066",
+      "front": "Van a volver a quedar la semana próxima.",
+      "back": "They're going to meet up again next week.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-067",
+      "front": "¿Para cuándo quedamos?",
+      "back": "When are we meeting up?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-068",
+      "front": "¿Para cuándo vamos a quedar?",
+      "back": "When are we going to meet up?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-069",
+      "front": "¿Para cuándo quieres quedar?",
+      "back": "When do you want to meet up?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-070",
+      "front": "Nos vamos a ver luego.",
+      "back": "We're meeting up later.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-071",
+      "front": "Vamos a vernos más tarde. ¿Quieres venirte?",
+      "back": "We're meeting up later. Do you want to come along?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-072",
+      "front": "¿Habéis quedado vosotros dos para veros luego? ¿Puedo ir?",
+      "back": "Are you two meeting up later? Can I come along?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-073",
+      "front": "Me veo con Patricia este domingo.",
+      "back": "I'm meeting up with Patricia this Sunday.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-074",
+      "front": "Ella necesita ayuda con su inglés, por lo que he quedado para verme con ella el domingo.",
+      "back": "She needs help with her English so I'm meeting up with her on Sunday.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-075",
+      "front": "¿Vas a verte con ella el domingo que viene también?",
+      "back": "Are you meeting up with her next Sunday too?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-076",
+      "front": "Estoy en una reunión.",
+      "back": "I'm in a meeting.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-077",
+      "front": "No puedo hablar ahora mismo. Estoy en una reunión.",
+      "back": "I can't talk right now. I'm in a meeting.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-078",
+      "front": "Lo siento, ahora no puedo hablar. Estoy en una reunión.",
+      "back": "I'm sorry, I can't talk now. I'm in a meeting.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-079",
+      "front": "Tenemos una reunión.",
+      "back": "We're having a meeting.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-080",
+      "front": "Tenemos una reunión mañana.",
+      "back": "We're having a meeting tomorrow.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-081",
+      "front": "Tenemos una reunión en cinco minutos. ¿Es urgente?",
+      "back": "We're having a meeting in five minutes. Is it urgent?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-082",
+      "front": "Tenemos que celebrar una reunión sobre ese tema.",
+      "back": "We need to hold a meeting on that subject.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-083",
+      "front": "¿Vamos a celebrar una reunión sobre ese tema?",
+      "back": "Are we going to hold a meeting on that topic?",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-084",
+      "front": "Sí, vamos a celebrar una reunión sobre ese tema.",
+      "back": "Yes, we're going to hold a meeting on that topic.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-085",
+      "front": "Tenemos que tener una reunión sobre esto.",
+      "back": "We have to have a meeting about this.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-086",
+      "front": "Tenemos que tener una reunión sobre su conducta (de él).",
+      "back": "We have to have a meeting about his behaviour.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-087",
+      "front": "¿Podemos tener una reunión sobre ese asunto mañana?",
+      "back": "Can we have a meeting about it tomorrow?",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-088",
+      "front": "Tenemos que organizar una quedada.",
+      "back": "We need to arrange a get-together.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-089",
+      "front": "Podemos organizar una quedada.",
+      "back": "We can arrange a get-together.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-090",
+      "front": "Podemos organizar una quedada el mes que viene.",
+      "back": "We can arrange a get-together next month.",
+      "sourcePage": 18
+    }
+  ]
+}
