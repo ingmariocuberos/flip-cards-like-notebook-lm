@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-115",
+  "bookTitle": "Libro 115",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "¡Si me quedo dormido despiértame, por favor!",
+      "back": "If I oversleep, please wake me up!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "Si pongo el despertador a las 10, seguro que no me quedo dormido.",
+      "back": "If I set my alarm clock for 10am, I definitely won't oversleep.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "No quiero quedarme dormido, así que si no estoy para las 9, por favor, llámame para despertarme.",
+      "back": "I don't want to oversleep so if I'm not down by 9, please give me a wake-up call.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "¡Si se quedara dormido y se perdiera la reunión, le mataría!",
+      "back": "If he overslept and missed the meeting, I would kill him!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "¡No se quedaría dormida si se pusiera realmente el despertador!",
+      "back": "She wouldn't oversleep if she actually set an alarm clock!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "Se volvió a quedar dormida. ¡Dormiría todo el día si no la despertara!",
+      "back": "She overslept again. She would sleep all day if I didn't make her wake up!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "Si no le hubiera despertado, se habría quedado dormido y perdido el vuelo.",
+      "back": "If I hadn't woken him up, he would have overslept and missed the flight.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "Si no hubiera bebido tanto la noche anterior, no se habría quedado dormida y llegado tan tarde.",
+      "back": "If she hadn't drunk so much the night before, she wouldn't have overslept and been so late.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "Si no me hubiera quedado sin batería en el teléfono, el despertador habría sonado y no me habría quedado dormido.",
+      "back": "If I hadn't run out of battery on my phone, the alarm would have gone off and I wouldn't have overslept.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "Ojalá no me hubiera quedado dormido. Ahora voy a llegar tarde al trabajo y mi jefe me matará.",
+      "back": "I wish I hadn't overslept. Now I'm going to be late for work and my boss will kill me.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "Ojalá me hubiera despertado a tiempo. Me quedé dormido y no tuve tiempo para el desayuno.",
+      "back": "I wish I had woken up on time. I overslept and didn't have time for breakfast.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "¡Ojalá tuviera un despertador! ¡Así no me quedaría dormido tanto tiempo!",
+      "back": "I wish I had an alarm clock! That way I wouldn't oversleep so much!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "Mi despertador sonó, pero no lo oí y me quedé dormido.",
+      "back": "My alarm went off but I didn't hear it and I overslept.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Mi hermano dijo que su teléfono se quedó sin batería, y por tanto se quedó dormido.",
+      "back": "My brother said his phone ran out of battery so he overslept.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "¡Anda, despiértate! ¡Dijiste que no querías quedarte dormido!",
+      "back": "Wake up, would you! You said you didn't want to oversleep!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Egbert se entusiasmó demasiado y se pasó con el aftershave.",
+      "back": "Egbert got carried away and overdid it with the aftershave.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "¡Laura se entusiasmó demasiado y se olvidó del asado hasta que se pasó totalmente!",
+      "back": "Laura got carried away and forgot about the roast until it was totally overdone!",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "¡No te entusiasmes demasiado ni te pases con el régimen, por favor!",
+      "back": "Don't get carried away and overdo it with the diet please!",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "Él se pasó de la raya con los piropos.",
+      "back": "He crossed the line with the compliments.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "Ella siempre se pasa de la raya con los chistes.",
+      "back": "She always crosses the line with the jokes.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "Hay un límite, Zara, y no quiero que lo superes. No te pases.",
+      "back": "There's a line, Zara, and I don't want you to cross it. Don't overdo it.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "Todo el mundo cree que Sandra llevó las cosas demasiado lejos en la fiesta de los empleados.",
+      "back": "Everyone thinks Sandra took it too far at the staff party.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "¿Por qué siempre llevas las cosas demasiado lejos? Te has pasado con los chistes desagradables esta vez.",
+      "back": "Why do you always have to take it too far? You've overdone it with the nasty jokes this time.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "Su jefe siempre se pasa con los piropos y los lleva demasiado lejos.",
+      "back": "Her boss always overdoes the compliments and takes them too far.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "¡En Navidades es común consentirse y pasarse con los bombones!",
+      "back": "At Christmas it's common to overindulge and overdo it on the sweets!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "¿Tú te consientes durante las Navidades y te pasas con los bombones?",
+      "back": "Do you overindulge at Christmas time and overdo it on the chocolates?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "Se consintió con las tartas el fin de semana y se sintió como si se hubiera pasado.",
+      "back": "She overindulged on cakes at the weekend and felt like she had overdone it.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "Mi hermana es muy golosa y siempre se pasa con el helado.",
+      "back": "My sister is such a pig and always overdoes it on the ice-cream.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "¡No te pases con la nata montada! ¡Qué goloso eres!",
+      "back": "Don't overdo it with the whipped cream! You're such a pig!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Sus compañeros de clase le llamaron goloso por haberse pasado con los bombones en la fiesta.",
+      "back": "His classmates called him a pig for overdoing it with the sweets at the party.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "¿Has revisado tu sueldo este mes? A mí me han pagado de más.",
+      "back": "Have you checked your salary this month? I've been overpaid.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "¡Qué suerte la tuya! En el salario de este mes me han pagado menos de lo que corresponde.",
+      "back": "Lucky you! In this month's salary I've been underpaid.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "Todos los meses me pagan menos de lo que corresponde.",
+      "back": "Every month I'm underpaid.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "Un mes le pagaron de más en el sueldo (a él) y tuvo que devolverlo al mes siguiente.",
+      "back": "They overpaid him one month in his wages and he had to pay it back the next month.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "Revisó su sueldo y notó que le habían pagado menos de lo que le correspondía nuevamente.",
+      "back": "He checked his wages and spotted he had been underpaid again.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "No puede ser tan difícil pagarle correctamente a las personas, ¿o sí? ¡Siempre hay alguien a quien se le paga menos de lo que le corresponde!",
+      "back": "It can't be that difficult to pay people correctly, can it? Someone's always underpaid!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "Tengo las domiciliaciones acordadas con mi banco, ¡así que nunca pago de más!",
+      "back": "I have a direct debit set up with my bank, so I never overpay!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "Si me vuelven a pagar menos de lo que me corresponde este mes, entraré en números rojos cuando tenga que pagar las facturas.",
+      "back": "If they underpay me again this month, I'll go into my overdraft when my direct debit comes out.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "A Chris le pagaron menos de lo que le correspondía, así que no pudo pagar del todo sus domiciliaciones bancarias.",
+      "back": "Chris was underpaid so he couldn't pay off his direct debits.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "Le pagaron 1.000$ de más a Lucinda, pero le dijeron que lo podía devolver en cuotas mensuales.",
+      "back": "They overpaid Lucinda $1,000, but they said she could pay it back in monthly installments.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "Estoy pagando mi nevera nueva a plazos mensuales, ¡pero creo que estoy pagando de más!",
+      "back": "I'm paying off my new fridge in monthly installments, but I think I am overpaying!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "A ella constantemente le pagaban menos de lo que le correspondía, por lo que se retrasó con sus cuotas mensuales.",
+      "back": "She was constantly underpaid, so she fell behind on her monthly installments.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "¿Por qué será que los peces gordos siempre tienen un sueldo excesivo?",
+      "back": "Why is it that the big cheeses are always overpaid?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "A la gente más pequeña siempre se le paga de menos, mientras que los peces gordos tienen un sueldo excesivo.",
+      "back": "The little guys are always underpaid while the big cheeses are overpaid.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "¡Quiero ser un pez gordo algún día sólo para tener un sueldo ridículamente excesivo!",
+      "back": "I want to be a big cheese one day, just so I can be ridiculously overpaid!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "¡Este cordero está un poco seco! ¿Dirías que está achicharrado?",
+      "back": "This lamb is a bit dry! Would you say it's overcooked?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "He vuelto a cocinar la lasaña demasiado y ha salido muy seca.",
+      "back": "I overcooked the lasagna again and it's come out really dry.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "Ella tiene un horno nuevo y ha cocinado la carne demasiado. ¡Está muy seca!",
+      "back": "She's just got a new oven, and she overcooked the roast beef. It's so dry!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "¿No te parece algo duro este pollo? Yo creo que se te ha pasado.",
+      "back": "Don't you find this chicken a bit chewy? I think it's overcooked.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "¡Siempre cocinan demasiado las chuletillas de cordero y salen muy duras!",
+      "back": "They always overcook the lamb chops and they come out really chewy!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "¡Estos filetes están duros! Se te han pasado otra vez, ¿verdad?",
+      "back": "These steaks are chewy! You've overcooked them again, haven't you?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "¡Este pollo está tan poco hecho que está prácticamente crudo!",
+      "back": "This chicken is so undercooked it's practically raw!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "¿Estás seguro de que esto no está poco hecho? A mí me parece crudo.",
+      "back": "Are you sure this isn't undercooked? It looks raw to me.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "¿Cómo de sangrienta tiene que estar esta carne para decir que está cruda? ¡Está muy poco hecha!",
+      "back": "How pink does this meat have to be to be classed as raw? It's so undercooked!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "¡Qué asco! Esta pechuga de pollo está tan poco hecha que está incomible.",
+      "back": "Yuck! This chicken breast is so undercooked it's inedible.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "No me fiaría nada de esos kebabs; siempre están poco hechos hasta el punto de ser incomibles.",
+      "back": "I wouldn't trust those kebabs; they're always undercooked to the point of being inedible.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "Estas lentejas están poco hechas. Yo no me las comería, ya que son incomibles.",
+      "back": "These lentils are undercooked. I wouldn't eat them, as they're inedible.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "Estos muslos de pollo son peligrosos para la salud. ¡Están poco hechos!",
+      "back": "These chicken drumsticks are a safety hazard. They're undercooked!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "Estas albóndigas están poco hechas y probablemente sean peligrosas para la salud.",
+      "back": "These meatballs are undercooked and probably a safety hazard.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "¡No te comas esta carne picada poco hecha! ¡Es peligrosa para la salud!",
+      "back": "Don't eat this undercooked mince! It's a safety hazard!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "Comí en exceso anoche; no puedo volver a ver otro curry.",
+      "back": "I seriously overate last night; I can't look at another curry again.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "Ella comió demasiado y estuvo enferma durante toda la tarde.",
+      "back": "She seriously overate and was sick the whole evening.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "Hemos comido demasiado durante estas Navidades y ahora ya no soporto pensar en otra tartita de fruta especiada.",
+      "back": "We seriously overate this Christmas and now I can't bear the thought of another mince pie.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "Mi madre sobrealimentó a mi hámster y tuve que llevarlo al veterinario.",
+      "back": "My mum overfed my hamster and I had to take it to the vets'.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "No tenían ni idea de cuánto alimentar a su carpa dorada, así que la sobrealimentaron y murió.",
+      "back": "They had no idea about how much to feed their goldfish so they overfed it and it died.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "¿Cómo has podido cebar a una carpa dorada?",
+      "back": "How did you manage to overfeed a goldfish?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "No sabían por qué el gato comía tan poco.",
+      "back": "They didn't know why the cat was undereating.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "Cuando era modelo, le obligaban todo el tiempo a comer lo mínimo.",
+      "back": "When she was a model she was consistently forced to undereat.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "No comió lo suficiente durante una semana y se quedó tan flaca como un palo.",
+      "back": "She underate for a week and looked stick thin.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "No alimentaban lo suficiente a su perro hasta el punto de que un vecino llamó a la Protectora de Animales.",
+      "back": "They underfed their dog to the point that a neighbour called the RSPCA.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "Su gato (de él) parecía tan desnutrido que un vecino empezó a darle de comer en secreto.",
+      "back": "His cat looked so underfed that a neighbour started secretly giving it food.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "¿Es cosa mía o todas estas muñecas parecen desnutridas?",
+      "back": "Is it just me or do all these dolls look underfed?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "El veterinario puso al perro sobrealimentado a régimen.",
+      "back": "The vet put the overfed dog on a diet.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "¡El conejillo de indias sobrealimentado se puso tan gordo que apenas podía moverse!",
+      "back": "The overfed guinea-pig got so fat it could hardly move!",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "El cachorro desnutrido fue adoptado por fin.",
+      "back": "The underfed puppy was finally adopted.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "Kim está agobiada por su carga de trabajo. Tiene mucho trabajo.",
+      "back": "Kim is overwhelmed by her workload. She's got a lot on her plate.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Estoy abrumado por tu generosidad.",
+      "back": "I'm overwhelmed by your generosity.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "Jenny estaba abrumada por la respuesta a su artículo en el periódico.",
+      "back": "Jenny was overwhelmed by the response to her article in the newspaper.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Estoy agobiado con todo el trabajo que tengo para ponerme al día.",
+      "back": "I'm overwhelmed with all the work I have to catch up with.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "Mi jefe tiene mucho trabajo y está un poco abrumado por eso.",
+      "back": "My boss has got a lot on his plate and is a bit overwhelmed by it all.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "La empresa está agobiada por la cantidad de peticiones de obsequios que recibe.",
+      "back": "The company is overwhelmed with all the requests it gets for freebies.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Se estaba sintiendo un poco agobiada por la enormidad de la tarea.",
+      "back": "She was feeling overwhelmed by the enormity of the task.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "Me he estado sintiendo un poco agobiado con todo últimamente.",
+      "back": "I've been feeling a bit overwhelmed with it all lately.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "Nora está sintiéndose un poco agobiada con la cantidad de trabajo que tiene.",
+      "back": "Nora is feeling overwhelmed with the amount of work she has on her plate.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Él estaba totalmente decepcionado con la película.",
+      "back": "He was totally underwhelmed by the film.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Estaban un poco decepcionados con su presentación, siendo benévolos.",
+      "back": "They were a bit underwhelmed by his presentation to say the least.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "Estaba poco impresionada con sus intentos de ser ingenioso.",
+      "back": "She was underwhelmed by his attempts to be witty.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "¡El hedor de la fábrica de azúcar era abrumador!",
+      "back": "The stench from the sugar factory was overpowering!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "El jengibre en el curry enmascara el resto de los sabores.",
+      "back": "The ginger in the curry overpowers the rest of the flavours.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "El luchador dominaba a su oponente, quien terminó tumbado en la colchoneta.",
+      "back": "The wrestler overpowered his opponent who ended up flat on the mat.",
+      "sourcePage": 45
+    }
+  ]
+}

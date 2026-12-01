@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-115",
+  "bookTitle": "Libro 115",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "A veces él se pasa en el gimnasio.",
+      "back": "Sometimes he overdoes it in the gym.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Creo que ella exagera al interpretar ese personaje en particular.",
+      "back": "I think she overdoes it playing that particular character.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "(Ella) Se pasa con su maquillaje de vez en cuando.",
+      "back": "She occasionally overdoes her make-up.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "(Él) Está exagerando mucho la pronunciación.",
+      "back": "He's overdoing it with the pronunciation.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "¿No crees que él está pasándose un poco con la decoración?",
+      "back": "Don't you think he's overdoing it a little with the decorations?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "¡Deja de añadir tanta sal! ¡Te estás pasando!",
+      "back": "Stop adding so much salt! You're overdoing it!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Relájate. ¡No te pases!",
+      "back": "Chill out. Don't overdo it!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Diles que no se maten. No quiero que se excedan.",
+      "back": "Tell them not to kill themselves. I don't want them overdoing it.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "Algunas personas dicen que es demasiado, pero yo no creo que ella se haya pasado.",
+      "back": "Some people say it's too much, but I don't think she's overdone it.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "A él se le va a ir la mano si no tiene cuidado.",
+      "back": "He's going to overdo it if he's not careful.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "A ese paso, a ella se le va a ir la mano.",
+      "back": "At that rate she is going to overdo it.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Ella va a exagerar con la planificación de la boda. Espera y verás.",
+      "back": "She's going to overdo it with the wedding planning. Just you wait and see.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Él se está excediendo un poco, ¿no?",
+      "back": "He's overdoing it a bit, isn't he?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "No queremos pasarnos con eso, ¿no?",
+      "back": "We don't want to overdo it now, do we?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "Estás a punto de pasarte, ¿no?",
+      "back": "You're in danger of overdoing it, aren't you?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "¡Gasto de más en productos de aseo todo el tiempo!",
+      "back": "I overspend on toiletries all the time!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Espero que no vayas a gastar de más en zapatos de nuevo como la última vez.",
+      "back": "I hope you're not going to overspend on shoes again like last time.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Él siempre gasta de más en una noche de juerga.",
+      "back": "He always overspends on a night out.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "De alguna manera, al llegar a final de mes siempre gasto más de lo que gano.",
+      "back": "I somehow always overspend my salary by the end of the month.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "Intenta no gastar de más de lo que ganas esta vez.",
+      "back": "Try not to overspend your salary this time.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "Es imposible no gastar de más de mi sueldo. ¡Gano poquísimo!",
+      "back": "It's impossible not to overspend my salary. I earn hardly anything!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "Si gastas de más de tu paga, ¡no pienses que te voy a dar más!",
+      "back": "If you overspend your allowance, don't think I'll give you more!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "Brian siempre gasta de más de su paga y estoy harto de ello.",
+      "back": "Brian always overspends his allowance and I'm sick of it.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "Ann no piensa en el dinero y gasta de más de su paga todo el tiempo.",
+      "back": "Ann doesn't think about money and constantly overspends her allowance.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Van a gastar por encima de su presupuesto si no tienen cuidado.",
+      "back": "They're going to overspend their budget if they're not careful.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "Tienes que organizar el presupuesto mejor si no quieres gastar de más.",
+      "back": "You need to organise the budget better if you don't want to overspend.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "¡Tenemos que parar de gastar de más del presupuesto o vamos a tener problemas!",
+      "back": "We need to stop overspending the budget, otherwise we're going to have problems!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "Ten cuidado de no agotarte.",
+      "back": "Be careful not to overspend yourself.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "¡No te agotes!",
+      "back": "Don't overspend yourself!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "¡De verdad que no quiero que se agoten!",
+      "back": "I really don't want them to overspend themselves!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "Si comes demasiado, engordarás.",
+      "back": "If you overeat, you'll get fat.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "Si sobrealimentas a tu gato, va a engordar.",
+      "back": "If you over-feed your cat, it's going to get fat.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "Su madre le sobrealimenta, y en el colegio come demasiado, y por eso está tan gordo.",
+      "back": "His mother over-feeds him, and at school he overeats, which is why he is so fat.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "Si sigue comiendo demasiado, se pondrá obeso.",
+      "back": "If he continues overeating, he'll become obese.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "Si siguen sobrealimentando a su perro, se pondrá obeso.",
+      "back": "If they keep overfeeding their dog, it'll become obese.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "Es obeso porque come demasiado.",
+      "back": "He is obese because he overeats.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "Comer de más puede causar problemas de salud.",
+      "back": "Overeating can cause health problems.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "Sobrealimentan a su lagarto y ahora tiene problemas de salud.",
+      "back": "They overfeed their pet lizard and now it has health problems.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "Ten cuidado de no sobrealimentarlos porque podría causarles problemas de salud.",
+      "back": "Be careful not to overfeed them, as that can cause health problems.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "Estoy preocupado por mi hijo. Come muy poco.",
+      "back": "I'm worried about my son. He's undereating.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "Es triste que las modelos muchas veces coman muy poco.",
+      "back": "It's sad that models so often undereat.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "(Ella) Parece muy delgada últimamente. ¿Crees que come muy poco?",
+      "back": "She looks really thin these days. Do you think she's undereating?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "Desnutrir es el acto de no alimentar a alguien lo suficiente.",
+      "back": "Underfeeding is the act of not feeding someone enough.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Es muy peligroso desnutrir a un bebé.",
+      "back": "It's very dangerous to underfeed a baby.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "¿Cómo sabes si lo estás desnutriendo?",
+      "back": "How do you know if you are underfeeding it?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "No pienses demasiado las cosas. Sólo lo empeoras.",
+      "back": "Don't overthink things. It only makes things worse.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "¡No lo pienses demasiado! Sólo haz lo que parezca natural.",
+      "back": "Don't overthink it! Just do what seems natural.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "No lo pienses demasiado o te confundirás.",
+      "back": "Don't overthink it; otherwise you'll just confuse yourself.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "Intenta no pensar demasiado tu respuesta.",
+      "back": "Try not to overthink your answer.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "Intenta no pensarlo demasiado y simplemente elige lo que consideres mejor.",
+      "back": "Try not to overthink it, and just choose the one you think is best.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "Quiero que seas más natural. Intenta no pensarlo demasiado.",
+      "back": "I want you to be more natural. Try not to overthink it.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "Es mejor no pensar demasiado estas cosas.",
+      "back": "It's best not to overthink these things.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "¡A veces es mejor no pensarlo todo demasiado!",
+      "back": "Sometimes it's best not to overthink everything!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "¡Escoge el primero que veas! Es mejor no pensarlo demasiado.",
+      "back": "Pick the first one you see! It's best not to overthink it.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "Creo que no es bueno pensar estas cosas demasiado.",
+      "back": "I find it's not good to overthink these things too much.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "A veces no es bueno pensar las cosas demasiado, ya que te confundes.",
+      "back": "Sometimes it's not good to overthink things, as you get confused.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "No es bueno pensar las cosas demasiado si te preocupan.",
+      "back": "It's not good to overthink things if it makes you worried.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "¡No ayuda pensarlo todo demasiado!",
+      "back": "It's not helpful to overthink everything so much!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "¡Deja de pensarlo todo demasiado! ¡No ayuda!",
+      "back": "Stop overthinking everything! It's not helpful!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "No ayuda pensar las cosas demasiado si te pone nervioso.",
+      "back": "It's not helpful to overthink things if it makes you nervous.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Ese restaurante de cinco estrellas siempre hace reservas por encima de su capacidad.",
+      "back": "That five-star restaurant is always overbooked.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "¿Crees que ese restaurante estará totalmente lleno el sábado por la noche?",
+      "back": "Do you think the restaurant will be overbooked for Saturday night?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "No puedo creer que ese restaurante tenga exceso de reservas para Navidad siendo sólo mayo.",
+      "back": "I can't believe the restaurant is overbooked for Christmas and it's only May.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "El vuelo a Newcastle tiene overbooking.",
+      "back": "The flight to Newcastle is overbooked.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "El vuelo tiene overbooking, por lo que tenemos que coger otro.",
+      "back": "The flight is overbooked, so we have to get another one.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "¿Puedes creer que ese vuelo esté con overbooking?",
+      "back": "Can you believe the flight is overbooked?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "El tren de las 5:05 a Edimburgo está lleno, por lo que tendré que coger otro.",
+      "back": "The 5.05 train to Edinburgh is overbooked, so I will have to get another one.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "¿Por qué todos los trenes a London Victoria siempre están llenos?",
+      "back": "Why are all the trains to London Victoria always overbooked?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "Tienes que reservar los trenes por adelantado, o si no se llenan.",
+      "back": "You have to book trains in advance, otherwise they get overbooked.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "El hotel tiene exceso de reservas ese fin de semana en particular.",
+      "back": "The hotel is overbooked that particular weekend.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "El hotel tiene exceso de reservas hasta después de Año Nuevo.",
+      "back": "The hotel is overbooked until after the New Year.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "¿Puedo ver si el hotel está lleno en agosto?",
+      "back": "Can I find out if the hotel is overbooked in August?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "La sala de reuniones nuevamente tiene exceso de reservas.",
+      "back": "The meeting room is overbooked again.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "¡No entiendo por qué la sala de reuniones siempre tiene exceso de reservas!",
+      "back": "I don't understand why the meeting room is always overbooked!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "Como esa sala de reuniones tiene exceso de reservas, tendremos que encontrar otra.",
+      "back": "As that meeting room is overbooked, we will have to find another one.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "¡Estoy sobrecargado de trabajo y muy cansado!",
+      "back": "I'm overworked and I feel so tired!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Él dice que está muy cansado porque está sobrecargado de trabajo.",
+      "back": "He says he is really tired because he is overworked.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Si sobrecargas de trabajo a la gente, no trabajan tan bien porque están cansados.",
+      "back": "If you overwork people, they don't work as well because they are tired.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "Él está totalmente sobrecargado de trabajo y parece exhausto.",
+      "back": "He is totally overworked and looks exhausted.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "¿Por qué estás tan exhausto? ¿Te hacen trabajar en exceso en tu trabajo?",
+      "back": "Why are you so exhausted? Do they overwork you in your job?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "¡Ella está exhausta! Esta semana está realmente sobrecargada de trabajo.",
+      "back": "She is exhausted! This week she is really overworked.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "Estoy hecho polvo. Estoy sobrecargado de trabajo y no puedo hacer más.",
+      "back": "I'm beat. I am overworked and can't do anymore.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Parece hecho polvo. ¿Está sobrecargado de trabajo?",
+      "back": "He looks beat. Is he overworked?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "Pobre, está sobrecargada de trabajo y parece hecha polvo.",
+      "back": "Poor thing, she's overworked and looks beat.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "¡Está muy estresada porque está sobrecargada de trabajo!",
+      "back": "She's so stressed because she is overworked!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "Mi jefa está realmente estresada. Creo que es porque está sobrecargada de trabajo en este momento.",
+      "back": "My boss is really stressed. I think it's because she is overworked at the moment.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "¿Está sobrecargado de trabajo esta semana? Porque parece muy estresado.",
+      "back": "Is he overworked this week? Because he looks really stressed.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "¡Pobre! Está tan sobrecargado de trabajo y tan estresado.",
+      "back": "Poor thing! He's so overworked and so stressed out.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "¿Crees que está estresado porque está sobrecargado de trabajo?",
+      "back": "Do you think he's stressed out because he's overworked?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Creo que ella está sobrecargada de trabajo y necesita un descanso. Está tan estresada ahora mismo.",
+      "back": "I think she's overworked and needs a break. She's so stressed out right now.",
+      "sourcePage": 17
+    }
+  ]
+}
