@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-114",
+  "bookTitle": "Libro 114",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "Al zorro lo mataron los perros que lo persiguieron.",
+      "back": "The fox was killed by the dogs chasing it.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "Al gato lo mató un coche al atropellarlo.",
+      "back": "The cat was killed by a car that ran over it.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "Al ratón lo mató el veneno en la ratonera.",
+      "back": "The mouse was killed by the poison in the mousetrap.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "Si no haces bien el trabajo, él te matará.",
+      "back": "If you don't do the work properly, he will kill you.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "¡Si comes carne cruda, te puede matar!",
+      "back": "If you eat raw meat, it can kill you!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "¡Si bebes tanto vodka, te matará!",
+      "back": "If you drink that much vodka, it will kill you!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "Si ese edificio se derrumbase, ¿mataría a alguien?",
+      "back": "If that building collapsed, would it kill someone?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "Si alguien se contagiase con la plaga, ¿le mataría?",
+      "back": "If someone caught the plague, would it kill them?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "Si bebiese ese veneno, ¿me mataría?",
+      "back": "If I drank that poison, would it kill me?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "Si ese edificio se hubiera incendiado, ¿podría haber matado a alguien?",
+      "back": "If that building had caught fire, could it have killed someone?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "Si él no me hubiera rescatado del león, me habría matado.",
+      "back": "If he hadn't rescued me from the lion, it would have killed me.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "Lo habrían matado las olas si la guardia costera no le hubiera rescatado.",
+      "back": "He would have been killed by the waves if the coastal guards hadn't rescued him.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "Eso te habría podido matar, ¿no?",
+      "back": "That could have killed you, couldn't it?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Él lo iba a matar, ¿no?",
+      "back": "He was going to kill him, wasn't he?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "No lo hubieras matado de verdad, ¿no?",
+      "back": "You wouldn't have actually killed him, would you?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Se ve cuando un león está preparándose para abalanzarse sobre su presa.",
+      "back": "You can tell when a lion is getting ready to go in for the kill.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "Es increíble observar a un águila abalanzarse sobre su presa.",
+      "back": "It's amazing watching an eagle going in for the kill.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "En el último set, Fernández fue a por todas y ganó a su oponente 6-0.",
+      "back": "In the last set, Fernández went in for the kill and beat his opponent 6-0.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "La manada de hienas rodeó a su presa para matarla.",
+      "back": "The hyenas as a pack closed in for the kill.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "Cuando los lobos rodearon a sus presas para matarlas, el rebaño de ciervos empezó a correr.",
+      "back": "When the wolves closed in for the kill, the herd of deer started to run.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "El guepardo mantuvo los ojos en su presa cuando se acercó para matarla.",
+      "back": "The cheetah kept its eyes on its prey as it closed in for the kill.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "Los periodistas percibieron su debilidad (de él) y fueron a por él.",
+      "back": "The journalists sensed his weakness and moved in for the kill.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "Él se acercó para matar cuando vio que su oponente se cansaba.",
+      "back": "He saw his opponent getting tired and moved in for the kill.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "El halcón planeó sobre su presa con paciencia y fue a por ella.",
+      "back": "The hawk hovered over its prey patiently, and then moved in for the kill.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Hasta el cachorro de león participó en la matanza.",
+      "back": "Even the baby lion got in on the kill!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "Los buitres también intentaron participar en la matanza.",
+      "back": "The vultures also tried to get in on the kill.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "La manada entera participó en la matanza y atacó a un rebaño de ovejas.",
+      "back": "The whole pack got in on the kill and attacked the herd of sheep.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "Es triste cuando vas conduciendo y ves a los animales atropellados.",
+      "back": "It's sad when you're driving along and you see the road kill.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Los erizos y los faisanes son los típicos animales atropellados que se ven en esta zona.",
+      "back": "Hedgehogs and pheasants are common road kill to see in this area.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "¿Comerías animales que han sido atropellados? ¡Yo no!",
+      "back": "Would you ever eat road kill? I wouldn't!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "¿Has visto a Harriet hoy? ¡Está impresionante!",
+      "back": "Have you seen Harriet today? She is dressed to kill!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "¡Mira a Rosie! Está impresionante, ¿no crees?",
+      "back": "Look at Rosie! She's dressed to kill, don't you think?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "¡Guau, está impresionante! ¡Está guapísima!",
+      "back": "Wow, she's really dressed to kill! She looks amazing!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "Practiqué hablar inglés mientras aprendía a cocinar, ¡matando dos pájaros de un tiro!",
+      "back": "I practiced speaking English whilst learning how to cook, killing two birds with one stone!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "¡Él mató dos pájaros de un tiro dejándola en la piscina y recogiendo la leche a la vez!",
+      "back": "He killed two birds with one stone dropping her off at the swimming pool and picking up some milk at the same time!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "¿Por qué no matas dos pájaros de un tiro y le preguntas (a él) cuando venga para la reunión?",
+      "back": "Why don't you kill two birds with one stone and ask him when he comes in for the meeting?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "¡Si las miradas mataran, yo ya estaría muerta!",
+      "back": "If looks could kill, then I'd be dead by now!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "¡De verdad, si las miradas mataran, estaría muy preocupada!",
+      "back": "Honestly, if looks could kill, I'd be very worried!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "Ya sabes el dicho, si las miradas mataran...",
+      "back": "You know that saying, if looks could kill...",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "¡Creo que él está intentando matarme a base de amabilidad!",
+      "back": "I think he's trying to kill me with kindness!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "¡Ella nos está matando a base de amabilidad de forma lenta, pero segura!",
+      "back": "She's slowly but surely killing us with kindness!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "Parece que ella está intentando matarlo a base de amabilidad, ¿no crees?",
+      "back": "It looks like she's trying to kill him with kindness, don't you think?!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "Voy a correr la maratón, aunque me cueste la vida.",
+      "back": "I'm going to run the marathon, even if it kills me.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "Va a subir su propia bolsa por la montaña aunque le cueste la vida.",
+      "back": "He's going to carry his own bag up the mountain, even if it kills him.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "¡Hazlo aunque te cueste la vida! ¡Ya no me importa!",
+      "back": "Get it done, even if it kills you! I don't care anymore!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "¡Ay! ¡Me di en el dedo del pie y me duele mucho!",
+      "back": "Ow! I just hit my toe and it kills!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "¡Me duele mucho el diente! ¡Necesito ver a un dentista!",
+      "back": "My tooth kills! I need to see a dentist!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "¡Me duele mucho la cabeza! ¡Es la última vez que salgo entre semana!",
+      "back": "My head kills! It's the last time I go out on a work night!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "¡Me rompí el brazo esquiando y me está matando!",
+      "back": "I broke my arm skiing and it's killing me!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "La mandíbula me está matando. Estoy teniendo problemas al masticar.",
+      "back": "My jaw is killing me. I'm having trouble chewing.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "¡Ay! El oído me está matando. ¡Necesito que se me destapone!",
+      "back": "Ow! My ear is killing me. I need it to pop!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "Ahora mismo mataría por una cerveza helada.",
+      "back": "I could kill for a cold beer right now.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "Ella mataría por entradas para verlos en concierto. ¡Está obsesionada!",
+      "back": "She would kill for tickets to see them in concert. She's obsessed!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Mataría por la oportunidad de conocerlo. Es mi ídolo.",
+      "back": "I would kill for the chance to meet him. He's my idol.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "No tiene sentido matarte trabajando tanto. ¡Tómate un descanso!",
+      "back": "There's no point killing yourself working so hard. Take a break!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "El entrenador le dijo al jugador que no se agotase ni se quemase, ya que quería que estuviese en plena forma para el siguiente partido.",
+      "back": "The coach told the player not to kill himself and burn himself out as he wanted him in top form for the next game.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "Queremos que deis lo mejor de vosotros, pero no queremos que os matéis ahí afuera.",
+      "back": "We want you to do your best, but we don't want you to kill yourselves out here.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "Ella ha estado muriéndose de risa toda la tarde al recordar lo que pasó.",
+      "back": "She's been killing herself laughing all afternoon remembering what happened.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "Cada vez que él cuenta un chiste toda la oficina se muere de la risa.",
+      "back": "Every time he tells a joke the whole office kills themselves laughing.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "¡Fue tan gracioso! Me estaba muriendo de risa... ¡Supongo que tendrías que haber estado ahí!",
+      "back": "It was so funny! I was killing myself laughing... I guess you had to be there!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "He disparado a 77 zombis, pero aún hay más que matar.",
+      "back": "I've shot 77 zombies but there are still more to kill.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "Maté a la bestia de seis cabezas disparándole hasta que murió.",
+      "back": "I killed the six-headed beast by shooting it dead.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "Me encanta este videojuego. ¡Tienes que disparar a vampiros!",
+      "back": "I love this computer game. You have to shoot vampires!",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "En el siguiente nivel tienes que apuñalar a todos los zombis.",
+      "back": "In the next level you have to stab all the zombies.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "Intenté apuñalar a todos los zombis con la espada, pero se escaparon.",
+      "back": "I tried to stab all the zombies with a sword but they got away.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "En el nivel 6, una vez que hayas apuñalado a 12 zombis, tienes que matar a un monstruo gigante.",
+      "back": "On level 6 once you have stabbed 12 zombies you have to kill a huge monster.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "No me gustan los videojuegos en los que tienes que pegar a la gente y matarla.",
+      "back": "I don't like video games where you have to beat people up and kill them.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "Pegué al monstruo con mis puños y lo maté.",
+      "back": "I beat the monster with my fists and killed it.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "No puedes pegar a los vampiros, tienes que atravesarlos con una estaca.",
+      "back": "You can't beat the vampires up, you have to put a stake through them.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "En el siguiente nivel, la única forma de matar al zombi es ahogándolo.",
+      "back": "In the next level, the only way to kill the zombie is to drown it.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "Ahogué a la bruja malvada, pero no pude matar al diablillo.",
+      "back": "I drowned the evil witch, but I couldn't kill the goblin.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "¿Sabes cómo tienes que ahogar al dragón en el nivel 8?",
+      "back": "Do you know how you're supposed to drown the dragon on level 8?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "¡Es imposible asfixiar a los zombis; siguen regresando a la vida!",
+      "back": "It's impossible to suffocate the zombies; they keep coming back from the dead!",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "¿Se supone que tienes que matar a los monstruos asfixiándolos?",
+      "back": "Are you supposed to kill the monsters by suffocating them?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "¡Este juego es tan violento! Apuñalar, asfixiar y dispararle a vampiros. ¿Por qué te gusta?",
+      "back": "This game is so violent! Stabbing, suffocating and shooting vampires. Why do you like it?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "Tengo que matar el tiempo antes de mi tren a las 4.55.",
+      "back": "I've got some time to kill before my train at 4.55.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Creo que los sudokus son una buena manera de matar el tiempo.",
+      "back": "Sudoku's are a good way of killing time I find.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "Él quería matar algo de tiempo antes de su vuelo, así que echó un vistazo en el duty free.",
+      "back": "He wanted to kill some time before his flight so he looked around duty free.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Antes éramos optimistas, pero el nuevo proyecto de ley ha matado toda esperanza.",
+      "back": "We were optimistic before, but the new parliamentary bill has killed all hope.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "¡Su discurso mató cualquier tipo de esperanza de reconciliación que pudiéramos haber tenido!",
+      "back": "Her speech killed any hope we might have had for reconciliation!",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "No quiero matar tus esperanzas ni nada, pero no creo que suceda.",
+      "back": "I don't want to kill your hopes or anything, but I don't think it's going to happen.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Su comportamiento (de él) en la fiesta del personal acabó con su reputación.",
+      "back": "His behaviour at the staff party killed his reputation.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "No quiero que eso salga a la luz. Acabará con mi reputación.",
+      "back": "I don't want that coming out. It will kill my reputation.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "Ella acabó con su reputación de buena escritora con su último libro.",
+      "back": "She killed her reputation as a good writer with her last book.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Ver el estado de esa tienda de kebabs me quitó todas las ganas que haya podido tener de comer algo ahí.",
+      "back": "Seeing the state of that kebab shop killed any desire I might have had to eat there.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Ver lo vieja que era esa casa me quitó todas las ganas que haya podido tener de vivir ahí.",
+      "back": "Seeing how old that house was killed any desire I might have had to live there.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "Ver ese documental me quitó cualquier interés que haya podido tener de viajar a Asia.",
+      "back": "Seeing that documentary has killed any desire I might have had to travel to Asia.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Todas esas personas hablando en el teatro me arruinaron la experiencia.",
+      "back": "All those people talking in the theatre killed the experience for me.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Saber el final de la película realmente arruinó la experiencia, ¿no crees?",
+      "back": "Knowing the end of the film really killed the experience, don't you think?",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "Ese bebé llorando durante toda la presentación en cierto modo me arruinó la experiencia.",
+      "back": "That baby crying throughout the whole performance somewhat killed the experience for me.",
+      "sourcePage": 45
+    }
+  ]
+}

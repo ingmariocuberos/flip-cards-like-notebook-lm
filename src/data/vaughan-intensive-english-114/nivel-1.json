@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-114",
+  "bookTitle": "Libro 114",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Los gatos a veces matan a los pájaros.",
+      "back": "Cats sometimes kill birds.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Los cazadores son personas que matan animales.",
+      "back": "Hunters are people that kill animals.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "Las ratoneras están diseñadas para matar a los ratones.",
+      "back": "Mousetraps are designed to kill mice.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Puedes matar a las moscas con un matamoscas.",
+      "back": "You can kill flies with a flyswatter.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "Los cazadores a veces matan conejos con trampas.",
+      "back": "Hunters sometimes kill rabbits with traps.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "¡Los cazadores también matan a los faisanes con pistolas!",
+      "back": "Hunters also kill pheasants with guns!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Puedes matar a las avispas pegándoles con un periódico.",
+      "back": "You can kill wasps by hitting them with a newspaper.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "El control de plagas mata a las cucarachas envenenándolas.",
+      "back": "Pest control kills cockroaches by poisoning them.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "Ella mata a las hormigas pisándolas.",
+      "back": "She kills ants by stepping on them.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "La gente mata a los elefantes por su marfil.",
+      "back": "People kill elephants for their ivory.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Algunos cazadores matan a los tigres por su piel.",
+      "back": "Some hunters kill tigers for their fur.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Los granjeros muchas veces matan a las gallinas por la carne.",
+      "back": "Farmers often kill chickens for meat.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Tenemos que matar a todos los mosquitos que hay aquí.",
+      "back": "We have to kill all the mosquitos in here.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "Tienen que matar a todas las hormigas antes de que nos mudemos.",
+      "back": "They have to kill all the ants before we move in.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "Tenemos que matar a esa avispa antes de que pique a alguien.",
+      "back": "We have to kill that wasp before it stings someone.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "Por favor, no me mates. ¡Haré cualquier cosa que digas!",
+      "back": "Please, don't kill me. I'll do whatever you say!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "¡No le mates! ¡Te lo ruego!",
+      "back": "Don't kill him! I beg you!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "¡No les mates! ¡No son los malos!",
+      "back": "Don't kill them! They aren't the bad guys!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Ponte un casco. No queremos que te mates.",
+      "back": "Wear a helmet. We don't want you to get yourself killed.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "¡No quiero que vayas allí por la noche! ¡No quiero que te mates!",
+      "back": "I don't want you to go there at night! I don't want you to get yourself killed!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "No te mates de camino allí. Conduce con cuidado.",
+      "back": "Don't get yourself killed on the way. Drive safely.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "No quiero que te mates. ¡Frena!",
+      "back": "I don't want you to kill yourself. Slow down!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "Ten cuidado. Nadie quiere que te mates.",
+      "back": "Be careful. No one wants you to kill yourself.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "¡No te mates trabajando tanto!",
+      "back": "Don't kill yourself working so hard!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "¡No os matéis! Intentad hablaros el uno al otro.",
+      "back": "Don't kill each other! Try talking to each other.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "¡Parecen muy enfadados! ¡Espero que no se maten!",
+      "back": "They look really angry! I hope they don't kill each other!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "¡Calma, calma! ¡No os matéis!",
+      "back": "Calm down, calm down! Don't kill each other!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "¡Frena! No quiero que te mates.",
+      "back": "Slow down! I don't want you getting yourself killed.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "¡Te lo ruego! ¡No les mates!",
+      "back": "I beg you! Don't kill them!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "Tómate un descanso. ¡No te mates trabajando!",
+      "back": "Take a break. Don't kill yourself working!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "Tenemos que comprar más insecticida.",
+      "back": "We need to buy more insect killer.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "¿Tienes algún insecticida que me puedas prestar?",
+      "back": "Do you have any insect killer I can borrow?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "Ten cuidado. Hay insecticida en el suelo.",
+      "back": "Be careful. There's insect killer on the floor.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "Tenemos que usar herbicida en el jardín.",
+      "back": "We need to use weed killer in the garden.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "¿Utilizan algún herbicida en este parque?",
+      "back": "Do they use any weed killer in this park?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "—¿Para qué sirve el herbicida? —Mata las malas hierbas.",
+      "back": "—What does weed killer do? —It kills weeds.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "Hablar de dinero puede estropear un poco la conversación.",
+      "back": "Discussing money can be a bit of a conversation killer.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "Hablar de trabajo un sábado estropea la conversación.",
+      "back": "Talking about work on a Saturday is a conversation killer.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "¡Guau! ¡Eso sí que ha estropeado la conversación!",
+      "back": "Wow! Now that was a conversation killer!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "Pienso que las orcas son unas criaturas hermosas.",
+      "back": "I think killer whales are beautiful creatures.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "¿De verdad que las orcas matan a la gente?",
+      "back": "Do killer whales actually kill people?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "—¿De qué color son las orcas? —Son negras y blancas.",
+      "back": "—What colour is a killer whale? —They're black and white.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "Un aguafiestas es una persona que arruina la diversión de otras personas.",
+      "back": "A killjoy is a person who spoils other people's fun.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "¿No piensas que es un auténtico aguafiestas?",
+      "back": "Don't you think he is a real killjoy?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "No me gustan las conversaciones con ella. Es una aguafiestas.",
+      "back": "I don't enjoy conversations with her. She's a killjoy.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "El herbicida está matando todas las malas hierbas del jardín.",
+      "back": "The weed killer is killing all the weeds in the garden.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "¿Están matando a los tejones en el área?",
+      "back": "Are they killing the badgers in this area?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "Esta enfermedad está matando a las ardillas rojas, pero no a las grises.",
+      "back": "This disease is killing red squirrels but not grey ones.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "A él le gusta matar animales por deporte.",
+      "back": "He likes killing animals for sport.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "Cuando van de caza, les gusta matar pájaros, pero no mamíferos.",
+      "back": "When they go hunting, they like killing birds, but not mammals.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "¿Cómo le puede gustar a alguien matar pájaros?",
+      "back": "How can anyone like killing birds?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "No me gusta ni una pizca matar animales por deporte.",
+      "back": "I don't like killing animals for sport one bit.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "A ella no le gusta cazar o matar a ningún animal.",
+      "back": "She doesn't like hunting or killing any animal.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "No me gusta matar arañas a menos que tenga que hacerlo.",
+      "back": "I don't like killing spiders unless I have to.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "¡Matar está mal!",
+      "back": "Killing is wrong!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Matar tejones es un tema controvertido.",
+      "back": "Killing badgers is a controversial topic.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "¡Matar una avispa sólo hace que vengan más avispas!",
+      "back": "Killing a wasp just makes more wasps come!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "A él no le gusta matar insectos a menos que tenga que hacerlo.",
+      "back": "He doesn't like killing insects unless he has to.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "¡Me gusta matar moscas con un matamoscas!",
+      "back": "I like killing flies with a flyswatter!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "¡Este herbicida está matando toda la mala hierba y las flores también!",
+      "back": "This weed killer is killing all the weeds and the flowers too!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "La crema antibacteriana matará todos los gérmenes.",
+      "back": "This anti-bacterial cream will kill all the germs.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "¿El lavavajillas mata todos los gérmenes?",
+      "back": "Does washing-up liquid kill all the germs?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Sólo puedes matar los gérmenes si usas agua caliente.",
+      "back": "You can only properly kill the germs if you use hot water.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "Parece que este espray puede eliminar cualquier olor.",
+      "back": "This spray apparently can kill any odours.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "¿Estás seguro de que eliminará cualquier olor?",
+      "back": "Are you sure that it will kill any odour?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "Necesitamos comprar algo para eliminar el horrible olor en las tuberías.",
+      "back": "We need to buy something to kill the horrible odour in the pipes.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "Él siempre se las ingenia para cargarse los chistes cuando los cuenta.",
+      "back": "He always manages to kill the jokes when he tells them.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "¿Por qué siempre tienes que cargarte mis chistes?",
+      "back": "Why do you always have to kill my jokes?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "¡Esta vez intenta no cargarte el chiste antes del final!",
+      "back": "Try not to kill the joke before the end this time!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "¿No crees que ver el fútbol después de una cena romántica realmente estropea el momento?",
+      "back": "Don't you think watching football after a romantic dinner really kills the mood?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Hablar de política en una fiesta puede estropear el ambiente rápidamente.",
+      "back": "Talking about politics in a party can quickly kill the mood!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "Él a menudo estropea el ambiente con sus chistes malos.",
+      "back": "He often kills the mood with his bad jokes.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Este espray debería ayudar a eliminar un poco el olor.",
+      "back": "This spray should help kill the odour a bit.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "¡Esta vez intenta no estropear el ambiente, por favor!",
+      "back": "Try not to kill the mood this time please!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "¡Siempre te cargas tus chistes al reírte antes del final!",
+      "back": "You always kill your jokes by laughing before the end!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "Los salvavidas están entrenados para salvar la vida de las personas.",
+      "back": "Lifeguards are trained to save people's lives.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Los cascos pueden salvar la vida de las personas también.",
+      "back": "Helmets can save people's lives as well.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Qué increíble debe de ser salvar la vida de una persona.",
+      "back": "What an amazing thing it must be to save someone's life.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "Te salvaré, ¡lo prometo!",
+      "back": "I'll save you, I promise!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "En las películas, al final siempre viene alguien y salva al protagonista.",
+      "back": "In films, someone always comes and saves the main character in the end.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "Los bomberos ayudan a salvar a personas de los edificios en llamas.",
+      "back": "Firemen help save people from burning buildings.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "¡Los bomberos también rescatan gatos de los árboles!",
+      "back": "Firemen also rescue cats from trees!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Están rescatando gente del naufragio.",
+      "back": "They are rescuing people from the shipwreck.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "¡Él está intentando rescatar a esa niña que está en peligro!",
+      "back": "He's trying to rescue that girl that is in danger!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "En el último minuto, el asesino decidió perdonarle la vida a él.",
+      "back": "At the last minute the assassin decided to spare him.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "¡Parece que en las películas siempre le perdonan la vida al bueno!",
+      "back": "In films they always seem to spare the good guy!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "No seas blando con él. Se merece todo lo que le suceda.",
+      "back": "Don't spare him. He deserves everything he gets.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "¡Gracias por salvar mi vida!",
+      "back": "Thank you for saving my life!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "¡Gracias por salvarlo a él!",
+      "back": "Thank you for rescuing him!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Menos mal que le perdonaron la vida. ¡Qué alivio!",
+      "back": "Thank goodness they spared him. What a relief!",
+      "sourcePage": 17
+    }
+  ]
+}
