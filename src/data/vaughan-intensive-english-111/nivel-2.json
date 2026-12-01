@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-111",
+  "bookTitle": "Libro 111",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "Si sumas estas dos cifras, deberías conseguir la respuesta correcta.",
+      "back": "If you add these two figures, you should get the correct answer.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "¿Me dará la suma final si sumo todas las cifras de esta hoja de cálculo?",
+      "back": "Will I get the grand total if I add all the figures on this spreadsheet?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "Así es, si sumas los totales deberías obtener la suma final.",
+      "back": "That's right; if you add the totals on the spreadsheet, you should get the grand total.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "Tengo la intención de añadir algo a este borrador, pero por el momento tiene que ser suficiente.",
+      "back": "I plan to add to this draft, but for the moment it'll have to do.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "Ella tiene la intención de añadirlo al original, pero por ahora tiene que ser suficiente.",
+      "back": "She plans to add to the original, but for now it'll have to do.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "Tienen la intención de añadirlo al borrador original, pero por ahora están contentos con el contenido.",
+      "back": "They plan to add to the original draft, but for now they're happy with the content.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "Al final de la reunión, agregó que estaría de vacaciones durante una quincena.",
+      "back": "At the end of the meeting he added that he'd be on holidays for a fortnight.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "¿Podría simplemente agregar que voy a estar de vacaciones durante una quincena?",
+      "back": "Could I just add that I'll be on holidays for a fortnight?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "¡Podría agregar que a mí tampoco me gusta la idea!",
+      "back": "Could I just add that I don't like the idea either!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "Si añades una pizca de sal debería resolverse el problema.",
+      "back": "If you add a pinch of salt, it should do the trick.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "Ella añadió una pizca de pimienta y resolvió el problema.",
+      "back": "She added a pinch of pepper and it did just the trick.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "Estoy añadiendo un poco de azúcar, lo que debería resolver el problema.",
+      "back": "I'm adding some sugar, which should do the trick.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "Al final de la reunión, ella agregó que estaría fuera de la oficina.",
+      "back": "At the end of the meeting, she added that she'd be out of the office.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Si sumas esos totales, conseguirás la respuesta correcta.",
+      "back": "If you add those totals, you'll get the right answer.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "¿Sabes qué? Un poco de limón siempre le añade sabor al pescado.",
+      "back": "You know what? A bit of lemon always adds to the flavour of fish.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Agregué eso a su cuenta, señor, espero que no le importe.",
+      "back": "I added that on to your bill, sir, I hope you don't mind.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "Me tomé la libertad de agregar una propina del 10% a la cuenta.",
+      "back": "I took the liberty of adding on a 10% tip to the bill.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "Ella se tomó la libertad de agregar la propina al total.",
+      "back": "She took the liberty of adding the tip on to the total.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "¿Sabes qué? Creo que algunas especias realmente le darían más sabor.",
+      "back": "You know what; I think some spices would really add to the flavor.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "Esa pizca de comino realmente le ha dado más sabor al plato.",
+      "back": "That touch of cumin has really added to the flavour of the dish.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "¿Sabes qué? Un poco de limón siempre da más sabor al pescado.",
+      "back": "You know what; a bit of lemon always adds to the flavour of fish.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "No lo entiendo, ¡no tiene sentido!",
+      "back": "I don't get it, it doesn't add up!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "No lo entiendo, ¡estas cifras no tienen sentido!",
+      "back": "I don't get it, these figures don't add up!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "Algo no tiene sentido.",
+      "back": "Something doesn't add up.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Tengo que ir a hacer la compra, recoger a los niños y además mi suegra viene a cenar.",
+      "back": "I have to do the shopping and collect the kids, plus my mother-in-law is coming for dinner.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "Ella está a cargo de la selección de personal y del horario de la clase, y además organiza los campamentos de verano.",
+      "back": "She's in charge of the recruitment, the class schedule, plus she organizes the summer camps.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "No tengo tiempo para hablar, estoy muy ocupada, y además tengo que irme en 30 minutos a una reunión.",
+      "back": "I don't have time to talk, I'm really busy, plus I have to leave in 30 minutes for a meeting.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "No lo entiendo, ¡no tiene sentido! ¿Por qué ella rompió con él?",
+      "back": "I don't get it, it doesn't add up! Why did she break up with him?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Ella está a cargo de la selección de personal y de la formación, y además tiene cinco niños.",
+      "back": "She's in charge of recruitment and training, plus she has five kids.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Una pizca de sal le dará más sabor.",
+      "back": "A pinch of salt will add to the flavour.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "Si restas esas cifras del total, obtendrás la cifra que estás buscando.",
+      "back": "If you subtract those figures from the grand total, you'll get the figure you're looking for.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "Pero resté esas cifras del total y no pude obtener la cifra que estaba buscando.",
+      "back": "But I subtracted those figures from the total and I couldn't get the figure I was looking for.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "¿Restaste esta cifra de este total de aquí?",
+      "back": "Did you subtract this figure from this total here?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "El lunar de su nariz (de ella) no le resta belleza, de hecho se la añade.",
+      "back": "The mole on her nose doesn't take away from her beauty, in fact it adds to it.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "La cicatriz cerca de su ojo (de él) no le resta atractivo a su aspecto.",
+      "back": "The scar near his eye doesn't take away from his looks.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "Sus pecas (de él) no le restan atractivo a su aspecto, se lo agregan.",
+      "back": "His freckles don't take away from his looks, they add to them.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "No le resta importancia al hecho de que estoy encantada con tu progreso.",
+      "back": "It doesn't detract from the fact that I'm delighted with your progress.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "No le resta importancia al hecho de que estoy emocionado con tu progreso.",
+      "back": "It doesn't detract from the fact that I'm thrilled with your progress.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "¿Le resta importancia al hecho de que él está progresando?",
+      "back": "Does it detract from the fact that he's making progress?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "Siento no poder descontárselo de la cuenta.",
+      "back": "I'm sorry I can't deduct it from your bill.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "¿A qué se refiere con que no puede descontármelo de la cuenta?",
+      "back": "What do you mean you can't deduct it from my bill?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "¡No puedo descontar el precio de las patatas de su cuenta porque se las comió, señor!",
+      "back": "I can't deduct the price of the chips from your bill because you ate them, sir!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "El banco sustrajo 30 euros de mi cuenta, pero no sé por qué.",
+      "back": "The bank debited 30 euro from my account, but I don't know why.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "¿Te ha sustraído el banco 30 euros de tu cuenta a ti también?",
+      "back": "Has the bank debited 30 euro from your account too?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "No, nunca sustraen dinero de mi cuenta sin informarme.",
+      "back": "No, they never debit money from my account without informing me.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "Él fue capaz de calcular 35 por 18 casi sin pensárselo.",
+      "back": "He was able to answer to 35 times 18 off the top of his head.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "Fueron capaces de calcular 18 por 35 casi sin pensárselo.",
+      "back": "They were able to answer 18 times 35 off the tops of their heads.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "¿Fueron capaces de calcular 18 por 35 casi sin pensárselo?",
+      "back": "Were they able to answer 18 times 35 off the tops of their heads?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "¿Cómo conseguiste esa cifra? 180 por 300 no es 52.000.",
+      "back": "How did you get that figure? 180 by 300 isn't 52,000.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "300 por 3 no es 600. ¿Cómo conseguiste esa cifra?",
+      "back": "300 by 3 is not 600. How did you manage to get that figure?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "¡No lo volveré a explicar! ¿Me dices cuánto es 180 por 300?",
+      "back": "I'm not explaining it again! You tell me what 180 by 300 is?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "El trabajo se está multiplicando por minutos.",
+      "back": "The work is multiplying by the minute.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "La carga de trabajo se está multiplicando por segundos.",
+      "back": "The workload is multiplying by the second.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Estoy muy ocupada, y encima la carga de trabajo está multiplicándose por segundos.",
+      "back": "I'm so busy, and on top of that the workload is multiplying by the second.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "Las cifras se están doblando a cada minuto.",
+      "back": "The figures are doubling by the minute.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "Si las cifras se continúan doblando a este ritmo, seremos millonarios.",
+      "back": "If the figures continue doubling at this rate, we'll be millionaires.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "No estoy seguro de que las cifras se hayan doblado durante la noche.",
+      "back": "I'm not sure that the figures doubled overnight.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "¿Fuiste capaz de calcular 35 por 3 casi sin pensártelo?",
+      "back": "Were you able to answer 35 times 3 off the top of your head?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "¡No me digas que no fuiste capaz! 35 por 3 es 105, naturalmente.",
+      "back": "Don't tell me you weren't! 35 by 3 is 105 of course.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "No me importa quedarme hasta tarde, pero la carga de trabajo se está multiplicando a cada minuto.",
+      "back": "I don't mind staying late, but the workload is multiplying by the minute.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "Divide el total entre 30 y multiplícalo por 2 y obtendrás la cifra que quieres.",
+      "back": "Divide the total by 30 and multiply by 2 and you'll get the figure you want.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "Dividí el total entre 7, pero aún no podía lograr la cifra adecuada.",
+      "back": "I divided the total by 7, but I still couldn't get the right figure.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "Ella lo dividió entre 7, pero la respuesta aún no era la correcta.",
+      "back": "She divided it by 7, but the answer still wasn't correct.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "Ella lo dividió en tres porciones iguales.",
+      "back": "She divided it into three equal portions.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "Intenté dividirlos en pequeños grupos, pero era muy difícil.",
+      "back": "I tried to divide them into small groups, but it was too hard.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "Divídelo en cuadrados para que haya suficiente para todos.",
+      "back": "Divide it into squares so that there's enough for everyone.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "La pelea causó una división en el grupo.",
+      "back": "The fight caused a divide in the group.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "El testamento causó una gran división en la familia.",
+      "back": "The will caused a big divide in the family.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "¿Causó el testamento una división en ambas familias?",
+      "back": "Did the will cause a divide in both families?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "Si dividís el trabajo entre vosotros dos, lo terminaréis más rápido.",
+      "back": "If you split the work between the two of you, you'll get it done quicker.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "¡Dividamos la cuenta! No es justo si pagas por ambos.",
+      "back": "Let's split the bill! It's not fair if you pay for both of us.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "No te preocupes; dividiré la cuenta entre nosotros.",
+      "back": "Don't worry; I'm splitting the bill between us.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "Fue su diferencia de opiniones respecto a la política lo que causó problemas.",
+      "back": "It was their difference of opinion on politics that caused problems.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "Creo que fue su diferencia de opiniones respecto a la religión lo que les hizo pelear.",
+      "back": "I think it was their difference of opinion on religion that made them fight.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "No dejéis que vuestras diferencias de opinión afecten a vuestra amistad.",
+      "back": "Don't let your difference of opinion affect your friendship.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "El comentario de Jemma echó más leña al fuego.",
+      "back": "Jemma's comment added fuel to the fire.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "¿Escuchaste el comentario de Jemma? Ciertamente echó más leña al fuego.",
+      "back": "Did you hear Jemma's comment? It certainly added fuel to the fire.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "Comentarios como ésos siempre echan más leña al fuego.",
+      "back": "Comments like those always add fuel to the fire.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Él rompió conmigo, y para más inri tuve que pagar la cena.",
+      "back": "He broke up with me and to add insult to injury I had to pay for dinner.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "Pagué su copa, y para más inri me pidió que le prestara dinero para el taxi.",
+      "back": "I paid for her drink and to add insult to injury she asked me to lend her money for the taxi.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "Él me dio 30 minutos para traducirlo y, para más inri, no me estaba permitido usar un diccionario.",
+      "back": "He gave me 30 minutes to translate it and to add insult to injury I wasn't allowed to use a dictionary.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Intentó acortar la distancia entre las familias organizando una fiesta para todos.",
+      "back": "She tried to bridge the divide between the families by arranging a party for everyone.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "Honestamente, él está intentando acortar las distancias, pero no está funcionando.",
+      "back": "Honestly, he is trying to bridge the divide, but it's not working.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "No estoy seguro de que ella consiga acortar las distancias entre ellos dos.",
+      "back": "I'm not sure she'll manage to bridge the divide between them.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Me gustaría agregar algo al punto que mencioné anteriormente.",
+      "back": "I'd like to add to my point I made earlier.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "No tengo nada que agregar a mi argumento. Creo que está bastante claro.",
+      "back": "I have nothing to add to my point. I think it's quite clear.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "¿Puedo agregar algo al argumento de mi colega?",
+      "back": "Could I add to my colleague's point?",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Estoy debatiéndome entre Francia y Bélgica para las vacaciones de este año.",
+      "back": "I'm torn between France and Belgium for this year's holidays.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Ella estaba debatiéndose entre Jack y John. Finalmente escogió a Jack.",
+      "back": "She was torn between Jack and John. In the end she chose Jack.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "¿Has estado alguna vez debatiéndote entre tus amigos y tu familia?",
+      "back": "Have you ever been torn between your friends and your family?",
+      "sourcePage": 45
+    }
+  ]
+}

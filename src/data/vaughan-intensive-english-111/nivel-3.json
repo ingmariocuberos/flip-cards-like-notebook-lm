@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-111",
+  "bookTitle": "Libro 111",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "Si hubieras añadido un toque de pimienta habría resaltado el sabor del plato.",
+      "back": "If you'd added a touch of pepper, it'd have brought out the flavour in the dish.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-002",
+      "front": "Si hubieras añadido otra capa de pintura azul, los marcos blancos de las puertas habrían destacado aún más.",
+      "back": "If you'd added another coat of blue paint, the white doorframes would have stood out more.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-003",
+      "front": "La tarta estaba deliciosa, ¡pero si hubieras añadido otra capa de nata habría estado divina!",
+      "back": "That cake was delicious, but if you'd added another layer of cream it would have been divine!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-004",
+      "front": "¿Podría agregar un último punto antes de terminar la reunión?",
+      "back": "Could I just add one final point before we finish the meeting?",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-005",
+      "front": "Aunque es una presentación excelente, John, ¿podría agregar un punto más?",
+      "back": "Although it is an excellent presentation, John, could I just add one more point?",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-006",
+      "front": "Has hecho un muy buen trabajo en el informe, ¿pero podría agregar una cosa más?",
+      "back": "You've done a wonderful job on the report, but could I just add one more thing?",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-007",
+      "front": "Es muy bonito, pero cambiaría el bolso negro por el rosa para realzar el conjunto.",
+      "back": "It's really nice, but I'd change the black bag for the pink one to add to the look.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-008",
+      "front": "Si usas esta bufanda, realzará mucho todo el conjunto.",
+      "back": "If you use this scarf, it'll really add to the overall outfit.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-009",
+      "front": "Está perfecto, pero un toque de pintalabios brillante realzaría todo el conjunto.",
+      "back": "It's perfect, but a touch of bright lipstick would add to the overall look.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-010",
+      "front": "Si sumas estas cifras, te garantizo que llegarás a la respuesta correcta.",
+      "back": "If you add these figures, I guarantee you'll get the right answer.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-011",
+      "front": "Si sumamos los ingresos del mes pasado y los de éste, creo que descubrirás que las ventas están mejorando.",
+      "back": "If we add last month's and this month's takings, I think you'll find sales are improving.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-012",
+      "front": "No sumes los ingresos de hoy con los de ayer porque no llegarás a la cifra correcta.",
+      "back": "Don't add today's takings to yesterday's because you'll get the wrong figure.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-013",
+      "front": "No importa lo que yo haga, las cifras no cuadran.",
+      "back": "No matter what I do, the figures won't add up.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-014",
+      "front": "No importa lo que ella diga, aun así no cuadra.",
+      "back": "No matter what she says, it still doesn't add up.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-015",
+      "front": "No importa lo que haga él; los totales no cuadran.",
+      "back": "No matter what he does; the totals don't seem to add up.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-016",
+      "front": "Al ampliar su casa aumentaron considerablemente su valor.",
+      "back": "By extending their house, they added a considerable amount to its value.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-017",
+      "front": "Al repintar los muros exteriores, has aumentado considerablemente el valor de la casa.",
+      "back": "By repainting the outside walls, you've added considerably to the house's value.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-018",
+      "front": "Renovando la cocina, han añadido 10.000 euros al valor global de la casa.",
+      "back": "By renovating the kitchen, they've added €10,000 to the overall value of the house.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-019",
+      "front": "Sus interrupciones constantes (de ella) aumentaron la tensión en la sala de conferencias.",
+      "back": "Her constant interruptions added to the tension in the boardroom.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-020",
+      "front": "El saqueo aumentó considerablemente la tensión en la ciudad.",
+      "back": "The looting added considerably to the tension in the city.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-021",
+      "front": "Su silencio (de ella) aumentó considerablemente la tensión entre ellos.",
+      "back": "Her silence added considerably to the tension between them.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-022",
+      "front": "Estoy siempre echando leña al fuego sin querer.",
+      "back": "I'm forever adding fuel to the fire without meaning to.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-023",
+      "front": "Si se lo dices a ella ahora, sólo vas a echar leña al fuego sin querer.",
+      "back": "If you say that to her now, you'll only add fuel to the fire without meaning to.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-024",
+      "front": "Le falta confianza, así que si la criticas echarás leña al fuego.",
+      "back": "She lacks confidence, so if you criticize her you'll add fuel to the fire.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-025",
+      "front": "Estás claramente estresado y encima estás extremadamente cansado. ¡Vete a casa a descansar!",
+      "back": "You're obviously stressed, plus you're extremely tired. Go home and rest!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-026",
+      "front": "Tengo mucho por hacer y encima tengo que estar en casa sobre las 7. Siento no poder ayudarte ahora.",
+      "back": "I have so much left to do, plus I have to be home by 7. I'm sorry I can't help you now.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-027",
+      "front": "Tengo que terminar el proyecto para el lunes y encima tengo esa presentación. Siento no poder ayudarte.",
+      "back": "I have to finish the project by Monday, plus I have that presentation. I'm sorry I can't help you.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-028",
+      "front": "Las protestas aumentaron considerablemente la tensión en las calles de la ciudad.",
+      "back": "The protests added considerably to the tension on the streets of the city.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-029",
+      "front": "Renovando la cocina aumentaron considerablemente el valor de su casa.",
+      "back": "By renovating the kitchen, they added considerably to the value of their house.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-030",
+      "front": "¡No eches leña al fuego! Si dices eso, la vas a enfadar bastante.",
+      "back": "Don't add fuel to the fire! If you say that you'll really upset her.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-031",
+      "front": "Le regateé (a él) y me descontó un 15% del precio original.",
+      "back": "I haggled with him and he deducted 15% from the original price.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-032",
+      "front": "El coste de los daños será deducido de tu depósito de seguridad.",
+      "back": "The cost of the damages will be deducted from your security deposit.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-033",
+      "front": "Él descontó el 15% del precio original después de regatear un poco.",
+      "back": "He deducted 15% from the original price after a little haggling.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-034",
+      "front": "Sus malos modales le restan encanto (a ella).",
+      "back": "Her foul manners take away from her charm.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-035",
+      "front": "Puede que sea hermosa, ¡pero sin duda su personalidad hace que lo parezca menos!",
+      "back": "She may be beautiful, but her personality certainly takes away from it!",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-036",
+      "front": "A pesar de que es guapo, ¡su mala actitud sin duda hace que lo parezca menos!",
+      "back": "Although he's handsome, his foul attitude really takes away from it!",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-037",
+      "front": "¡No tiene ningún sentido en absoluto! ¿Por qué han retirado 400€ de mi cuenta?",
+      "back": "It makes no sense whatsoever! Why have they debited €400 from my account?",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-038",
+      "front": "¡No tiene ningún sentido en absoluto! ¿Han retirado alguna vez esa cantidad de tu cuenta antes?",
+      "back": "It makes no sense at all! Have they ever debited that amount from your account before?",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-039",
+      "front": "¡Esto no tiene ningún sentido, porque nunca les di permiso para retirar el dinero de mi cuenta!",
+      "back": "It makes no sense whatsoever because I never gave them permission to debit the money from my account!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-040",
+      "front": "Es cuestión de restar estos números para obtener la cifra que deseas.",
+      "back": "It's a matter of subtracting these numbers to get the figure you want.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-041",
+      "front": "Él me dijo que era cuestión de restar estos números, pero me parece que no puedo conseguir la cifra que quiero.",
+      "back": "He told me it was a matter of subtracting these numbers, but I can't seem to get the figure I want.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-042",
+      "front": "Escucha, es sólo una cuestión de restar éste de éste para obtener la cifra correcta.",
+      "back": "Listen, it's just a matter of subtracting this one from this one to get the correct figure.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-043",
+      "front": "Su personalidad tan pesada (de él) realmente le resta a su aspecto.",
+      "back": "His dry personality really detracted from his looks.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-044",
+      "front": "Su falta de concentración (de ella) frenó su progreso durante el curso.",
+      "back": "Her lack of focus detracted from her progress on the course.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-045",
+      "front": "Su falta de ambición (de él) frenó su progreso en el trabajo.",
+      "back": "His lack of drive detracted from his progress at work.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-046",
+      "front": "52 por 280 te dará tu salario bruto anual.",
+      "back": "52 times 280 will give you your gross annual salary.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-047",
+      "front": "12,80€ por 7 por 7 debería darte tu salario semanal bruto.",
+      "back": "€12.80 times 7 times 7 should give you your gross weekly wage.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-048",
+      "front": "280 por 4 por 12 debería darte tu salario anual bruto.",
+      "back": "280 times 4 times 12 should give you your gross annual salary.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-049",
+      "front": "El rédito de esos bonos se multiplicará gracias al cambio en los mercados.",
+      "back": "The yield on those bonds will multiply thanks to the change in the markets.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-050",
+      "front": "El rédito de tu cuenta de ahorro se multiplicará debido al incremento de la tasa de interés.",
+      "back": "The yield on your savings account will multiply due to the increase in the interest rate.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-051",
+      "front": "¿Sabías que el rédito de tus participaciones se multiplicará gracias a la fusión?",
+      "back": "Did you know that the yield on your shares will multiply thanks to the merger?",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-052",
+      "front": "Las ventas han aumentado mucho desde el lanzamiento de la nueva campaña.",
+      "back": "Sales have increased several-fold since launching the new campaign.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-053",
+      "front": "El interés en el producto ha aumentado mucho desde que se arregló el fallo de fábrica.",
+      "back": "Interest in the product has increased several-fold since fixing the design fault.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-054",
+      "front": "La población ha aumentado mucho desde principios de siglo.",
+      "back": "The population has increased several-fold since the beginning of the century.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-055",
+      "front": "Los ingresos se han al menos duplicado desde la adquisición de la nueva máquina.",
+      "back": "Takings have at least doubled since getting that new machine.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-056",
+      "front": "Las ganancias se duplicaron después de que se lanzara la campaña.",
+      "back": "The proceeds doubled once the advertising campaign was launched.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-057",
+      "front": "Doblamos las ganancias al invertir sabiamente.",
+      "back": "We doubled the gain by investing wisely.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-058",
+      "front": "12,50€ por 8 por 7 debería darte tu salario semanal.",
+      "back": "€12.50 times 8 times 7 should give you your weekly wage.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-059",
+      "front": "Los intereses de tu cuenta de ahorro se multiplicarán gracias al incremento de la tasa de interés.",
+      "back": "The yield on your savings account will multiply thanks to the increase in the interest rate.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-060",
+      "front": "Las ventas aumentaron mucho desde el lanzamiento de la nueva campaña.",
+      "back": "Sales increased several-fold since launching the new campaign.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-061",
+      "front": "Llegaron a un acuerdo dividiéndolo por la mitad.",
+      "back": "They compromised by dividing it down the middle.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-062",
+      "front": "¡Simplemente divídelo por la mitad y termínalo de una vez!",
+      "back": "Just divide it down the middle and be done with it!",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-063",
+      "front": "¿Por qué vosotros dos no lo dividís por la mitad y lo zanjáis de una vez?",
+      "back": "Why don't you two divide it down the middle and be done with it?",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-064",
+      "front": "La opinión pública estaba dividida entre dos bandos.",
+      "back": "Public opinion was divided into two camps.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-065",
+      "front": "La opinión pública estaba dividida entre dos bandos: los que estaban de acuerdo con la norma y los que no.",
+      "back": "Public opinion was divided into two camps: those who agreed with the policy and those who didn't.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-066",
+      "front": "La opinión pública estaba dividida entre dos bandos: los que creían que era inocente y los que no.",
+      "back": "Public opinion was divided into two camps: those who believed he was innocent and those who didn't.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-067",
+      "front": "Cuando tienes muchos activos que dividir, contratar a un abogado es esencial.",
+      "back": "When you have a lot of assets to divvy up, hiring a lawyer is essential.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-068",
+      "front": "Tener un plan para dividir tu herencia después de que mueras es una excelente idea.",
+      "back": "Having a plan to divvy up your estate after your passing is an excellent idea.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-069",
+      "front": "Conseguir a alguien neutral para dividir tus activos es, algunas veces, recomendable.",
+      "back": "Getting someone neutral to divvy up your assets is sometimes advisable.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-070",
+      "front": "Sus intentos (de ella) de reconciliación todavía no acortaban la distancia.",
+      "back": "Her attempts at reconciliation still didn't bridge the divide.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-071",
+      "front": "A pesar de que ella intentaba desesperadamente acortar distancias entre sus hermanas, no tuvo éxito.",
+      "back": "Although she tried desperately to bridge the divide between her sisters, she was unsuccessful.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-072",
+      "front": "Habiendo tratado durante meses de acortar la distancia entre las amigas, finalmente se dio por vencida.",
+      "back": "Having tried for months to bridge the divide between the friends, she finally gave up.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-073",
+      "front": "La banda se separó después del desastroso debut de su gira.",
+      "back": "The band split following a disastrous debut tour.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-074",
+      "front": "La pareja se separó después de dos años de matrimonio.",
+      "back": "The couple split after just two years of marriage.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-075",
+      "front": "Las opiniones estaban divididas justo por la mitad en el tema de la atención sanitaria.",
+      "back": "Opinions were split right down the middle on the healthcare issue.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-076",
+      "front": "¿Cómo narices resuelvo esto? ¡Dame una pista!",
+      "back": "How on earth do I work this out? Give me a clue!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-077",
+      "front": "¿Lograste resolver esa suma finalmente? ¡No era tan difícil!",
+      "back": "Did you manage to work that sum out in the end? It wasn't that hard!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-078",
+      "front": "Finalmente la resolví. Era una suma bastante complicada.",
+      "back": "I finally worked it out. It was a pretty complicated sum.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-079",
+      "front": "Para obtener la cifra que estás buscando necesitas dividir los ingresos del año pasado entre dos.",
+      "back": "To get the figure you're looking for you need to divide last year's takings by two.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-080",
+      "front": "A pesar de que dividí los ingresos entre dos, no obtuve la cifra correcta.",
+      "back": "Even though I divided the takings by two, I didn't get the right figure.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-081",
+      "front": "Necesitas dividirlo entre dos y sumar los totales para lograr la cifra correcta.",
+      "back": "You need to divide by 2 and add the totals to get the correct figure.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-082",
+      "front": "Los beneficios de este año menos los del año pasado equivalen a la subida en ventas para este año.",
+      "back": "This year's profit minus last year's equals the rise in sales for this year.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-083",
+      "front": "Sólo los beneficios de esta semana equivalen a todos los beneficios del mes pasado.",
+      "back": "This week's profit alone equals last month's entire profit.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-084",
+      "front": "Los ingresos de este mes por 12 equivalen más o menos al ingreso anual.",
+      "back": "This month's takings times 12 equals more or less the annual income.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-085",
+      "front": "¿Cómo has dado con esa respuesta, Carla?",
+      "back": "How did you end up with that answer, Carla?",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-086",
+      "front": "Carla nunca se dio cuenta de que al restar los totales habría dado con la respuesta correcta.",
+      "back": "Carla never realized that by subtracting the totals she'd end up with the correct answer.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-087",
+      "front": "Nunca acabo con el total correcto, sobre todo porque las cifras originales no concuerdan.",
+      "back": "I never end up with the right total, especially since the original figures don't add up.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-088",
+      "front": "¿Lograste descifrar por qué él obtuvo ese total?",
+      "back": "Did you manage to figure out why he got that total?",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-089",
+      "front": "¡No tengo ni idea! Nunca lograré descifrarlo.",
+      "back": "I haven't a clue! I'll never manage to figure it out.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-090",
+      "front": "Lo descifraremos juntos, no te preocupes.",
+      "back": "We'll figure it out together, don't worry.",
+      "sourcePage": 73
+    }
+  ]
+}

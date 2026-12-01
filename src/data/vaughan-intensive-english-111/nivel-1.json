@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-111",
+  "bookTitle": "Libro 111",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Suma 8 y 8 para conseguir 16.",
+      "back": "Add 8 and 8 to get 16.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Cuando sumo 16 y 16, llego a 36.",
+      "back": "When I add 16 and 16, I get 36.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "¡No! Llegas a 32 cuando sumas 16 y 16.",
+      "back": "No! You get 32 when you add 16 and 16.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Suma estas dos cifras para llegar al resultado correcto.",
+      "back": "Add (up) these two figures to get the right answer.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "Él llega al resultado correcto cuando suma esas dos cifras.",
+      "back": "He gets the right answer when he adds (up) those figures.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "Nunca llego al resultado correcto cuando sumo esas dos cifras.",
+      "back": "I never get the right result when I add (up) those figures.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Lo siento, estas cifras no cuadran.",
+      "back": "I'm sorry, these figures don't add up.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "¿Esas cifras cuadran?",
+      "back": "Do those figures add up?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "¡Sí, por suerte las cifras cuadran!",
+      "back": "Yes, the figures add up thankfully!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "¿Puedes sumar 27 y 18 de cabeza?",
+      "back": "Can you add 27 and 18 in your head?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "¡Espera! Estoy sumándolos de cabeza de momento.",
+      "back": "Hold on! I'm adding them up in my head at the moment.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "¡Espera! Ella está sumándolos de cabeza ahora mismo.",
+      "back": "Hang on! She's adding them up in her head right now.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "¿Cuánto tiempo tardas en sumar esas cifras?",
+      "back": "How long does it take you to add those figures?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "¿Cuánto tiempo tardan en sumar las columnas en esa página?",
+      "back": "How long does it take them to add the columns on that page?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "¿Cuánto tiempo tardas en sumar esas cifras de cabeza?",
+      "back": "How long does it take you to add those figures in your head?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "Primero él está agregando un poco de mantequilla al azúcar.",
+      "back": "First he's adding some butter to the sugar.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Luego él añade un poco de harina lentamente.",
+      "back": "Then he adds some flour slowly.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Finalmente él agrega unos huevos a la mezcla.",
+      "back": "Finally he adds some eggs to the mixture.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Sabe mejor si le agregas un toque de sal.",
+      "back": "It tastes better if you add a touch of salt.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "Prefiero cuando él agrega un toque de mantequilla.",
+      "back": "I prefer when he adds a touch of butter.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "Ella prefiere cuando añaden un toque de pimienta.",
+      "back": "She prefers when they add a touch of pepper.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "Si le añades una pizca de sal, está más rico.",
+      "back": "If you add a pinch of salt, it's nicer.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "Cuando él añade una pizca de canela, está mejor.",
+      "back": "When he adds a pinch of cinnamon, it's better.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "Si le añades una pizca de comino, es más sabroso.",
+      "back": "If you add a pinch of cumin, it's tastier.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Estoy agregando un poco de azúcar para que esté más dulce.",
+      "back": "I'm adding a bit of sugar to make it sweeter.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "Ella está agregando un poco de harina para darle más consistencia.",
+      "back": "She's adding a bit of flour to make it thicker.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "¿Está él agregándole un poco de sal también?",
+      "back": "Is he adding a bit of salt too?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "Me gusta agregar una gota de whiskey a la mezcla.",
+      "back": "I like adding a drop of whiskey to the mixture.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "Ella siempre agrega una gota de licor a sus postres.",
+      "back": "She always adds a drop of liquor to her desserts.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "Me encanta agregar una gota de ron a la mezcla de la tarta.",
+      "back": "I love adding a drop of rum to the cake mixture.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "Niños, multiplicad 17 por 2. ¿Qué os sale?",
+      "back": "Children, multiply 17 by 2. What do you get?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "No multipliquéis 7 por 2; multiplicad 8 por 2 para que os dé 16.",
+      "back": "Don't multiply 7 by 2; multiply 8 by 2 to get 16.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "Multiplicad todos de cabeza 6 por 2.",
+      "back": "Everyone multiply 6 by 2 in your heads.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "Levantad las manos. ¿Quién puede multiplicar estas dos cifras?",
+      "back": "Hands up. Who can multiply these two figures?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "Levantad las manos. ¿Quién puede multiplicar de cabeza 6 por 4?",
+      "back": "Hands up. Who can multiply 6 by 4 in their heads?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "Levantad las manos. ¿Quién puede multiplicar estas cifras rápidamente?",
+      "back": "Hands up. Who can multiply these figures quickly?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "Ella cree que la multiplicación es más fácil con una calculadora.",
+      "back": "She thinks multiplication is easier with a calculator.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "La multiplicación de números grandes es más difícil.",
+      "back": "Multiplication of large numbers is harder.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "Ella cree que la multiplicación es más difícil que la división.",
+      "back": "She thinks multiplication is more difficult than division.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "Espera, 16 multiplicado por 2 es igual a 36, ¿verdad?",
+      "back": "Hang on; 16 multiplied by 2 equals 36, right?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "Espera, 24 multiplicado por 3 da 72, ¿verdad?",
+      "back": "Hold on; 24 multiplied by 3 equals 72, correct?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Espera un minuto, ¡4 multiplicado por 3 es igual a 12, no a 14!",
+      "back": "Wait a minute; 4 multiplied by 3 equals 12 not 14!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "Manos levantadas; ¿quién puede multiplicar 6 por 2 de cabeza?",
+      "back": "Hands up; who can multiply 6 by 2 in their heads?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Creen que la multiplicación es más difícil con números grandes.",
+      "back": "They think multiplication is harder with large numbers.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "Espera; 21 multiplicado por 2 es igual a 42, ¿verdad?",
+      "back": "Hold on; 21 multiplied by 2 equals 42, correct?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "Estoy dividiendo el dinero por la mitad.",
+      "back": "I'm dividing the money in half.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "Ella está dividiendo el terreno por la mitad.",
+      "back": "She's dividing the land in half.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "¿Ella está dividiéndolo todo por la mitad?",
+      "back": "Is she dividing everything in half?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "¿Cuánto es 6 dividido entre 2?",
+      "back": "What is 6 divided by 2?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "Levantad la mano; ¿quién puede dividir 12 entre 3?",
+      "back": "Hands up; who can divide 12 by 3?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "¡Puedo dividir 12 entre 3 de cabeza!",
+      "back": "I can divide 12 by 3 in my head!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "Estoy dividiendo el trabajo entre vosotros dos.",
+      "back": "I'm dividing the work between both of you.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "Siempre divido el trabajo entre vosotros dos.",
+      "back": "I always divide the work between both of you.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "¿Él divide siempre el trabajo entre vosotros dos?",
+      "back": "Does he always divide the work between both of you?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "Niños, dividid el trabajo entre todos.",
+      "back": "Children, divide the work among everyone.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Voy a dividir el trabajo entre todos.",
+      "back": "I'm going to divide the work among everyone.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "Estoy dividiendo el trabajo entre todos.",
+      "back": "I'm dividing the work among everyone.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "Hay una gran división en la familia.",
+      "back": "There's a big division in the family.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "La división de la empresa es clara.",
+      "back": "The division in the company is clear.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "La división del partido político es clara.",
+      "back": "The division in the political party is clear.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Ella va a dividir la carga de trabajo entre el equipo.",
+      "back": "She's going to split the workload among the team.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "¿Lo va a dividir ella entre los vendedores júnior también?",
+      "back": "Is she going to split it among the junior sales people too?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "No, ella lo va a dividir entre los vendedores sénior.",
+      "back": "No, she's going to split it among the senior sales people.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "Estoy cortando la tarta en diez pedazos.",
+      "back": "I am cutting the cake into ten slices.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "Nunca corta primero la tarta en pedazos.",
+      "back": "She never cuts the pie into slices first.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "Sé que es más fácil cuando lo cortas primero en trozos.",
+      "back": "I know it's easier when you cut it into slices first.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "La diferencia de opinión los separa.",
+      "back": "Their difference of opinion separates them.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "Nuestra diferencia de opinión nos separa.",
+      "back": "Our difference of opinion separates us.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "Creo que su diferencia de opinión los separa.",
+      "back": "I believe their difference of opinion separates them.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "¿Está él distribuyendo la carga de trabajo?",
+      "back": "Is he distributing the workload?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Estoy distribuyendo la carga de trabajo equitativamente.",
+      "back": "I'm distributing the workload evenly.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "Él no está distribuyendo la carga de trabajo equitativamente.",
+      "back": "He's not distributing the workload evenly.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Estoy cortando la hogaza en cuartos, por si quieres un poco de pan.",
+      "back": "I'm cutting the loaf into quarters, if you want some bread.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "Nuestra diferencia de opinión nos está separando.",
+      "back": "Our difference of opinion is separating us.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "¿Ella está dividiendo la carga de trabajo de manera equitativa?",
+      "back": "Is she splitting the workload fairly?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "Si restas esta cifra a esta cifra, tendrás la respuesta.",
+      "back": "If you subtract this figure from this figure, you'll get the answer.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Voy a restar esta cifra a esta cifra para conseguir la respuesta correcta.",
+      "back": "I'm going to subtract this figure from this figure to get the correct answer.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Ella resta 35 a 70 para obtener 35, ¿cierto?",
+      "back": "She subtracts 35 from 70 to get 35, correct?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "Ella encuentra la resta más fácil que la multiplicación.",
+      "back": "She finds subtraction easier than multiplication.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "Ellos encuentran la resta más difícil que la suma.",
+      "back": "They find subtraction harder than addition.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "¿Por qué encuentras la resta más fácil que la multiplicación?",
+      "back": "Why do you find subtraction easier than multiplication?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "100 menos 25 es igual a 75, ¿verdad?",
+      "back": "100 minus 25 equals 75, right?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "3.200 menos 1.200 es igual a 2.000, ¿correcto?",
+      "back": "3,200 minus 1,200 equals 2,000, correct?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "¿700 menos 250 es 450?",
+      "back": "Is 700 minus 250 450?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "Ella está descontando 20 euros de nuestro sueldo semanal.",
+      "back": "She's deducting 20 euro from our weekly wages.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "¡No puedo creer que ella esté deduciendo 20 euros de nuestros salarios!",
+      "back": "I can't believe she's deducting 20 euro from our wages!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "En serio, ella está deduciendo dinero de nuestros salarios.",
+      "back": "Honestly, she's deducting money from our wages.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Encuentro la resta más fácil que la multiplicación.",
+      "back": "I find subtraction easier than multiplication.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "3.000 menos 2.000 es igual a 1.000.",
+      "back": "3,000 minus 2,000 equals 1,000.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Ella está deduciendo 15 euros de nuestra paga semanal.",
+      "back": "She's deducting 15 euro from our weekly wage.",
+      "sourcePage": 17
+    }
+  ]
+}
