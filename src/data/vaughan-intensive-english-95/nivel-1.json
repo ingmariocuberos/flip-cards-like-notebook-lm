@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-95",
+  "bookTitle": "Libro 95",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Pareces triste. ¿Estás bien?",
+      "back": "You seem upset. Are you ok?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Él parece triste. ¿Crees que está bien?",
+      "back": "He seems upset. Do you think he's ok?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "Parecen tristes. ¿Están bien?",
+      "back": "They seem upset. Are they alright?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Él parece un poco cansado.",
+      "back": "He seems a little tired.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "Ella parece un poco cansada.",
+      "back": "She seems a little tired.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "¿No crees que ellos parecen un poco cansados?",
+      "back": "Don't you think they seem a little tired?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Pareces un poco deprimido.",
+      "back": "You seem a bit down.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Pareces un poco deprimido. ¿Estás bien?",
+      "back": "You seem a bit down. Are you alright?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "Él parece un poco deprimido. ¿Sabes si está bien?",
+      "back": "He seems a bit down. Do you know if he's alright?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Él parece un poquito mareado, ¿no?",
+      "back": "He seems a little bit dizzy, doesn't he?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Ella parece un poquito mareada, ¿no?",
+      "back": "She seems a little bit dizzy, doesn't she?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Ellos parecen un poquito deprimidos, ¿no? ¿Crees que están bien?",
+      "back": "They seem a little bit down, don't they? Do you think they're ok?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Ella parece algo harta.",
+      "back": "She seems kind of fed up.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "¿Estás bien? Pareces algo harto.",
+      "back": "Are you alright? You seem kind of fed up.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "Él parece algo harto. ¿Piensas que está bien?",
+      "back": "He seems kind of fed up. Do you think he's ok?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "Estoy un poco preocupado por él. Parece sumamente infeliz.",
+      "back": "I'm a little concerned about him. He seems extremely unhappy.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-017",
+      "front": "Estoy muy preocupado. Harry parece sumamente infeliz.",
+      "back": "I'm really concerned. Harry seems extremely unhappy.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-018",
+      "front": "Anna parece sumamente infeliz de un tiempo a esta parte. Estoy muy preocupado por ella.",
+      "back": "Anna seems extremely unhappy these days. I'm really concerned about her.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-019",
+      "front": "¡Pareces muy tensa hoy!",
+      "back": "You seem really uptight today!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-020",
+      "front": "¿Qué te pasa? Pareces muy tensa hoy.",
+      "back": "What's wrong? You seem really uptight today.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-021",
+      "front": "Parece muy tensa hoy. ¿Qué le pasa?",
+      "back": "She seems really uptight today. What's the problem?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-022",
+      "front": "¿Qué le pasa a Warren? Parece bastante despistado hoy.",
+      "back": "What's up with Warren? He seems really off today.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-023",
+      "front": "¿Qué le sucede a Hilary? Parece estar de bajón hoy.",
+      "back": "What's up with Hilary? She seems really down today.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-024",
+      "front": "Él parece estar bastante tenso. ¿Qué le pasa?",
+      "back": "He seems really uptight. What's up with him?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-025",
+      "front": "Parece bastante celoso.",
+      "back": "He seems rather jealous.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-026",
+      "front": "Su novia parece bastante celosa, ¿no?",
+      "back": "His girlfriend seems rather jealous, doesn't she?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-027",
+      "front": "Su novio parece bastante celoso, ¿no crees?",
+      "back": "Her boyfriend seems rather jealous, don't you think?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-028",
+      "front": "Ella parece un poco distante.",
+      "back": "She seems sort of distant.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-029",
+      "front": "Pareces un poco distante. ¿Estás bien?",
+      "back": "You seem sort of distant. Are you ok?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-030",
+      "front": "Él siempre parece un poco distante por estas fechas.",
+      "back": "He always seems sort of distant this time of year.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-031",
+      "front": "Él parece un poco triste y ella parece un poco harta.",
+      "back": "He seems a bit down and she seems kind of fed up.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-032",
+      "front": "Él parece un poco cansado y ella parece un poquito disgustada.",
+      "back": "He seems a little tired and she seems a little bit upset.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-033",
+      "front": "Pareces muy tensa y ella parece sumamente infeliz.",
+      "back": "You seem really uptight and she seems extremely unhappy.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-034",
+      "front": "Katie parece un poco disgustada, ¿no crees?",
+      "back": "Katie seems a bit upset, don't you think?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "Parece un poco molesta, ¿no crees?",
+      "back": "She seems a little upset, don't you think?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "Warren parece estar de bajón, ¿no crees?",
+      "back": "Warren seems a bit down, don't you think?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "¿No crees que ella parece estar un poco rara hoy?",
+      "back": "Don't you think she seems a little off today?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-038",
+      "front": "Está muy callado. ¿No crees que parece estar un poco raro hoy?",
+      "back": "He's very quiet. Don't you think he seems a bit off today?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-039",
+      "front": "¿No crees que parecen estar un poco raros hoy?",
+      "back": "Don't you think they seem a bit off today?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-040",
+      "front": "¿De qué estás hablando? ¡Él parece estar bien!",
+      "back": "What are you talking about? He seems fine!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "¡Ella parece estar bien! ¿De qué estás hablando?",
+      "back": "She seems fine! What are you talking about?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Ellos parecen estar bien. ¿De qué estás hablando?",
+      "back": "They seem fine. What are you talking about?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "¡Él parece estar bien! ¿De qué estás hablando? (on about)",
+      "back": "He seems fine! What are you on about?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "A mí me parece que ella está bien. No sé de qué estás hablando.",
+      "back": "She seems fine to me. I don't know what you're on about.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "No sé de qué estás hablando. ¡Parecen estar bien!",
+      "back": "I don't know what you're on about. They seem fine!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "No parece justo.",
+      "back": "It just doesn't seem fair.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "A veces la vida no parece justa.",
+      "back": "Sometimes life just doesn't seem fair.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "Él siempre gana, ¡no parece justo!",
+      "back": "He always wins, it doesn't seem fair!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "Él no parece interesado en ella.",
+      "back": "He doesn't seem interested in her.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "No parecen interesados en el curso.",
+      "back": "They don't seem interested in the course.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "Luis no parece interesado.",
+      "back": "Luis doesn't seem interested.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "Ella no parece interesada en estudiar.",
+      "back": "She doesn't seem interested in studying.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "No parecen interesados en escuchar mi historia.",
+      "back": "They don't seem interested in listening to my story.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "Él no parece interesado en aprender.",
+      "back": "He doesn't seem interested in learning.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "¿Cuánto tiempo tardan los síntomas en aparecer?",
+      "back": "How long does it take for the symptoms to appear?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-056",
+      "front": "¿Cuánto tiempo tardan los síntomas de la gripe en aparecer?",
+      "back": "How long does it take for flu symptoms to appear?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-057",
+      "front": "¿Cuánto tiempo tardan los síntomas del resfriado en aparecer?",
+      "back": "How long does it take for cold symptoms to appear?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-058",
+      "front": "Pareces cansado.",
+      "back": "You look tired.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-059",
+      "front": "Parecen aburridos.",
+      "back": "They look bored.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-060",
+      "front": "¿Qué sucede? Pareces molesto.",
+      "back": "What's wrong? You look upset.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-061",
+      "front": "Tienes un aspecto horrible.",
+      "back": "You look awful.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-062",
+      "front": "Él tiene buen aspecto hoy.",
+      "back": "He looks good today.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-063",
+      "front": "¿Está bien ella? ¡Tiene un aspecto horrible!",
+      "back": "Is she ok? She looks awful!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-064",
+      "front": "¿Tardan mucho tiempo en aparecer los síntomas?",
+      "back": "Does it take a long time for the symptoms to appear?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-065",
+      "front": "¿Tardan mucho en aparecer los síntomas del resfriado?",
+      "back": "Does it take a while for cold symptoms to appear?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-066",
+      "front": "¿Tardan mucho en aparecer los primeros síntomas?",
+      "back": "Does it take a long time for the first symptoms to appear?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-067",
+      "front": "Los síntomas suelen tardar unos días en aparecer.",
+      "back": "It usually takes a few days for the symptoms to appear.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "Creo que suelen tardar un día en aparecer.",
+      "back": "I think it usually takes a day for them to appear.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "Suelen tardar un día o dos en aparecer.",
+      "back": "It usually takes a day or two for them to appear.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "Parece que este teléfono no funciona.",
+      "back": "This phone doesn't seem to be working.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-071",
+      "front": "Parece que el ordenador de ella no funciona bien.",
+      "back": "Her computer doesn't seem to be working well.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-072",
+      "front": "Parece que este reproductor de MP3 no funciona.",
+      "back": "This MP3 player doesn't seem to be working.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-073",
+      "front": "Amy parece un poco cansada.",
+      "back": "Amy seems a little tired.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-074",
+      "front": "Joanne parece un poco deprimida.",
+      "back": "Joanne seems a bit down.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-075",
+      "front": "Luis parece un poco harto.",
+      "back": "Luis seems a bit fed up.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-076",
+      "front": "Tu nombre no aparece en la lista.",
+      "back": "Your name doesn't appear on the list.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-077",
+      "front": "Lo siento señor; su nombre no aparece en la lista.",
+      "back": "I'm sorry sir; your name doesn't appear on the list.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-078",
+      "front": "El nombre de él no aparece en la lista.",
+      "back": "His name doesn't appear on the list.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-079",
+      "front": "El nombre de él no está en la lista.",
+      "back": "His name isn't on the list.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-080",
+      "front": "¿Por qué no está el nombre de él en la lista?",
+      "back": "Why isn't his name on the list?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-081",
+      "front": "Lo siento señora; su nombre no aparece en la lista.",
+      "back": "I'm sorry madam; your name isn't on the list.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-082",
+      "front": "Él no parece muy contento.",
+      "back": "He doesn't look very happy.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Ella no parece muy animada hoy.",
+      "back": "She doesn't look very cheerful today.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "No parecen muy contentos hoy.",
+      "back": "They don't look very happy today.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "Te pareces a alguien que conozco.",
+      "back": "You look like someone I know.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "Él no se parece a su hermano.",
+      "back": "He doesn't look like his brother.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "Ella se parece a Sharon.",
+      "back": "She looks like Sharon.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Eso parece un moratón.",
+      "back": "That looks like a bruise.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "Eso parece un gato.",
+      "back": "That looks like a cat.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "¿Qué pájaro es ese? Parece un águila.",
+      "back": "What's that bird? It looks like an eagle.",
+      "sourcePage": 17
+    }
+  ]
+}

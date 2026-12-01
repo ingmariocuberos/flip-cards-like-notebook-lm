@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-95",
+  "bookTitle": "Libro 95",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "¡Angela parecía tan tensa ayer!",
+      "back": "Angela seemed so uptight yesterday!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-002",
+      "front": "Ella parecía tan tensa la última vez que la vi.",
+      "back": "She seemed so uptight the last time I saw her.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-003",
+      "front": "¿Viste a Angela la semana pasada? Parecía muy tensa, ¿no crees?",
+      "back": "Did you see Angela last week? She seemed really uptight, don't you think?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-004",
+      "front": "Fred parecía algo distante en la fiesta ayer.",
+      "back": "Fred seemed sort of distant at the party yesterday.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-005",
+      "front": "Angela parecía algo distante ayer. ¿Sabes si está bien?",
+      "back": "Angela seemed sort of distant yesterday. Do you know if she's ok?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-006",
+      "front": "Peter parecía algo distante en la cena anoche. ¿Le puedes preguntar si está bien?",
+      "back": "Peter seemed sort of distant at the dinner last night. Can you ask him if he's ok?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-007",
+      "front": "No sé de qué estás hablando. ¡A mí me pareció que ella estaba bien!",
+      "back": "I don't know what you're talking about. She seemed fine to me!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "No tengo ni idea de lo que estás hablando. A mí me pareció que ella estaba bien cuando la vi.",
+      "back": "I have no idea what you're on about. She seemed fine when I saw her.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "A mí me pareció que ella estaba bien cuando la vi. No tengo ni idea de lo que estás hablando.",
+      "back": "She seemed fine to me when I saw her. I have no idea what you're talking about.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "Ella parecía molesta después de que él le diera la noticia.",
+      "back": "She seemed upset after he told her the news.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-011",
+      "front": "John parecía un poco molesto ayer, ¿no crees?",
+      "back": "John seemed a little upset yesterday, don't you think?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-012",
+      "front": "Jake parecía muy molesto después de que ella le diera la noticia.",
+      "back": "Jake seemed very upset after she told him the news.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-013",
+      "front": "Jane parecía un poco deprimida después de que hablaras con ella.",
+      "back": "Jane seemed a bit down after you spoke to her.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-014",
+      "front": "¿No crees que Angela parecía un poco deprimida la semana pasada?",
+      "back": "Don't you think Angela seemed a bit down last week?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-015",
+      "front": "Él parecía un poco deprimido, pero me aseguró que estaba bien.",
+      "back": "He seemed a bit down but he assured me he was ok.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-016",
+      "front": "El alcalde apareció en las noticias de anoche.",
+      "back": "The mayor appeared on the evening news last night.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "¿Sabías que nuestro pueblo apareció en las noticias de anoche?",
+      "back": "Did you know that our village appeared on the evening news last night?",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "Nuestro equipo local de fútbol apareció en las noticias de la noche del martes.",
+      "back": "Our local football team appeared on the evening news on Tuesday.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "Le pagaron a él casi un millón de dólares para que apareciera en el anuncio de un perfume.",
+      "back": "They paid him nearly a million dollars to appear in a perfume advert.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "Le pagaron a ella una gran cantidad de dinero para que apareciera en un anuncio.",
+      "back": "They paid her a huge amount of money to appear in an advert.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "¿Cuánto le pagaron para que apareciera en ese anuncio?",
+      "back": "How much was he paid to appear in that commercial?",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "¿Alguna vez has salido en la televisión?",
+      "back": "Have you ever appeared on TV?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "Nunca he salido en un programa de televisión.",
+      "back": "I've never appeared on a TV show.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "Una vez salí en un programa de entrevistas.",
+      "back": "I appeared on a chat show once.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Mis recetas de tartas van a aparecer en una revista.",
+      "back": "My cake recipes are going to appear in a magazine.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "Sus recetas de ella son tan buenas que van a aparecer en una revista.",
+      "back": "Her recipes are so good that they're going to appear in a magazine.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "Ese anuncio de perfume solo va a aparecer en revistas caras.",
+      "back": "That perfume advert's only going to appear in expensive magazines.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "Él estaba aterrorizado cuando su foto apareció en todos los periódicos del país.",
+      "back": "He was horrified when his picture appeared in all the newspapers in the country.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Ella fue humillada cuando apareció en la portada del periódico.",
+      "back": "She was humiliated when she appeared on the front cover of the newspaper.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "El escándalo apareció en periódicos por todo el país.",
+      "back": "The scandal appeared in newspapers across the country.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "Son gemelos idénticos a los que les gustan cosas completamente diferentes. No se parecen en nada.",
+      "back": "They're identical twins who like completely different things. They aren't alike at all.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-032",
+      "front": "Se llevan muy bien, pero no se parecen en nada.",
+      "back": "They get along brilliantly, but they're not alike at all.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-033",
+      "front": "A pesar de haber crecido juntos, Peter y John no se parecen en nada.",
+      "back": "Despite growing up together, Peter and John aren't alike at all.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-034",
+      "front": "Francis y Jack son físicamente parecidos, pero en lo que respecta a su personalidad no se parecen en nada.",
+      "back": "Francis and Jack look alike but they aren't alike at all.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-035",
+      "front": "Se parecen mucho físicamente, pero en lo que respecta a su personalidad no se parecen en nada.",
+      "back": "They look a lot alike but they aren't alike at all.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-036",
+      "front": "¡Sus personalidades son tan diferentes! Son parecidos físicamente, pero en lo que respecta a su personalidad no lo son para nada.",
+      "back": "Their personalities are so different! They look alike but they aren't alike at all.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-037",
+      "front": "Las series de televisión gustan a los jóvenes y a las personas mayores por igual.",
+      "back": "The TV series is popular among the young and old alike.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "Han promocionado un perfume que atrae a hombres y a mujeres por igual.",
+      "back": "They've marketed a perfume that appeals to men and women alike.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "¿Puedes inventar un producto que resulte atractivo a jóvenes y a mayores por igual?",
+      "back": "Can you come up with a product that can appeal to the young and old alike?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "¿Crees que él parece un poco más delgado últimamente?",
+      "back": "Do you think he looks a little slimmer these days?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-041",
+      "front": "Sin duda ella parece más sana de un tiempo a esta parte.",
+      "back": "She definitely looks a lot healthier these days.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-042",
+      "front": "Josh definitivamente parece más delgado y sano estos días.",
+      "back": "Josh definitely looks slimmer and healthier these days.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-043",
+      "front": "Pareces una rata empapada. ¿Te olvidaste del paraguas?",
+      "back": "You look like a drowned rat. Did you forget your umbrella?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-044",
+      "front": "Eve parecía una remolacha cuando volvió de Canarias.",
+      "back": "Eve looked like a beetroot when she got back from the Canaries.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-045",
+      "front": "Parecían gemelos cuando eran más jóvenes, pero ahora no se parecen.",
+      "back": "They looked like twins when they were younger but now they don't look alike.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-046",
+      "front": "¿Sois parientes? Os parecéis mucho.",
+      "back": "Are you two related? You really look alike.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-047",
+      "front": "¿Cómo puedes no darte cuenta de que son hermanos? ¡Se parecen tanto!",
+      "back": "How can you not tell that they're siblings? They look so alike!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-048",
+      "front": "Mucha gente cree que están emparentados porque se parecen mucho.",
+      "back": "A lot of people think they're related because they look so alike.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-049",
+      "front": "¿Cómo pueden ser hermanos? ¡No se parecen en nada!",
+      "back": "How can they be brothers? They don't look alike at all!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-050",
+      "front": "Su madre dice que no se parecen.",
+      "back": "Their mother says they don't look alike.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-051",
+      "front": "¡No me puedo creer que sean gemelos idénticos! ¡Ni siquiera se parecen!",
+      "back": "I can't believe they are identical twins! They don't even look alike!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-052",
+      "front": "Ella estaba tan enfadada que parecía que fuese a explotar.",
+      "back": "She was so angry that she looked like she was going to explode.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "Él parecía tan disgustado que parecía que fuese a llorar.",
+      "back": "He looked so upset that he looked like he was going to cry.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Josh parecía tan cansado que parecía como si se fuese a desmayar.",
+      "back": "Josh looked so tired that he looked like he was going to collapse.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "Parece que va a haber una tormenta.",
+      "back": "It looks like there's going to be a storm.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "Teniendo en cuenta el éxito de la primera película, parece ser que habrá una segunda parte.",
+      "back": "Given the success of the first film, it looks like there's going to be a sequel.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "Parece que va a haber tormenta a juzgar por la pinta del cielo.",
+      "back": "It looks like there's going to be a storm judging by the look of the sky.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "A juzgar por el aspecto del cielo, parece que va a llover.",
+      "back": "Judging by the look of the sky, it looks like it's going to rain.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "Parece que va a llover toda la noche.",
+      "back": "It looks like it's going to rain all night.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "Parece que va a nevar esta Navidad.",
+      "back": "It looks like it's going to snow this Christmas.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "Parece que la presión la está agotando.",
+      "back": "The pressure seems to be getting to her.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-062",
+      "front": "Parece que las horas largas y el estrés le están agotando.",
+      "back": "The long hours and the stress seem to be getting to him.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-063",
+      "front": "Parece que todo el estrés le está agotando.",
+      "back": "All the stress seems to be getting to him.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-064",
+      "front": "¿Qué le pasa a este mando a distancia? Parece que está roto.",
+      "back": "What's wrong with this remote control? It seems to be broken.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-065",
+      "front": "¿Sabes qué le pasa a este móvil? Parece que está roto.",
+      "back": "Do you know what's wrong with this mobile phone? It seems to be broken.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-066",
+      "front": "¿Qué le pasa a este ordenador? Parece que está roto.",
+      "back": "What's up with this computer? It seems to be broken.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-067",
+      "front": "No sé qué hace él con ellos. No parecen ser su tipo de gente.",
+      "back": "I don't know what he's doing with them. They don't seem to be his kind of people.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "No parecen ser el tipo de gente de ella. ¿Qué hace juntándose con ellos?",
+      "back": "They don't seem to be her kind of people. What is she doing hanging around with them?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "¿Por qué él se junta con ellos? No parecen ser su tipo de gente.",
+      "back": "Why is he hanging around with them? They don't seem to be his kind of people.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "¿Así que lo han dejado? Pues parece que sí.",
+      "back": "Have they broken up then? Well, it seems so.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-071",
+      "front": "¿Eso es el final del espectáculo? Parece que sí.",
+      "back": "Is that the end of the show? It seems so.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-072",
+      "front": "¿Estás planeando mudarte al extranjero? Parece que sí.",
+      "back": "Are you planning to move abroad? It seems so.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-073",
+      "front": "¿Es cierto que las ventas han caído este mes? Pues ese parece ser el caso.",
+      "back": "Is it true that sales are down this month? Well, that seems to be the case.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-074",
+      "front": "¿Es cierto que las ventas han bajado este mes? Pues ese parece ser el caso.",
+      "back": "Is it true that sales have dropped this month? Well, that seems to be the case.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-075",
+      "front": "¿Es cierto que el IVA va a subir el mes que viene? Pues parece ser el caso.",
+      "back": "Is it true that VAT is going up next month? Well, that seems to be the case.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-076",
+      "front": "Parece que hay una mejora.",
+      "back": "There seems to be an improvement.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-077",
+      "front": "Parece que hay una mejora en el rendimiento de él.",
+      "back": "There seems to be an improvement in his performance.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-078",
+      "front": "Parece que no hay ninguna mejora en su humor.",
+      "back": "There seems to be no improvement in his mood.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-079",
+      "front": "Parece que no hay solución para ese problema.",
+      "back": "There doesn't seem to be a solution to that problem.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-080",
+      "front": "Parece que no hay ningún tipo de solución para ese problema.",
+      "back": "There doesn't seem to be any kind of solution to that problem.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-081",
+      "front": "Parece que no hay absolutamente ningún tipo de solución.",
+      "back": "There doesn't seem to be any kind of solution whatsoever.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-082",
+      "front": "Han llegado a un acuerdo, ¿no? Bueno, ese parece ser el caso.",
+      "back": "They've come to an agreement, haven't they? Well, that seems to be the case.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "Van a contratar a Jones al final, ¿no? Pues ese parece ser el caso.",
+      "back": "They're going to hire Jones in the end, aren't they? Well, that seems to be the case.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "¿Han decidido ascender a Stacy? Ese parece ser el caso.",
+      "back": "Have they decided to promote Stacy? That seems to be the case.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Parece que están discutiendo más que nunca.",
+      "back": "It seems like they're arguing more than ever.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "¿Están empezando a adelantar a sus competidores? Pues parece que sí.",
+      "back": "Are they starting to overtake their competitors? Well, it seems like it.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "¿Logró entrar en Harvard? Pues parece que sí.",
+      "back": "Did he get into Harvard? Well, it seems like it.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Me parece a mí que preferirías estar con tus amigos antes que conmigo.",
+      "back": "It seems to me that you'd rather be with your friends than me.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Me dice que está muy contenta aquí, pero a mí me parece que preferiría estar en Londres.",
+      "back": "She tells me she's happy here, but it seems to me she'd rather be in London.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "A mí me parece que se nos han olvidado muchos de nuestros valores tradicionales.",
+      "back": "It seems to me that we've forgotten a lot of our traditional values.",
+      "sourcePage": 45
+    }
+  ]
+}
