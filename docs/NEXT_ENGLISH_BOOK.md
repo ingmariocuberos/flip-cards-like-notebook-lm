@@ -20,11 +20,19 @@ ls sources/english/*.ocr.txt                        # OCR ya disponible
 El siguiente es el primer número sin carpeta en `src/data/vaughan-intensive-english-NN`.
 
 ### 2. Material
-Los PDFs salen de ZIPs de Drive en `~/Downloads`. El de la tanda 101–110 es
-`drive-download-20261201T182249Z-1-001.zip`. **Extensión en MAYÚSCULAS** (`Libro 105.PDF`).
+Los PDFs salen de ZIPs de Drive en `~/Downloads`. **Extensión en MAYÚSCULAS**
+(`Libro 105.PDF`). Qué ZIP contiene cada tanda:
+
+| Libros | ZIP en `~/Downloads` |
+|---|---|
+| 101–110 | `drive-download-20261201T182249Z-1-001.zip` |
+| **111–121** | **`drive-download-20261201T191614Z-1-001.zip`** (11 PDFs, 583 MiB) |
+
+El de la tanda en curso (111–121) es el segundo. Para comprobar el contenido de
+cualquier ZIP sin extraerlo: `unzip -l "$Z"`.
 
 ```bash
-Z=~/Downloads/drive-download-20261201T182249Z-1-001.zip
+Z=~/Downloads/drive-download-20261201T191614Z-1-001.zip
 unzip -nq "$Z" "Libro NN.PDF" -d sources/english
 python3 tools/render-scanned-pdf.py "sources/english/Libro NN.PDF" --scale 3.0
 python3 tools/ocr-scanned-pdf.py "sources/english/Libro NN__pngs" --workers 4
