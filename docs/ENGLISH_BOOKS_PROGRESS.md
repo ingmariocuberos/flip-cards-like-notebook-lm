@@ -157,5 +157,6 @@ Fuente local: `sources/english/Libro NN.pdf`. Los PDF 1–20 proceden del primer
 | 104 | 82 páginas individuales | Publicado | 90 / 90 / 90 | `Add Vaughan English book 104 flashcards by level` |
 | 105 | 82 páginas individuales | Publicado | 90 / 90 / 90 | `Add Vaughan English book 105 flashcards by level` |
 | 106 | 82 páginas individuales | Publicado | 90 / 90 / 90 | `Add Vaughan English book 106 flashcards by level` |
+| 107 | 83 páginas individuales | Publicado | 90 / 90 / 95 | `Add Vaughan English book 107 flashcards by level` |
 
 `Tarjetas por nivel` sigue el orden básico / intermedio / avanzado. “Publicado” significa JSON validados, `npm run build` correcto y `git push origin main` completado. Los PDF y OCR se conservan localmente en `sources/english/`; no se versionan.

@@ -1,0 +1,580 @@
+{
+  "bookId": "vaughan-intensive-english-107",
+  "bookTitle": "Libro 107",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "Voy a mezclar zumo de tomate con albahaca fresca.",
+      "back": "I'm going to mix tomato juice and fresh basil.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-002",
+      "front": "Sean dijo que iba a mezclar zumo de tomate con albahaca fresca.",
+      "back": "Sean said he was going to mix tomato juice and fresh basil.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-003",
+      "front": "Vamos a mezclar pintura negra y pintura blanca para formar gris.",
+      "back": "We're going to mix black and white paint to make grey.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-004",
+      "front": "Lucy dijo que iban a mezclar pintura negra y pintura blanca para formar gris.",
+      "back": "Lucy said they were going to mix black and white paint to make grey.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-005",
+      "front": "He confundido las horas de las clases.",
+      "back": "I mixed up the times of the classes.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-006",
+      "front": "Frank dijo que había confundido las horas de las clases.",
+      "back": "Frank said he had mixed up the times of the classes.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-007",
+      "front": "Confundí sus nombres.",
+      "back": "I mixed up their names.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-008",
+      "front": "Vera dijo que había confundido sus nombres.",
+      "back": "Vera said she had mixed up their names.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-009",
+      "front": "He estado teniendo sentimientos encontrados hacia él.",
+      "back": "I've been having mixed feelings about him.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-010",
+      "front": "Ciara dijo que había estado teniendo sentimientos encontrados hacia él.",
+      "back": "Ciara said she'd been having mixed feelings about him.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-011",
+      "front": "Hemos estado teniendo sentimientos encontrados acerca del viaje.",
+      "back": "We've been having mixed feelings about the trip.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-012",
+      "front": "Dave dijo que habían estado teniendo sentimientos encontrados acerca del viaje.",
+      "back": "Dave said they'd been having mixed feelings about the trip.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-013",
+      "front": "Habrá una buena mezcla de hombres y mujeres en la fiesta.",
+      "back": "There'll be a good mix of men and women at the party.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-014",
+      "front": "Susan dijo que iba a haber una buena mezcla de hombres y mujeres en la fiesta.",
+      "back": "Susan said there'd be a good mix of men and women at the party.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-015",
+      "front": "Habrá una mezcla diversa de gente en la reunión.",
+      "back": "There'll be a diverse mix of people at the meeting.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-016",
+      "front": "Jake dijo que iba a haber una mezcla diversa de gente en la reunión.",
+      "back": "Jake said there'd be a diverse mix of people at the meeting.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-017",
+      "front": "¿Por qué nos has confundido a mi hermano y a mí, Phil?",
+      "back": "Why did you get me and my brother mixed up Phil?",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-018",
+      "front": "Chris me preguntó por qué había confundido a su hermano y a él.",
+      "back": "Chris asked me why I had gotten him and his brother mixed up.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-019",
+      "front": "¿Has confundido la sal y el azúcar otra vez?",
+      "back": "Have you gotten the salt and the sugar mixed up again?",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-020",
+      "front": "Sal me preguntó si había confundido el azúcar y la sal otra vez.",
+      "back": "Sal asked me if I'd gotten the sugar and the salt mixed up again.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-021",
+      "front": "¿Vas a confundir los CD otra vez?",
+      "back": "Are you going to mix up the CDs again?",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-022",
+      "front": "Wayne me ha preguntado si iba a confundir los CD otra vez.",
+      "back": "Wayne asked me if I was going to mix up the CDs again.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-023",
+      "front": "Ya sabes, normalmente yo no combinaría una camisa verde con una chaqueta azul, ¡pero esto queda bien!",
+      "back": "You know, I wouldn't normally put a green shirt with a blue jacket but this looks good!",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-024",
+      "front": "No creo que ella soliera combinar estos zapatos con ese bolso.",
+      "back": "I don't think she'd normally put those shoes with that bag.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-025",
+      "front": "¿Normalmente combinarías un collar tan llamativo con una blusa tan escotada?",
+      "back": "Would you usually put such a flashy necklace with such a low-cut blouse?",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-026",
+      "front": "Escucha, no creo que ese bolso pegue con ese traje; es demasiado llamativo.",
+      "back": "Listen, I don't think that bag goes with that outfit; it's too flashy.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-027",
+      "front": "Guau, esa corbata pega fenomenal con la camisa de rayas.",
+      "back": "Wow, that tie really goes with your pinstripe shirt.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-028",
+      "front": "No te pongas la camisa de rayas. No pegará con el chaleco.",
+      "back": "Don't wear a pinstripe shirt. It won't go with that waistcoat.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-029",
+      "front": "Odio cómo pegan sus zapatos con su bufanda y su bolso. ¡Es demasiado!",
+      "back": "I hate the way her shoes match her scarf and her handbag. It's too much!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-030",
+      "front": "Tu bolso pega con tu vestido, pero no pega con tus zapatos.",
+      "back": "Your bag goes with your dress, but it doesn't match your shoes.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-031",
+      "front": "Ese suéter no pega con esos pantalones. ¡Quítatelo!",
+      "back": "That sweater doesn't match those slacks. Take it off!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-032",
+      "front": "No lleves puesto ese tono de azul y ese tono de negro juntos. ¡No combinan para nada!",
+      "back": "Don't wear that blue and that black together. They really clash!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-033",
+      "front": "Rayas y tartán no pegan. De hecho, no combinan para nada.",
+      "back": "Pinstripes and tartan just don't go together. In fact, they really clash.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-034",
+      "front": "No combinar está de moda estos días. Puedes combinar colores de neón con lo que quieras.",
+      "back": "Clashing is in these days. You can put neon colours with whatever you want.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-035",
+      "front": "Deberías ponerte ese color más a menudo. Hace que te resalten los ojos.",
+      "back": "You should wear that color more often. It really sets off your eyes.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-036",
+      "front": "El verde de ese estampado resalta el verde de tu bufanda.",
+      "back": "The green in that print really sets off the green in your scarf.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-037",
+      "front": "Me encantaba tu pelo cuando era rojo. Resaltaba tus ojos azules.",
+      "back": "I loved your hair when it was red. It really set off your blue eyes.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-038",
+      "front": "De paso, podrías ver un poco de Italia mientras estás allí. ¡Mezcla los negocios con el placer!",
+      "back": "You might as well see a little of Italy while you're there. Mix business with pleasure!",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-039",
+      "front": "Normalmente no mezclaría los negocios con el placer, pero igual me podría divertir.",
+      "back": "I wouldn't normally mix business with pleasure but I might as well enjoy myself.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-040",
+      "front": "Él estaba muy interesado en verla de nuevo, pero decidió no mezclar los negocios con el placer.",
+      "back": "He was very interested in seeing her again but he decided not to mix business with pleasure.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-041",
+      "front": "Ella piensa que sabe combinar e igualar su vestuario, pero sus elecciones de ropa siempre chirrían.",
+      "back": "She thinks she knows how to mix and match her wardrobe but her clothes always clash.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-042",
+      "front": "Aprendí a combinar e igualar mi ropa, así que sé lo que le va bien a cada cosa.",
+      "back": "I learned to mix and match my clothes so I know what goes well with what.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-043",
+      "front": "Igual me compro esa camisa. Es barata y estaría bien para combinar e igualar.",
+      "back": "I might as well get that shirt. It's cheap and it'll be good for mixing and matching.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-044",
+      "front": "Siempre que vamos a esa tienda no me puedo resistir a comprar algunas chuches.",
+      "back": "Whenever we go into that shop I can't resist getting some pick'n'mix.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-045",
+      "front": "No me puedo resistir cuando veo el puesto de chuches.",
+      "back": "I can't help myself when I see the pick'n'mix stand.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-046",
+      "front": "¡No me digas que compraste más chuches! No te puedes resistir, ¿eh?",
+      "back": "Don't tell me you got more pick'n'mix! You just can't help yourself, can you?",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-047",
+      "front": "Él no pudo resistir variar las cosas un poco, aunque el equipo iba bien.",
+      "back": "He couldn't resist mixing it up a little, even though the team was doing well.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-048",
+      "front": "Oíd, chicos, todos lleváis semanas haciendo lo mismo, así que vamos a variar las cosas un poco.",
+      "back": "Listen guys, you've all been doing the same thing for weeks so let's mix it up a little.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-049",
+      "front": "A lo mejor es una buena idea variar las cosas un poco antes de la próxima ronda.",
+      "back": "It might be a good idea to mix things up a little before the next round.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-050",
+      "front": "Oíd, chicos, todos lleváis semanas haciendo lo mismo, así que vamos a ponernos las pilas un poco.",
+      "back": "Listen guys, you've all been doing the same thing for weeks so let's mix it up a little.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-051",
+      "front": "Los coches híbridos realmente han despegado en EE.UU., pero en Europa no tanto.",
+      "back": "Hybrid cars have really taken off in the States, but not so much in Europe.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-052",
+      "front": "Los científicos han logrado manipular biológicamente una planta híbrida que produce seda.",
+      "back": "Scientists have managed to biologically engineer a hybrid plant that produces silk.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-053",
+      "front": "Queremos implementar una estrategia híbrida con la contribución de tu oficina y la nuestra.",
+      "back": "We want to implement a hybrid approach with input from your office and ours.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-054",
+      "front": "Los criadores han logrado producir un nuevo cruce de caballo de carreras.",
+      "back": "Breeders have managed to produce a new crossbreed racehorse.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-055",
+      "front": "Me da igual qué cachorro escojamos, siempre que no sea un cruce.",
+      "back": "I don't mind which puppy we get as long as it's not a crossbreed.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-056",
+      "front": "Se supone que los cruzados son más inteligentes que los pura sangre.",
+      "back": "Crossbreeds are supposed to be more intelligent than thoroughbreds.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-057",
+      "front": "Hay demasiados mestizos callejeros estos días.",
+      "back": "There are far too many stray mongrels these days.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-058",
+      "front": "Se supone que los mestizos son superiores a los de pura sangre en inteligencia.",
+      "back": "Mongrels are supposed to be superior to thoroughbreds in intelligence.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-059",
+      "front": "Oye, ése es mi perro. ¡Tal vez sea un mestizo, pero no lo llames chucho!",
+      "back": "Hey, that's my dog. He may be a mongrel but don't call him a mutt!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-060",
+      "front": "¿Alguna vez has estado en Dubai? Se está convirtiendo en un crisol de culturas.",
+      "back": "Have you ever been to Dubai? It's becoming a melting pot of cultures.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-061",
+      "front": "Si yo viviera en Londres, viviría en Hackney. Es un auténtico crisol de culturas.",
+      "back": "If I lived in London, I'd live in Hackney. It's a real melting pot of cultures.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-062",
+      "front": "La gente dice que este barrio es un crisol, pero en realidad no lo es.",
+      "back": "People say this neighbourhood is a melting pot but it's not really.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-063",
+      "front": "Elena ha vuelto al colegio para hacer un máster en Estudios Multiculturales.",
+      "back": "Elena's gone back to college to do a Masters in multicultural studies.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-064",
+      "front": "Elegimos esa escuela por las experiencias multiculturales que nuestros hijos tendrán.",
+      "back": "We chose that school for the multicultural experiences our kids will have.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-065",
+      "front": "Se está convirtiendo en una ciudad muy multicultural; ¡es un verdadero crisol!",
+      "back": "It's becoming a very multicultural city; a real melting pot!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-066",
+      "front": "El artista ha fusionado técnicas antiguas con materiales modernos para crear su obra de arte.",
+      "back": "The artist has fused ancient techniques with modern materials to create his masterpiece.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-067",
+      "front": "Los científicos han fusionado el ADN de un cerdo con el de una oveja para probar la droga.",
+      "back": "Scientists have fused the DNA of a pig with that of a sheep in order to test the drug.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-068",
+      "front": "El hidrógeno y el oxígeno se fusionaron para hacer agua.",
+      "back": "Hydrogen and oxygen fused to make water.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-069",
+      "front": "Mezclamos varios estilos europeos para lograr esta publicación.",
+      "back": "We melded several European styles to come up with this print.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-070",
+      "front": "Los científicos aumentaron las temperaturas para ver si los metales se mezclaban.",
+      "back": "Scientists raised the temperature to see if the metals would meld.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-071",
+      "front": "Sus voces se mezclaron en perfecta armonía cuando cantaron juntos.",
+      "back": "Their voices melded in perfect harmony when they sang together.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-072",
+      "front": "¡Si esas dos empresas se fusionan controlarán el mundo!",
+      "back": "If those two companies merge, they'll take over the world!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-073",
+      "front": "Las empresas se fusionaron en un acuerdo de millones de euros.",
+      "back": "The companies merged in a multi-million euro deal.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-074",
+      "front": "Fred Baxter liderará al equipo que maneje la fusión.",
+      "back": "Fred Baxter will be heading up the team handling the merger.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-075",
+      "front": "Hemos decidido cruzar al bulldog con el labrador.",
+      "back": "We've decided to cross the bulldog with the labrador.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-076",
+      "front": "Los caniches y los galgos nunca deberían ser cruzados. ¡No tiene sentido!",
+      "back": "Poodles and greyhounds shouldn't be crossed. It doesn't make sense!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-077",
+      "front": "Hay una moda hoy en día de cruzar razas que normalmente nunca se habrían cruzado.",
+      "back": "There's a trend nowadays to cross breeds that would never normally have bred.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-078",
+      "front": "Él es uno de esos políticos a los que les gusta mezclarse con la multitud.",
+      "back": "He's one of those politicians that likes mingling with the crowd.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-079",
+      "front": "¡Si quieres conocer a alguien tienes que salir y relacionarte!",
+      "back": "If you want to meet someone you have to get out there and mingle!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-080",
+      "front": "—¿Dónde narices has estado? —En ningún lado, ¡sólo relacionándome!",
+      "back": "-Where the hell have you been? -Nowhere, just mingling!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-081",
+      "front": "No podía creerme que él hubiera infringido la ley. ¡Estaba totalmente confundido!",
+      "back": "I couldn't believe he'd broken the law. I was absolutely baffled!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-082",
+      "front": "¡Estoy absolutamente confundido con la cara que tiene! Suele ser muy respetuoso.",
+      "back": "I'm absolutely baffled by his cheek! He's usually so respectful.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-083",
+      "front": "John simplemente se ha marchado del país. ¿Estás tan confundido como yo?",
+      "back": "John has just upped and left the country. Are you as baffled as I am?",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-084",
+      "front": "Me miró sumamente desconcertada cuando le dije que me marchaba del país.",
+      "back": "She looked utterly bewildered when I told her I was upping and leaving the country.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-085",
+      "front": "Al principio, estaba totalmente desconcertada, pero más tarde lo capté.",
+      "back": "At first, I was completely bewildered but later on, it sank in.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-086",
+      "front": "Fue tan descarado en la fiesta. Yo estaba desconcertado por su comportamiento.",
+      "back": "He was so cheeky at the party. I was quite bewildered by his behaviour.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-087",
+      "front": "Yo estaba desconcertada por su sugerencia (de él) de que no estábamos tomándonos las cosas en serio.",
+      "back": "I was puzzled by his suggestion that we weren't taking things seriously.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-088",
+      "front": "El director estaba desconcertado por la insinuación de que las cosas no estaban bajo control.",
+      "back": "The CEO was puzzled by the insinuation that things weren't under control.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-089",
+      "front": "Si no me hubieras dicho qué esperar, yo habría estado desconcertada.",
+      "back": "If you hadn't told me what to expect, I'd have been puzzled.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-090",
+      "front": "Ella estaba totalmente confundida cuando él rompió el compromiso de casarse.",
+      "back": "She was totally perplexed when he broke off the engagement.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-091",
+      "front": "Los accionistas sugirieron que no estábamos tomándolo en serio. ¡Estábamos desconcertados!",
+      "back": "The shareholders suggested we weren't taking this seriously. We were perplexed!",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-092",
+      "front": "Nunca le he visto comportarse con tan poco respeto. ¡Yo estaba desconcertado por la cara que tiene!",
+      "back": "I've never seen him behave so disrespectfully. I was perplexed by his cheek!",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-093",
+      "front": "Yo pensaba que podría resolver la respuesta, pero me confundí a la mitad.",
+      "back": "I thought I'd be able to work out the answer but I got muddled up halfway through.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-094",
+      "front": "Escucha, te confundirás aún más si lees las instrucciones.",
+      "back": "Listen, you'll only get more muddled up if you read the instructions.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-095",
+      "front": "Intenté leer las instrucciones, pero me confundí aún más.",
+      "back": "I tried reading the instructions but I just got even more muddled up.",
+      "sourcePage": 73
+    }
+  ]
+}

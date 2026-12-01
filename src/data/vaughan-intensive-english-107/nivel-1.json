@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-107",
+  "bookTitle": "Libro 107",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Por favor, mezcla los colores.",
+      "back": "Please, mix the colours.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Mezcla los ingredientes, por favor.",
+      "back": "Mix the ingredients, please.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "Ahora mezcla los ingredientes en un bol grande.",
+      "back": "Now, mix the ingredients in a big bowl.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Mezcla la harina y los huevos.",
+      "back": "Mix the flour and the eggs.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "Mezcla la pintura roja y la pintura azul.",
+      "back": "Mix the red paint and the blue paint.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "Cuando mezclas rojo y azul te sale púrpura.",
+      "back": "When you mix red and blue, you get purple.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Mezcla el agua con el jugo del limón.",
+      "back": "Mix the water with the lemon juice.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Mezcla los tomates con los garbanzos.",
+      "back": "Mix the tomatoes with the chickpeas.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "Cuando mezclas azul con amarillo te sale verde.",
+      "back": "When you mix blue with yellow, you get green.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Coge la pintura azul y mézclala con la pintura amarilla.",
+      "back": "Take the blue paint and mix it with the yellow paint.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Coge el huevo y mézclalo con la harina.",
+      "back": "Take the egg and mix it with the flour.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Coge el jugo del limón y mézclalo con el azúcar.",
+      "back": "Take the lemon juice and mix it with the sugar.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Mezcla todos los ingredientes juntos en un cubo.",
+      "back": "Mix all the ingredients together in a bucket.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "Mezcla todos los ingredientes juntos en un bol.",
+      "back": "Mix all the ingredients together in a bowl.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "Mezcla todos los ingredientes juntos en una olla grande.",
+      "back": "Mix all the ingredients together in a big pot.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "La decoración de la casa es una mezcla de estilos.",
+      "back": "The decor of the house is a mix of styles.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Un Cosmopolitan es una mezcla de vodka y Cointreau.",
+      "back": "A cosmopolitan is a mix of vodka and Cointreau.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Es una mezcla de garbanzos y tomates.",
+      "back": "It's a mix of chickpeas and tomatoes.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Es justo la mezcla correcta de vodka y Cointreau.",
+      "back": "It's just the right mix of vodka and Cointreau.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "La tarta es perfecta. Es justo la mezcla correcta entre dulce y salado.",
+      "back": "That cake is perfect. It's just the right mix of sweet and salty.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "Me encanta esta canción. Es justo la mezcla adecuada de piano y guitarra.",
+      "back": "I love this song. It's just the right mix of piano and guitar.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "La casa de Roger es un poco hortera. Es la mezcla errónea de estilos.",
+      "back": "Roger's house is tacky. It's the wrong mix of styles.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "No me gusta el pan de Mia. Es la mezcla errónea entre salado y dulce.",
+      "back": "I don't like Mia's bread. It's the wrong mix of salty and sweet.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "¡Ese café es asqueroso! Es la mezcla errónea de azúcar y leche.",
+      "back": "That coffee is disgusting! It's the wrong mix of sugar and milk.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "¡Ñam! Esa es una mezcla muy agradable de ingredientes.",
+      "back": "Yum! That's a very pleasing mix of ingredients.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "Me gusta la decoración del dormitorio. Es una agradable mezcla entre lo tradicional y lo moderno.",
+      "back": "I like the décor in the bedroom. It's a pleasing mix of traditional and modern.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "Sus canciones (de él) son una agradable mezcla de guitarra y piano.",
+      "back": "His songs are a pleasing mix of guitar and piano.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "El bronce es una mezcla de cobre y estaño.",
+      "back": "Bronze is a mixture of copper and tin.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "La decoración en la cocina es una agradable mezcla entre lo tradicional y lo moderno.",
+      "back": "The décor in the kitchen is a pleasing mixture of traditional and modern.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "Este plato es una mezcla de vegetales verdes.",
+      "back": "This dish is a mixture of green vegetables.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "Siempre me confundo entre Roger y George.",
+      "back": "I always mix up Roger and George.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "Siempre te confundes entre George y Roger.",
+      "back": "You always mix George and Roger up.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "Siempre me confundo entre las palabras \"history\" y \"story\".",
+      "back": "I always mix up the words \"history\" and \"story\".",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "Miguel siempre se confunde entre las palabras \"pregnant\" y \"embarrassed\".",
+      "back": "Miguel always mixes up the words \"pregnant\" and \"embarrassed\".",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "Miguel siempre se confunde entre Laura y Lana.",
+      "back": "Miguel always mixes up Laura and Lana.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "Miguel siempre confunde a Virginia y a Vermont.",
+      "back": "Miguel always mixes up Virginia and Vermont.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "Siempre me confundo entre Luke y Billy.",
+      "back": "I always mix Luke and Billy up.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "Siempre me confundo entre Jesus y Fergal.",
+      "back": "I always mix Jesus and Fergal up.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "¿Por qué siempre te confundes entre nosotros?",
+      "back": "Why do you always mix us up?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "Creo que estás confundido, Colin.",
+      "back": "I think you're mixed up, Colin.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "Creo que Shelley está confundida. No entiende.",
+      "back": "I think Shelley is mixed up. She doesn't understand.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Creo que estás confundido. Hoy es martes y no miércoles.",
+      "back": "I think you're mixed up. Today is Tuesday, not Wednesday.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "¿Qué? ¿Tu nombre no es Victor? ¡Estoy totalmente confundido!",
+      "back": "What? Your name isn't Victor? I'm totally mixed up!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Jerry cree que Las Vegas está en Europa. ¡Está totalmente confundido!",
+      "back": "Jerry thinks Vegas is in Europe. He's totally mixed up!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "Jenny, estás totalmente confundida. ¡Yakarta no está en Virginia!",
+      "back": "Jenny, you're totally mixed up. Jakarta isn't in Virginia!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "Me lío cuando leo a James Joyce.",
+      "back": "I get mixed up when I read James Joyce.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "¿Te lías cuando hablas francés?",
+      "back": "Do you get mixed up when you speak French?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "Me lío entre Virginia y Vermont.",
+      "back": "I get mixed up between Virginia and Vermont.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "¿Por qué siempre te confundes entre Heather y yo?",
+      "back": "Why do you always get me and Heather mixed up?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "Él siempre se confunde entre mi hermano y yo.",
+      "back": "He always gets me and my brother mixed up.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "La gente siempre se confunde entre mi hermana y yo.",
+      "back": "People always get me and my sister mixed up.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "¡Espera, espera! Habla más despacio, por favor. Me estoy liando.",
+      "back": "Wait, wait! Slow down, please. I'm getting mixed up.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "¿Puedes hablar más despacio? Nos estamos liando.",
+      "back": "Can you slow down? We're getting mixed up.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "Espera, todo el mundo se está liando. Habla más despacio, por favor.",
+      "back": "Wait, everyone's getting mixed up. Slow down, please.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "Si no hablas más despacio, me confundiré.",
+      "back": "If you don't slow down, I'll get mixed up.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Si ella no habla más despacio, nos confundiremos.",
+      "back": "If she doesn't slow down, we'll get mixed up.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "Ella se confundirá si el profesor no habla más despacio.",
+      "back": "She'll get mixed up, if the teacher doesn't slow down.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "¡Ay, no! ¡Esto es una confusión grave!",
+      "back": "Oh no! This is a serious mix-up!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "—Ella se confunde entre Frank y Fred. —¡Eso es una confusión grave!",
+      "back": "-She gets mixed up between Frank and Fred. -That's a serious mix-up!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "Él se confunde entre James Joyce y Oscar Wilde. Eso es una confusión grave.",
+      "back": "He gets mixed up between James Joyce and Oscar Wilde. That's a serious mix-up.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "¿Cuánta leche añado mientras lo mezclo?",
+      "back": "How much milk do I mix in?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "¿Cuánto vino se añade mientras lo mezclamos?",
+      "back": "How much wine do we mix in?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "¿Cuánta agua añado mientras mezclo?",
+      "back": "How much water do I mix in?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "¿Cuántas pasas agrego mientras lo mezclo?",
+      "back": "How many raisins do I mix in?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "¿Cuántos tomates troceados agrego mientras mezclo?",
+      "back": "How many chopped tomatoes do I mix in?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "¿Cuántos dientes de ajo agregamos mientras mezclamos?",
+      "back": "How many cloves of garlic do we mix in?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "¿Cuántos gramos de garbanzos necesitamos añadir?",
+      "back": "How many grams of chickpeas do we need to mix in?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "¿Cuántos gramos de azúcar necesito añadir?",
+      "back": "How many grams of sugar do I need to mix in?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "¿Cuántos gramos de chocolate necesito añadir?",
+      "back": "How many grams of chocolate do I need to mix in?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "¿Durante cuánto tiempo debo mezclar los huevos y la harina?",
+      "back": "How long do I have to mix the eggs and flour?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "¿Durante cuánto tiempo debemos mezclar los garbanzos y los tomates?",
+      "back": "How long do we have to mix the chickpeas and tomatoes?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "¿Durante cuánto tiempo tenemos que mezclar el chocolate y el azúcar?",
+      "back": "How long do we have to mix the chocolate and sugar?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "¿Durante cuánto tiempo debería (yo) mezclar los ingredientes?",
+      "back": "How long should I mix the ingredients for?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "¿Durante cuánto tiempo deberíamos mezclar el chocolate y el vino?",
+      "back": "How long should we mix the chocolate and wine for?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "¿Durante cuánto tiempo debería (yo) mezclar la mantequilla y la vainilla?",
+      "back": "How long should I mix the butter and vanilla for?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "Diles que mezclen la pintura naranja con la pintura azul.",
+      "back": "Tell them to mix the orange paint with the blue paint.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Diles que disminuyan la velocidad. ¡Estoy totalmente confundida!",
+      "back": "Tell them to slow down. I'm totally mixed up!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Diles que mezclen los ingredientes en un bote grande.",
+      "back": "Tell them to mix the ingredients in a big pot.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "Dile a ella que mezcle la vainilla y la mantequilla durante tres minutos.",
+      "back": "Tell her to mix the vanilla and the butter for three minutes.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "Dile a ella que lo explique de nuevo. ¡Me estoy liando!",
+      "back": "Tell her to explain it again. I'm getting mixed up!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "Dile a ella que mezcle 50 gramos de harina con 100 gramos de leche.",
+      "back": "Tell her to mix 50 grams of flour with 100 grams of milk.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "Él dice que mezclen las galletas y los frutos secos.",
+      "back": "He says to mix the biscuits and the nuts together.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Ella dice que mezcles todo antes de que empieces.",
+      "back": "She says to mix everything before you start.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "Mamá dice que mezcles el chocolate y la mantequilla.",
+      "back": "Mom says to mix the chocolate and the butter together.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "Ellos dicen que deberíamos mezclar la cáscara de naranja y la cáscara de limón.",
+      "back": "They say we should mix the orange peel and lemon peel.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "Ellos dicen que deberíamos hacer una mezcla de cáscara de limón y cáscara de naranja.",
+      "back": "They say we should make a mixture of lemon peel and orange peel.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "Ellos dicen que deberíamos hacer una mezcla de huevos y leche.",
+      "back": "They say we should make a mixture of eggs and milk.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Diles que no se confundan. Esto es importante.",
+      "back": "Tell them not to get mixed up. This is important.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "Dile a ella que no confunda a Juan y a Jesús. ¡No les gusta!",
+      "back": "Tell her not to get Juan and Jesus mixed up. They don't like it!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Ella dice que no confundan las palabras \"pregnant\" y \"embarrassed\".",
+      "back": "She says not to get the words \"pregnant\" and \"embarrassed\" mixed up.",
+      "sourcePage": 17
+    }
+  ]
+}

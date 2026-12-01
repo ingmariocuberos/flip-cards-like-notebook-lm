@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-107",
+  "bookTitle": "Libro 107",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "El cocinero mezcló 100 gramos de aceitunas con 200 gramos de jamón.",
+      "back": "The cook mixed 100 grams of olives with 200 grams of ham.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "El chef mezcló medio litro de vino tinto con medio litro de puré de tomate.",
+      "back": "The chef mixed half a litre of red wine with half a litre of tomato puree.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "El cocinero mezcló los ingredientes en una olla y la puso en el fuego.",
+      "back": "The cook mixed the ingredients in a pot and put it on the cooker.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "Mezclamos dos partes de pintura azul con una parte de pintura amarilla.",
+      "back": "We mixed two parts blue paint with one part yellow paint.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "Mezclaron tres partes de aceite de oliva con una parte de aceite de chili y lo metieron en el horno.",
+      "back": "They mixed three parts olive oil with one part chili oil and put it in the oven.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "Lo vi hacerlo. Mezcló tres partes de mayonesa con una parte de jugo de limón.",
+      "back": "I saw him do it. He mixed three parts mayonnaise with one part lemon juice.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "Oye, Steve. Mezclaste buenas pistas anoche.",
+      "back": "Hey, Steve. You mixed some nice tracks last night.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "Mezcló dos pistas inusuales.",
+      "back": "He mixed two unusual tracks together.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "El DJ mezcló una pista de Mont con una de The Vugles.",
+      "back": "The DJ mixed a track by Mont with a track by The Vugles.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "¿Qué dos elementos químicos mezclaste?",
+      "back": "Which two chemicals did you mix together?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "Mezclamos lejía y amoniaco. Hubo una pequeña explosión.",
+      "back": "We mixed bleach and ammonia together. There was a small explosion.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "Mezclaron sodio y cloro para hacer sal.",
+      "back": "They mixed sodium and chlorine together to make salt.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "Mezclamos la mayonesa y el zumo de limón; quedaron bien juntos.",
+      "back": "We mixed the mayonnaise and the lemon juice; they went well together.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Mezclamos tres partes de aceite de oliva y una parte de vino blanco; quedaron bien juntas.",
+      "back": "We mixed three parts olive oil and one part white wine; they went well together.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "El DJ mezcló la pista de The Abon con la pista de Frit; quedaron bien juntas.",
+      "back": "The DJ mixed The Abon track with the Frit track; they went well together.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Había una mezcla rara de influencias en su música (de él).",
+      "back": "There was a really weird mixture of influences in his music.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "Había una mezcla rara de gente en la fiesta.",
+      "back": "There was a weird mixture of people at the party.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "Había una mezcla rara de ideas en la reunión.",
+      "back": "There was a weird mixture of ideas at the meeting.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "Creía que había una mezcla rara de gente en la fiesta.",
+      "back": "I thought there was a funny mix of people at the party.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "Hay una mezcla de platos tradicionales y modernos en la carta.",
+      "back": "There's a mix of traditional and modern dishes on the menu.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "Sevilla es una mezcla interesante de arquitectura tradicional y moderna.",
+      "back": "Seville is an interesting mix of traditional and modern architecture.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "¿Cuál es tu mezcla favorita de café?",
+      "back": "What's your favourite coffee blend?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "No me gusta la mezcla que me diste la semana pasada. ¿Puedo probar otra?",
+      "back": "I didn't like the blend you gave me last week. Can I try another one?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "Por el momento, estoy probando una nueva mezcla de café. ¡Es deliciosa!",
+      "back": "I'm trying a new blend of coffee at the moment. It's delicious.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Tengo un vestido nuevo para la boda. Es una mezcla de seda y lana.",
+      "back": "I've got a new dress for the wedding. It's a silk wool blend.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "Hoy en día todo el mundo lleva corbatas de seda.",
+      "back": "Everyone is wearing silk blend ties nowadays.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "¿Es ésa una mezcla de lana y cachemira? Es preciosa.",
+      "back": "Is that a wool cashmere blend? It's beautiful.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "El café con crema es la combinación perfecta.",
+      "back": "Coffee with cream is just the perfect combination.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Había una mezcla perfecta de texturas y sabores en el plato principal.",
+      "back": "There was a perfect combination of textures and flavours in the main course.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Había una combinación rara de sabores en esa tarta.",
+      "back": "There was a funny combination of flavours in that cake.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "Ahora remueve la mezcla con una cuchara grande de madera.",
+      "back": "Now, stir the mixture with a large, wooden spoon.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "Después, remueve el líquido hasta que el azúcar desaparezca.",
+      "back": "Next, stir the liquid until the sugar disappears.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "Remueve la sopa mientras hierve.",
+      "back": "Stir the soup as it boils.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "Cuando empiece a hervir, incorpora los demás ingredientes.",
+      "back": "When it starts to boil, stir in the rest of the ingredients.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "Incorpora un puñado de clavos y comino.",
+      "back": "Stir in a handful of cloves and a pinch of cumin.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "Para terminar, incorpora el resto del azúcar.",
+      "back": "Finally, stir in the rest of the sugar.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "Bate los huevos con un tenedor.",
+      "back": "Beat the eggs with a fork.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "Bate la mezcla hasta que se ponga espesa.",
+      "back": "Beat the mixture until it becomes thick.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "Después bate la mezcla de huevos y leche con un tenedor hasta que se ponga espesa.",
+      "back": "Next, beat the mixture of eggs and milk with a fork until it becomes thick.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "Vierte la nata en un cuenco y bátela.",
+      "back": "Pour the cream into a bowl and whip it.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "Bate la nata hasta que esté ligera y mullida.",
+      "back": "Whip the cream until it's light and fluffy.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "Bate la nata por lo menos cinco minutos. Tiene que estar mullida para la guarnición.",
+      "back": "Whip the cream for at least five minutes. It needs to be fluffy for the topping.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "Bate los huevos y las cebolletas picadas durante unos minutos.",
+      "back": "Whisk the eggs and chopped chives for a few minutes.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "Si no tienes batidora puedes usar un tenedor y batir los huevos.",
+      "back": "If you don't have a whisk you can use a fork and beat the eggs.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "Para terminar, bate la mezcla de nata y mantequilla para hacer una pasta.",
+      "back": "Finally, whisk the mixture of cream and butter to make a paste.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "Laura confundió la Guerra Civil Americana y la Guerra de la Independencia.",
+      "back": "Laura mixed up the American Civil War and the War of Independence.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "Ella confundió a Velázquez con Goya y suspendió el examen.",
+      "back": "She mixed up Velázquez and Goya and she failed the exam.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "Jimmy confundió la palabra para decir 'caballo' con la de 'pelo' y suspendió su examen de español.",
+      "back": "Jimmy mixed up the word for \"horse\" and \"hair\" and he failed his Spanish exam.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "¿Por qué siempre confundes a Ron y a Don?",
+      "back": "Why do you always mix Ron and Don up?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "No sé por qué, pero la gente siempre nos confunde a mi prima y a mí.",
+      "back": "I don't know why but people always mix me and my cousin up.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "Confundieron nuevamente a Clara y a Lara.",
+      "back": "They mixed Clara and Lara up again.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "¡Oh! Así que tú eres Clara y tú eres Lara. ¡Estaba totalmente confundido!",
+      "back": "Oh! So you're Clara and you're Lara. I was totally mixed up!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "Graham parecía muy confundido. ¿Está bien?",
+      "back": "Graham seemed very mixed up. Is he alright?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Pensé que Ron era el jefe y Don el asistente. ¡Estaba totalmente confundida!",
+      "back": "I thought that Ron was the boss and Don was the assistant. I was totally mixed up!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "Suelo confundirme cuando se trata de física.",
+      "back": "I usually get mixed up when it comes to physics.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "George se confundió; siempre se confunde cuando se trata de nombres de personas.",
+      "back": "George got mixed up; he always gets mixed up when it comes to people's names.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "Greg siempre se confunde cuando se trata de geografía.",
+      "back": "Greg always gets mixed up when it comes to geography.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "¿Por qué siempre confundes a Ron y a Paul? Son personas muy diferentes.",
+      "back": "Why do you always get Ron and Paul mixed up? They're very different people.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "El jefe nos confundió a ti y a mí nuevamente. Debería intentar no hacer eso.",
+      "back": "The boss got me and you mixed up again. He should try not to do that.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "Deberías intentar no confundir a Helen y a Heather. Son personas bastante diferentes.",
+      "back": "You should try not to get Helen and Heather mixed up. They're quite different people.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "Tengo sentimientos encontrados acerca de todo el asunto.",
+      "back": "I have mixed feelings about the whole thing.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "Ella no quiere que él se vaya, pero no quiere que se quede. Tiene sentimientos encontrados.",
+      "back": "She doesn't want him to go but she doesn't want him to stay. She has mixed feelings.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "Tengo sentimientos encontrados sobre mudarme a Luxemburgo. ¡Todo el asunto es aterrador y emocionante!",
+      "back": "I've got mixed feelings about moving to Luxembourg. The whole thing is scary and exciting!",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "No sé si quiere que me quede o si quiere que me vaya. Me ha estado transmitiendo mensajes contradictorios.",
+      "back": "I don't know if she wants me to stay or go. She's been sending me mixed messages.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "Me han estado transmitiendo mensajes contradictorios. No sé qué quieren que haga.",
+      "back": "They've been sending me mixed messages. I don't know what they want me to do.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "—Creo que le interesas a Derek. —No sé yo, me ha estado transmitiendo mensajes muy contradictorios.",
+      "back": "-I think Derek's interested in you. -I don't know, he's been sending me very mixed messages.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "Ha habido reacciones variadas ante el reciente anuncio del gobierno.",
+      "back": "There's been a mixed reaction to the government's latest announcement.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "Ha habido reacciones variadas respecto a mi idea. Ya veremos.",
+      "back": "There's been a mixed reaction to my idea. We'll see.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "Hice el anuncio ayer. Ha dado lugar a reacciones variadas respecto al mismo.",
+      "back": "I made the announcement yesterday. There's been a mixed reaction to it.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "Me alegro de haber asistido a una escuela mixta.",
+      "back": "I'm so glad I went to a mixed school.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "Mi hermana asistió a una escuela de chicas, pero yo asistí a una escuela mixta.",
+      "back": "My sister went to an all girl's school but I went to a mixed school.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "¿Asististe a una escuela de chicos o era una escuela mixta?",
+      "back": "Did you go to an all boy's school or a mixed school?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "La última grabación del grupo es un surtido de pop, rock y funk.",
+      "back": "The band's latest release is a mixed bag of pop, rock and funk.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "El anuncio del gobierno era un surtido de buenas y malas noticias.",
+      "back": "The government's announcement was a mixed bag of good news and bad news.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "—¿Te gusta el trabajo nuevo? —No lo sé. Es un surtido de ventajas y desventajas.",
+      "back": "-Do you like your new job? -I don't know. It's a mixed bag of advantages and disadvantages.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "Si quieres conocer a alguien, tienes que mezclarte con gente nueva.",
+      "back": "If you want to meet someone, you have to mix with new people.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "No has conocido a nadie todavía porque no te mezclas con la suficiente gente soltera.",
+      "back": "You haven't met anyone yet because you don't mix with enough single people.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "No vas a conocer a nadie si no vas con más mujeres solteras.",
+      "back": "You won't meet anyone unless you mix with more single women.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "A Stan le gusta mezclarse con gente de todas las edades.",
+      "back": "Stan likes to mix with people of all ages.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "Helena va con gente de todo tipo.",
+      "back": "Helena mixes with people of all backgrounds.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "¿Vas con gente de todo tipo de nacionalidades?",
+      "back": "Do you mix with people of all nationalities?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Hay una buena mezcla de gente trabajando en esa empresa: gente joven y gente más mayor.",
+      "back": "There's a good mix working in that company: young people and older people.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "Había una mezcla muy diversa en tu cumpleaños: gente de todo el mundo.",
+      "back": "There was a really diverse mix at your birthday party: people from all over the world.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "Había una mezcla interesante en el evento: hombres y mujeres de todas las edades.",
+      "back": "There was an interesting mix at the event: men and women of all ages.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Estoy muy preocupado porque Freddy se haya relacionado con mala gente.",
+      "back": "I'm really worried that Freddy's got mixed up with the wrong crowd.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Ben ha estado comportándose raro estos días. ¿Crees que se ha juntado con mala gente?",
+      "back": "Ben's been acting strangely lately. Do you think he's got mixed up with the wrong crowd?",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "Sospecho que Silvia se ha relacionado con mala gente en el colegio.",
+      "back": "I suspect that Sylvia's got mixed up with the wrong crowd at school.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Siempre me ha gustado ir con gente de todas las edades.",
+      "back": "I've always enjoyed mixing with people of all ages.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Qué mezcla más diversa; aquí hay gente de todo el mundo.",
+      "back": "What a diverse mix; there are people from all over the world here.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "¿Te estás juntando con gente mala? ¡Tienes que decírmelo si es que sí!",
+      "back": "Are you mixed up with the wrong crowd? You have to tell me if you are!",
+      "sourcePage": 45
+    }
+  ]
+}
