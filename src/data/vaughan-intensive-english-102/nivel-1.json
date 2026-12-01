@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-102",
+  "bookTitle": "Libro 102",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "¿Cuánto cuesta construir una casa en el campo?",
+      "back": "How much does it cost to build a house in the country?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "¿Cuánto cuesta construir una caseta de jardín?",
+      "back": "How much does it cost to build a shed?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "No cuesta mucho construir una caseta de jardín.",
+      "back": "It doesn't cost a lot to build a shed.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Él construye casas para ganarse la vida.",
+      "back": "He builds houses for a living.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "¿Construyen casas para ganarse la vida?",
+      "back": "Do they build houses for a living?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "No construyo casas para ganarme la vida.",
+      "back": "I don't build houses for a living.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Mi empresa construye docenas de casas al año.",
+      "back": "My company builds dozens of houses each year.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Nuestra empresa construye docenas de casas al año.",
+      "back": "Our company builds dozens of houses each year.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "-¿Cuántas casas construyes al año? -Construimos docenas de casas al año.",
+      "back": "-How many houses do you build each year? -We build dozens of houses each year.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "¿Se tarda mucho en construir una casa?",
+      "back": "Does it take long to build a house?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "¿Se tarda mucho en construir un garaje?",
+      "back": "Does it take long to build a garage?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "¿Se tarda mucho en construir una caseta de jardín?",
+      "back": "Does it take long to build a shed?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "No se tarda mucho en construir una caseta de jardín.",
+      "back": "It doesn't take long to build a shed.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "No se tarda mucho en construir un garaje.",
+      "back": "It doesn't take long to build a garage.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "No se tarda mucho en construir una casa pequeña.",
+      "back": "It doesn't take long to build a small house.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "Ése es un edificio muy alto.",
+      "back": "That's a very tall building.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "¡Qué edificio más alto!",
+      "back": "What a tall building!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Es un edificio realmente muy alto.",
+      "back": "It's a really tall building.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Ese edificio es muy viejo.",
+      "back": "That building's very old.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "Éste es un edificio muy viejo.",
+      "back": "This is a very old building.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "¡Qué edificio más viejo!",
+      "back": "What an old building!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "¡Qué edificio más feo!",
+      "back": "What an ugly building!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "¡Qué edificios más feos!",
+      "back": "What ugly buildings!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "Es un edificio muy feo.",
+      "back": "It's a very ugly building.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Ésos son edificios muy bonitos.",
+      "back": "Those are very beautiful buildings.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "¡Qué edificio más bonito!",
+      "back": "What a beautiful building!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "Esos edificios son muy bonitos.",
+      "back": "Those buildings are very beautiful.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "Esos rascacielos son muy altos.",
+      "back": "Those skyscrapers are very tall.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "¡Qué rascacielos más feos!",
+      "back": "What ugly skyscrapers!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "Ésos son rascacielos muy viejos.",
+      "back": "Those are very old skyscrapers.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "Están construyendo una catedral en el norte de la ciudad.",
+      "back": "They're building a cathedral in the north of the city.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "¿Están construyendo un centro comercial en el norte de la ciudad?",
+      "back": "Are they building a shopping centre in the north of the city?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "Están construyendo una catedral al norte de la ciudad.",
+      "back": "They're building a cathedral north of the city.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "Están construyendo un centro comercial en el sur de la ciudad.",
+      "back": "They're building a shopping centre in the south of the city.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "¿Están construyendo una catedral en el sur de la ciudad?",
+      "back": "Are they building a cathedral in the south of the city?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "Están construyendo un centro comercial al sur de la ciudad.",
+      "back": "They're building a shopping centre south of the city.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "¿Están construyendo un estadio al este de la ciudad?",
+      "back": "Are they building a stadium east of the city?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "No, no están construyendo un estadio al este de la ciudad; están construyendo uno al norte de la ciudad.",
+      "back": "No, they aren't building a stadium east of the city; they're building one north of the city.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "Ellos están construyendo un estadio en el este de la ciudad.",
+      "back": "They're building a stadium in the east of the city.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "Están construyendo un hospital al oeste de la ciudad.",
+      "back": "They're building a hospital west of the city.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "¿Están construyendo un templo en el oeste de la ciudad?",
+      "back": "Are they building a temple in the west of the city?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "No, no están construyendo un templo al oeste de la ciudad; están construyendo uno al este de la ciudad.",
+      "back": "No, they aren't building a temple in the west of the city; they're building one east of the city.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "Están construyendo un nuevo hospital en el centro de la ciudad.",
+      "back": "They're building a new hospital in the city centre.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Estamos construyendo un templo en el centro de la ciudad.",
+      "back": "We're building a temple in the centre of the city.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "¿Están construyendo un templo en el centro de la ciudad?",
+      "back": "Are they building a temple in the city centre?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "No quieren construir un hospital al noreste de la ciudad.",
+      "back": "They don't want to build the hospital northeast of the city.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "¿Quieren construir un hospital en el noreste de la ciudad?",
+      "back": "Do they want to build a hospital in the northeast of the city?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "Sí, quieren construir un hospital en el noreste de la ciudad.",
+      "back": "Yes; they want to build a hospital in the northeast of the city.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "Quieren construir una catedral al sureste de la ciudad.",
+      "back": "They want to build a cathedral southeast of the city.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "Queremos construir una catedral en el sureste de la ciudad.",
+      "back": "We want to build a cathedral in the southeast of the city.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "¿Quieres construir una catedral al sureste de la ciudad o en el sureste de la ciudad?",
+      "back": "Do you want to build a cathedral southeast of the city or in the southeast of the city?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "¿Quieren construir un templo en el noroeste de la ciudad?",
+      "back": "Do they want to build a temple in the northwest of the city?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "Quieren construir un templo al noroeste de la ciudad.",
+      "back": "They want to build a temple northwest of the city.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "Quieren construir otro templo al noroeste de la ciudad.",
+      "back": "They want to build another temple northwest of the city.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "Queremos construir un estadio al suroeste de la ciudad.",
+      "back": "We want to build a stadium southwest of the city.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Quieren construir un estadio en el suroeste de la ciudad.",
+      "back": "They want to build a stadium in the southwest of the city.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "No queremos construir un estadio en el suroeste de la ciudad; queremos construir uno al suroeste de la ciudad.",
+      "back": "We don't want to build a stadium in the southwest of the city; we want to build one southwest of the city.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "¿Quieren construir un centro comercial al norte de la ciudad o en el suroeste de la ciudad?",
+      "back": "Do they want to build a shopping centre north of the city or in the southwest of the city?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "No quieren construir un templo al sur de la ciudad; quieren construir uno en el oeste de la ciudad.",
+      "back": "They don't want to build a temple south of the city; they want to build one in the west of the city.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "Están construyendo una catedral al este de la ciudad, pero quieren construirla en el centro de la ciudad.",
+      "back": "They're building a cathedral east of the city, but they want to build it in the city centre.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Trabajo en un edificio de oficinas en el oeste de la ciudad.",
+      "back": "I work in an office building in the west of the city.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "Su edificio de oficinas está en el centro de la ciudad.",
+      "back": "Their office building is in the city centre.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Trabajo en un edificio de oficinas al sureste de la ciudad.",
+      "back": "I work in an office building southeast of the city.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "El edificio del Parlamento está en el centro de la ciudad.",
+      "back": "The parliament building is in the city centre.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "Nuestro edificio del Parlamento es bonito.",
+      "back": "Our parliament building is beautiful.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "Su edificio del Parlamento (de ellos) es feo.",
+      "back": "Their parliament building is ugly.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "No fumar en el edificio de la terminal.",
+      "back": "No smoking in the terminal building.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "¿Cómo llego al edificio de la terminal?",
+      "back": "How do I get to the terminal building?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "Puedes coger un autobús al centro de la ciudad desde fuera del edificio de la terminal.",
+      "back": "You can catch a bus to the city centre from outside the terminal building.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "¡Qué edificio de viviendas más feo!",
+      "back": "What an ugly apartment building!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Ésos son edificios de viviendas muy viejos.",
+      "back": "Those are very old apartment buildings.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "Vivo en un edificio de viviendas bonito.",
+      "back": "I live in a beautiful apartment building.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Hay un nuevo complejo de apartamentos en mi calle.",
+      "back": "There's a new apartment complex on my street.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "Hay muchos complejos de apartamentos en el centro de la ciudad.",
+      "back": "There are a lot of apartment complexes in the city centre.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "No hay muchos complejos de apartamentos a las afueras.",
+      "back": "There aren't many apartment complexes in the suburbs.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "Están planeando construir un complejo de apartamentos.",
+      "back": "They're planning to build an apartment complex.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "¿Dónde están planeando construir un complejo de apartamentos?",
+      "back": "Where are they planning to build an apartment complex?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Están planeando construir un complejo de apartamentos al este de la ciudad.",
+      "back": "They're planning to build an apartment complex east of the city.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "Van a construir una catedral.",
+      "back": "They're going to build a cathedral.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "Vamos a construir una catedral en el centro de la ciudad.",
+      "back": "We're going to build a cathedral in the city centre.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "No van a construir una catedral en el norte de la ciudad.",
+      "back": "They aren't going to build the cathedral in the north of the city.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "Probablemente construirán una nueva terminal de aeropuerto.",
+      "back": "They're probably going to build a new airport terminal.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Probablemente construiremos la terminal el próximo año.",
+      "back": "We're probably going to build the terminal next year.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "Finalmente es probable que no construyamos la terminal.",
+      "back": "We're probably not going to build the terminal in the end.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "Esperamos poder construir una fila de casas en esta calle.",
+      "back": "We're hoping to build a row of houses on this street.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "Esperan poder construir algunos apartamentos en el sur de la ciudad.",
+      "back": "They're hoping to build some apartments in the south of the city.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "Ella está esperando tener la posibilidad de construir una iglesia en la isla.",
+      "back": "She's hoping to get the chance to build a church on the island.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Estamos pensando en construir un hotel en el paseo marítimo.",
+      "back": "We're thinking about building a hotel on the seafront.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "Estamos pensando en construir un nuevo colegio al norte de la aldea.",
+      "back": "We're thinking about building a new school north of the village.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "¿Están pensando en construir un nuevo hotel en el paseo marítimo?",
+      "back": "Are they thinking about building a new hotel on the seafront?",
+      "sourcePage": 17
+    }
+  ]
+}

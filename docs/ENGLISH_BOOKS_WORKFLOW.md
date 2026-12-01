@@ -246,3 +246,6 @@ El libro 100 cierra la colección. Tiene 82 páginas PDF individuales; se recono
 
 
 El libro 101 abre la tanda 101–110 (ZIP `drive-download-20261201T182249Z-1-001.zip` en `~/Downloads`, 10 PDFs, todos con extensión en MAYÚSCULAS y de páginas individuales). Tiene 82 páginas; se reconocieron directamente en `sources/english/Libro 101.ocr.txt`, sin dividirlas. Verbo estrella: "to fight". Focus Points en el layout habitual: PDF 2–7 y 12–17 (básico), 30–35 y 40–45 (intermedio), 58–63 y 68–73 (avanzado). 90 tarjetas por nivel. Correcciones: el OCR traía «fought again the regime» en la p43 (debía ser «against») y varias transcripciones fonéticas restituidas (`/fóottt/`→fought, `/fáittt/`→fight). OJO al relanzar el OCR por lotes en bash: `"Libro $n__pngs"` se interpreta como la variable `n__pngs` (vacía) y el script falla con «No PNG pages found»; hay que escribir `"Libro ${n}__pngs"`.
+
+
+El libro 102 tiene 83 páginas individuales; `sources/english/Libro 102.ocr.txt`, sin dividir. Verbo estrella: "to build". Focus Points en el layout habitual (2–7/12–17, 30–35/40–45, 58–63/68–73). 90 tarjetas por nivel. Correcciones de OCR: «catedral»→cathedral (p6 y p13) y «They'll never built trust»→build (p69); transcripciones fonéticas restituidas (`/bilddd/`→build, `/bilttt/`→built, `/caziidral/`→cathedral, `/ssstéidiammm/`→stadium).

@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-102",
+  "bookTitle": "Libro 102",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "En nuestros talleres, hacemos actividades que ayudan a los niños a forjar su carácter y la confianza en sí mismos.",
+      "back": "In our workshop, we do activities that help kids build character and self-confidence.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-002",
+      "front": "Mientras que resolvemos problemas juntos, a la vez, también forjamos el carácter.",
+      "back": "As we solve problems together, we also build character in the process.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-003",
+      "front": "Nuestro reto es conseguir que los niños desfavorecidos forjen el carácter y la confianza en sí mismos.",
+      "back": "Our challenge is to get the underprivileged kids to build character and self-esteem.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-004",
+      "front": "Ésta ha sido una experiencia que fortalece la personalidad.",
+      "back": "This has been a very character-building experience.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-005",
+      "front": "Yo siempre he creído que los deportes son muy buenos para fortalecer la personalidad.",
+      "back": "I've always believed that sports are great for character-building.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-006",
+      "front": "En nuestros talleres ofrecemos una gran variedad de actividades con el objetivo de ayudar a fortalecer la personalidad.",
+      "back": "At our workshop, we offer a wide range of activities in order to aid character building.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-007",
+      "front": "Él tiene que esforzarse en forjar su confianza en sí mismo.",
+      "back": "He has to work on building more self-confidence.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-008",
+      "front": "Cuando hayas forjado la confianza en ti mismo, la gente notará un cambio en ti.",
+      "back": "When you've built confidence, other people will notice a change in you.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-009",
+      "front": "Si él hubiese forjado más confianza cuando era joven, hoy en día sería mucho más extrovertido.",
+      "back": "If he'd built more confidence when he was younger, now he'd be far more outgoing.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-010",
+      "front": "El objetivo de las reuniones es tender puentes entre los empleados y la dirección.",
+      "back": "The idea of the meetings is to build bridges between staff and management.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-011",
+      "front": "Es la hora para derribar las paredes y tender puentes.",
+      "back": "It's time for us to start knocking down walls and building bridges with each other.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-012",
+      "front": "Están construyendo una serie de puentes para abrir un camino más rápido y más fácil a las islas.",
+      "back": "They're building a series of bridges in order to create faster, easier access to the islands.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-013",
+      "front": "Intenta fomentar el entendimiento con el entrevistado; de este modo es más probable que obedezca.",
+      "back": "Try to build a rapport with the interviewee; that way he's far more likely to comply.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-014",
+      "front": "Debes fomentar un entendimiento con tus empleados si quieres que obedezcan.",
+      "back": "You must build a rapport with your staff if you want them to comply.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-015",
+      "front": "La mejor manera de fomentar el entendimiento con ellos es que se sientan relajados cuando os encontréis.",
+      "back": "The best way to build a rapport with them is to put them at ease when you meet them.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-016",
+      "front": "Han construido un muro alrededor del castillo para impedir la entrada de intrusos.",
+      "back": "They've built a wall around the castle to keep intruders out.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-017",
+      "front": "Se construyó un muro alrededor del pueblo hace siglos.",
+      "back": "A wall was built around the town centuries ago.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-018",
+      "front": "Después de que se construyera el muro alrededor de la prisión pusieron alambre de púas encima.",
+      "back": "After the wall was built around the prison, they put barbed wire on the top.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-019",
+      "front": "Nuestro progreso en este proyecto ha sido asombroso, pero aun así podemos mejorarlo.",
+      "back": "Our progress on this project has been amazing, but we can still build on it.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-020",
+      "front": "Su trabajo está hecho, así que nos toca a nosotros ampliar el progreso que han hecho hasta ahora.",
+      "back": "Their work is done so it's up to us to build on the progress they've made so far.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-021",
+      "front": "Espero que sepas que hace falta un permiso para construir en esta parcela.",
+      "back": "I hope you know that you need a permit to build on this land.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-022",
+      "front": "Nuestra responsabilidad es encontrar una manera de que los alumnos dotados desarrollen su talento.",
+      "back": "Our job is to find a way to get gifted pupils to build upon their strengths.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-023",
+      "front": "El problema es que a la gente dotada no le damos la oportunidad de desarrollar su talento.",
+      "back": "The problem is that gifted pupils aren't given the chance to build upon their strengths.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-024",
+      "front": "Ampliar las fortalezas de uno requiere tiempo y dedicación. ¿Estás listo para ese reto?",
+      "back": "Building upon strengths takes time and dedication. Are you ready for that challenge?",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-025",
+      "front": "No haces más que darme falsas esperanzas y luego me desilusionas.",
+      "back": "All you do is build me up then let me down.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-026",
+      "front": "Él ha estado intentando fortalecer su confianza (de ella) durante años, pero no lo hace de la manera correcta.",
+      "back": "He's been trying to build up her confidence for years but he's going about it the wrong way.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-027",
+      "front": "Si no quitas el polvo de este sitio a menudo, se acumulará muy rápido.",
+      "back": "If you don't dust the place regularly, the dust will build up really quickly.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-028",
+      "front": "Ojalá no le hubieses dado falsas esperanzas.",
+      "back": "I really wish you hadn't built his hopes up.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-029",
+      "front": "Estos pesticidas son inútiles ahora que las malas hierbas están acumulando resistencia a ellos.",
+      "back": "These pesticides are useless now that the weeds are building up resistance to them!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-030",
+      "front": "No te pases en el gimnasio. No aumentarás tu resistencia si estás fuera de juego.",
+      "back": "Don't overdo it at the gym. You won't build up any stamina if you're out of action.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-031",
+      "front": "Aparentemente, él construyó este palacio con sus propias manos.",
+      "back": "Apparently, he built this palace with his own bare hands.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-032",
+      "front": "No tenían grúas en aquellos días. Construyeron todo con sus propias manos.",
+      "back": "They never had cranes in those days. They built everything with their own bare hands.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-033",
+      "front": "¿Cómo diablos podrían haber construido este castillo con sus propias manos?",
+      "back": "How on earth could they have built this castle with their own bare hands?",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-034",
+      "front": "Estamos confinados sólo por las paredes que construimos a nuestro alrededor.",
+      "back": "We are confined only by the walls that we build around ourselves.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-035",
+      "front": "Ojalá construyéramos puentes en vez de paredes.",
+      "back": "If only people built bridges instead of walls.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-036",
+      "front": "¿Cómo puedes conocer realmente a la gente si construyes paredes entre tú y el resto del mundo?",
+      "back": "How can you get close to people when you build this wall up between yourself and the rest of the world?",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-037",
+      "front": "Estamos progresando mucho, pero Roma no se hizo en un día.",
+      "back": "We're making a lot of progress but Rome wasn't built in a day.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-038",
+      "front": "Tienes que ser más paciente. Estamos progresando, pero Roma no se hizo en un día.",
+      "back": "You have to be more patient. We're progressing but Rome wasn't built in a day.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-039",
+      "front": "Intenté explicarle que Roma no se hizo en un día, ¡pero ella lo quiere todo!",
+      "back": "I tried to explain to her that Rome wasn't built in a day but she wants everything now!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-040",
+      "front": "Si sueñas con triunfar, pero no haces nada, estás construyendo castillos en el aire.",
+      "back": "If you dream of making it big but you don't do anything, you're building castles in the sky.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-041",
+      "front": "No construyas castillos en el aire; sal y persigue tus sueños.",
+      "back": "Don't build castles in the sky, go out there and pursue your dreams.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-042",
+      "front": "Él está construyendo castillos en el aire; nunca intenta perseguir sus sueños.",
+      "back": "He's building castles in the sky; he never tries to pursue his dreams.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-043",
+      "front": "Estamos haciendo todo lo posible para poner a todo el mundo al día, pero Roma no se hizo en un día.",
+      "back": "We're doing our best to get everyone up to speed but Rome wasn't built in a day.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-044",
+      "front": "Es un soñador, pero no un creador. Construye castillos en el aire.",
+      "back": "He's a dreamer but he's not a doer. He just builds castles in the sky.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-045",
+      "front": "Dice que construye un muro alrededor de ella misma sin darse cuenta.",
+      "back": "She says that she builds walls around her now without even realising.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-046",
+      "front": "¿Cómo narices consiguió montar un negocio sin financiación en absoluto?",
+      "back": "How on earth did he manage to build a business without any funding whatsoever?",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-047",
+      "front": "Ella es la prueba fehaciente de que cualquiera puede montar un negocio sin importar cuáles sean sus limitaciones.",
+      "back": "She's living proof that anyone can build a business no matter what their constraints are.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-048",
+      "front": "¡Él montó un negocio de informática de miles de millones de dólares en su sótano!",
+      "back": "He built a billion-dollar IT business in his basement!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-049",
+      "front": "No puedes subestimar la importancia de construir un poderoso nombre de marca.",
+      "back": "You cannot underestimate the importance of building a strong brand name.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-050",
+      "front": "Cuando hayas creado un fuerte nombre de marca, tu negocio florecerá.",
+      "back": "When you've built a strong brand name, your business will flourish.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-051",
+      "front": "Es difícil crear un fuerte nombre de marca, pero cuando lo haces es un gran beneficio para tu negocio.",
+      "back": "It's difficult to build a strong brand name, but when you do, it's such a benefit to your business.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-052",
+      "front": "No pueden lidiar con todos los problemas tecnológicos a menos que armen un equipo de apoyo técnico.",
+      "back": "They can't deal with all the IT problems unless they build a team of technical support staff.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-053",
+      "front": "Dada la demanda de material escrito, necesitamos armar un equipo de escritores.",
+      "back": "Given the demand for written material, we need to build a team of writers.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-054",
+      "front": "Dado que la empresa está creciendo, necesitamos considerar armar un equipo de ventas apropiado.",
+      "back": "Given that the company's growing, we now need to consider building a proper sales team.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-055",
+      "front": "Fuimos a un retiro el fin de semana pasado y nuestro jefe organizó algunas actividades de creación de equipo.",
+      "back": "We went on a retreat last weekend and our boss organized some team-building activities.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-056",
+      "front": "El objetivo del retiro es lograr que los compañeros desarrollen vínculos mediante actividades de creación de equipo.",
+      "back": "The aim of the retreat is to get colleagues to bond through team-building activities.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-057",
+      "front": "Arreglaron una variedad de actividades de creación de equipo; la más extraña fue la búsqueda del tesoro.",
+      "back": "They arranged a variety of team-building activities; the most bizarre of which was a treasure hunt.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-058",
+      "front": "No puedes esperar generar confianza en tu organización si ocultas información.",
+      "back": "You can't expect to build trust in your organization if you conceal information.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-059",
+      "front": "Para que los políticos generen confianza, necesitan dejar de ser corruptos.",
+      "back": "In order for the politicians to build trust, they must stop being corrupt.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-060",
+      "front": "Nunca generarán confianza con el público general si no dejan de ser corruptos.",
+      "back": "They'll never build trust with the general public if they don't stop being corrupt.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-061",
+      "front": "Buscamos a un hombre de pelo rubio, de mediana edad, de constitución media, de un metro ochenta de estatura.",
+      "back": "We're looking for a middle-aged blonde man of average build, about 6ft tall.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-062",
+      "front": "¿Entonces quieres que describa cómo soy? Vale, tengo veinte y pocos, soy de constitución normal...",
+      "back": "So you want me to describe myself? Ok, I'm in my early 20s, of average build...",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-063",
+      "front": "El sospechoso es un joven caucásico de constitución media con pelo marrón y ojos azules.",
+      "back": "The suspect is a young Caucasian male of average build with brown hair and blue eyes.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-064",
+      "front": "Es un hombre de constitución delgada con veinte y pico años.",
+      "back": "He's a slightly built man in his 20s.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-065",
+      "front": "No sé mucho de él, sólo que es de constitución delgada y con veintitantos años.",
+      "back": "I don't know much about him; just that he's slightly built and in his late 20s.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-066",
+      "front": "Antes era gordo, pero después de su régimen de ejercicio, se ha convertido en un hombre guapo y de constitución delgada.",
+      "back": "He used to be fat, but after his fitness regime, he's become a handsome, slightly built man.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-067",
+      "front": "Por lo que recuerdo, él es de la misma constitución que su padre.",
+      "back": "As far as I remember, he's the same build as his father.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-068",
+      "front": "¿Ella es de la misma constitución que su madre?",
+      "back": "Is she the same build as her mother?",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-069",
+      "front": "Él no es de la misma constitución que su padre; es de constitución delgada y su padre es gordo.",
+      "back": "He's not the same build as his father; he's slightly built and his father's fat.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-070",
+      "front": "Ese chico es muy fornido. Está siempre en el gimnasio.",
+      "back": "That guy's really well built. He's always at the gym.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-071",
+      "front": "Es muy fornida. ¡Nadie se mete nunca con ella!",
+      "back": "She's really well built. Nobody ever messes with her!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-072",
+      "front": "Yo no me metería con Rambo si fuera tú; es fornido y salta enseguida.",
+      "back": "I wouldn't mess with Rambo if I were you; he's well built and he has a short temper.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-073",
+      "front": "¿Lo has visto recientemente? ¡Está cuadrado!",
+      "back": "Have you seen him recently? He's built like a tank!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-074",
+      "front": "Roger está cuadrado ahora. ¡Debe de estar yendo al gimnasio todos los días!",
+      "back": "Roger's built like a tank now. He must be going to the gym every day!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-075",
+      "front": "Antes siempre era de constitución delgada. ¡Ahora está cuadrado!",
+      "back": "He always used to be so slightly built. He's built like a tank now!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-076",
+      "front": "Nuestra prioridad es la de reconstruir todas las casas en el área afectada.",
+      "back": "Our priority is to rebuild all the houses in the affected area.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-077",
+      "front": "Después del desastre, nos pusimos de inmediato a trabajar en la reconstrucción de las casas del área afectada.",
+      "back": "After the disaster, we got straight to work rebuilding the houses in the affected area.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-078",
+      "front": "Todas las casas del área afectada ya han sido reconstruidas.",
+      "back": "All the houses in the affected area have now been rebuilt.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-079",
+      "front": "Ella fue insultada durante años, pero realmente está recobrando su confianza.",
+      "back": "She was put down for years but she's really rebuilding her confidence.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-080",
+      "front": "Fue insultado durante tanto tiempo que ahora está costándole recobrar su confianza.",
+      "back": "He was put down for so long that he's struggling to rebuild his confidence.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-081",
+      "front": "Ella no tenía mucha confianza después de dejarlo, pero ahora ya la ha recobrado.",
+      "back": "She didn't have much confidence after she left him but now she's rebuilt it.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-082",
+      "front": "Este libro fue escrito para ayudar a sus lectores a rehacer sus vidas después de un traumático incidente.",
+      "back": "This book was written to help its readers to rebuild their lives after a traumatic incident.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-083",
+      "front": "Ella pensó que era imposible rehacer su vida, pero se demostró a sí misma estar equivocada.",
+      "back": "She thought it was impossible to rebuild her life but she proved herself wrong.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-084",
+      "front": "Para muchas personas, rehacer tu vida después de un divorcio es muy difícil, pero no imposible.",
+      "back": "For many people, rebuilding your life after a divorce is very hard, but it's not impossible.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-085",
+      "front": "Están tratando de que ella reconstruya todos los eventos que llevaron al desastre.",
+      "back": "They're trying to get her to reconstruct all the events that led up to the disaster.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-086",
+      "front": "Debe de haber sido tedioso el trabajo de reconstruir estos esqueletos de dinosaurio.",
+      "back": "It must have been tedious work to reconstruct these dinosaur skeletons.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-087",
+      "front": "Están confiados de que pueden reconstruir el edificio en un corto período de tiempo.",
+      "back": "They're confident that they can reconstruct the building in a short period of time.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-088",
+      "front": "Necesitan llevar a cabo una cirugía reconstructiva con el paciente.",
+      "back": "They needed to perform reconstructive surgery on the patient.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-089",
+      "front": "Soy un cirujano plástico especializado en cirugía reconstructiva.",
+      "back": "I'm a plastic surgeon specializing in reconstructive surgery.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-090",
+      "front": "Ella es una renombrada cirujana plástica que se especializa en cirugía reconstructiva.",
+      "back": "She's a world-renowned plastic surgeon who specializes in reconstructive surgery.",
+      "sourcePage": 73
+    }
+  ]
+}
