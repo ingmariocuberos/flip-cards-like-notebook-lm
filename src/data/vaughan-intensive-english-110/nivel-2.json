@@ -1,0 +1,544 @@
+{
+  "bookId": "vaughan-intensive-english-110",
+  "bookTitle": "Libro 110",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "¿Cuándo crees que llegarás a Suffolk?",
+      "back": "When do you think you'll reach Suffolk?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "¿Cuándo cree ella que llegará a Manchester?",
+      "back": "When does she think she'll reach Manchester?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "¿Cuándo crees que llegarán a la frontera?",
+      "back": "When do you think they'll reach the border?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "Creo que llegaré a Suffolk antes de las 10.",
+      "back": "I think I'll reach Suffolk by 10.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "Ella cree que llegará a Manchester a las 9.",
+      "back": "She thinks she'll reach Manchester at 9.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "Creo que llegarán a la frontera antes de las 11.",
+      "back": "I think they'll reach the border by 11.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "Ellos no han llegado a Londres todavía.",
+      "back": "They haven't reached London yet.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "Ella no ha llegado al aeropuerto de Stansted todavía.",
+      "back": "She hasn't reached Stansted airport yet.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "Ellos no han llegado a Edimburgo todavía.",
+      "back": "They've not reached Edinburgh yet.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "¿Por qué ella no ha llegado a Londres todavía?",
+      "back": "Why hasn't she reached London yet?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "¿Por qué él no ha llegado al aeropuerto de Stansted todavía?",
+      "back": "Why hasn't he reached Stansted airport yet?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "¿Por qué ellos no han llegado a la frontera todavía?",
+      "back": "Why haven't they reached the border yet?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "¿Crees que llegarás a Manchester antes de las 11?",
+      "back": "Do you think you'll reach Manchester by 11?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Ella piensa que llegará a Suffolk antes de las 9.",
+      "back": "She thinks she'll reach Suffolk by 9.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "No llegaron a Glasgow a tiempo por un atasco.",
+      "back": "They didn't reach Glasgow on time because of a traffic jam.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-016",
+      "front": "No llegaron a Newcastle para las nueve por un atasco.",
+      "back": "They didn't reach Newcastle by nine o'clock because of a traffic jam.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "No llegó a su destino a tiempo por un atasco.",
+      "back": "He didn't reach his destination on time because of a traffic jam.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "No llegó a la oficina a tiempo porque se metió en un atasco.",
+      "back": "He didn't reach the office on time because he got stuck in a traffic jam.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "No llegó al aeropuerto de Stansted a tiempo porque se metió en un atasco.",
+      "back": "She didn't reach Stansted airport on time because she got stuck in a traffic jam.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "No llegaron a la boda a tiempo porque se metieron en un atasco.",
+      "back": "They didn't reach the wedding on time because they got stuck in a traffic jam.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "No llegará a la oficina a tiempo por el tráfico de hora punta.",
+      "back": "She won't reach the office on time due to rush hour traffic.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-022",
+      "front": "Debido al tráfico de hora punta, no llegará a la oficina a tiempo.",
+      "back": "Due to rush hour traffic, he won't reach the office on time.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "No llegarán al aeropuerto a tiempo porque es hora punta.",
+      "back": "They won't reach the airport on time because it's rush hour.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "Nos metimos en el tráfico de hora punta y no llegamos a la oficina a tiempo.",
+      "back": "We got stuck in the rush hour and didn't reach the office on time.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Me metí en el tráfico de hora punta y no llegué al aeropuerto a tiempo. ¡Fue una pesadilla!",
+      "back": "I got stuck in rush hour traffic and didn't reach the airport on time. It was a nightmare!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "Se metieron en el tráfico de hora punta y no llegaron a Newcastle a tiempo. ¡Qué pesadilla!",
+      "back": "They got stuck in rush hour traffic and didn't reach Newcastle on time. What a nightmare!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "No llegaron a la oficina a tiempo porque tomaron un desvío.",
+      "back": "They didn't reach the office on time because they took a detour.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "Ella llegó al aeropuerto a tiempo porque cogió un atajo.",
+      "back": "She reached the airport on time because she took a shortcut.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Tomaron un atajo para llegar a Edimburgo a tiempo.",
+      "back": "They took a shortcut so they reached Edinburgh on time.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Estoy intentando contactar con mi amiga en la India.",
+      "back": "I'm trying to reach my friend in India.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-031",
+      "front": "Ella está intentando contactar con su banco para cancelar sus tarjetas.",
+      "back": "She's trying to reach her bank to cancel her cards.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "Él está intentando contactar con la embajada para renovar su pasaporte.",
+      "back": "He's trying to reach the embassy to renew his passport.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "Están teniendo problemas para ponerse en contacto con su hijo, que está de vacaciones.",
+      "back": "They're having trouble getting in touch with their son, who's on holiday.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "Están teniendo problemas para ponerse en contacto con su abogado.",
+      "back": "They're having trouble getting in touch with their lawyer.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "Ella está teniendo problemas para ponerse en contacto con su jefe.",
+      "back": "She's having trouble getting in touch with her boss.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "Él aún está intentando contactar con su médico para concertar una cita.",
+      "back": "He's still trying to contact his doctor to make an appointment.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-037",
+      "front": "Aún están intentando contactar con la embajada para concertar una cita.",
+      "back": "They're still trying to contact the embassy to make an appointment.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "Ella aún está intentando contactar con su cuñada, que vive en Perú.",
+      "back": "She's still trying to contact her sister-in-law, who lives in Peru.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "Él ha estado intentando comunicarse con su socio durante 30 minutos.",
+      "back": "He's been trying to get through to his partner for 30 minutes.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "Han estado intentando comunicarse con la embajada desde ayer.",
+      "back": "They've been trying to get through to the embassy since yesterday.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "Hemos estado intentando comunicarnos con nuestro abogado desde la semana pasada.",
+      "back": "We've been trying to get through to our lawyer since last week.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "He estado intentando contactar contigo desde anoche.",
+      "back": "I've been trying to reach you since last night.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "Hemos estado teniendo problemas para ponernos en contacto con nuestro banco.",
+      "back": "We've been having trouble getting in touch with our bank.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "¿Te has comunicado con tu hija?",
+      "back": "Have you got through to your daughter?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "Si ella acelera llegará a la oficina antes de las 10.",
+      "back": "If she speeds up, she'll reach the office by 10.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-046",
+      "front": "Si no aceleras, no llegaremos a la oficina a tiempo.",
+      "back": "If you don't speed up, we won't reach the office on time.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "¡Si él no acelera, no llegará a su boda a tiempo!",
+      "back": "If he doesn't speed up, he won't reach his wedding on time!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "Si se da prisa, llegará al restaurante a tiempo.",
+      "back": "If she hurries up, she'll reach the restaurant in time.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "Llegaremos a la boda a tiempo, ¡si es que te das prisa!",
+      "back": "We'll reach the wedding in time, if you hurry up!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "A menos que te des prisa, ¡no llegaremos al aeropuerto a tiempo!",
+      "back": "If you don't hurry up, we won't reach the airport in time!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "¡Si disminuyes la velocidad, no llegaremos a la oficina a tiempo!",
+      "back": "If you slow down, we won't reach the office in time!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-052",
+      "front": "Si ella disminuye la velocidad, no llegará al aeropuerto a tiempo.",
+      "back": "If she slows down, she won't reach the airport in time.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "¿Por qué está él disminuyendo la velocidad? ¡Si disminuye la velocidad no llegará al restaurante a tiempo!",
+      "back": "Why is he slowing down? If he slows down, he won't reach the restaurant in time!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Si sales para la oficina ahora, llegarás puntual.",
+      "back": "If you leave for the office now, you'll reach it on time.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "Si ella sale para el aeropuerto ahora, llegará antes de las 10.",
+      "back": "If she leaves for the airport now, she'll reach it by 10.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "Si no sales para el restaurante ahora, ¡no llegarás a tiempo!",
+      "back": "If you don't leave for the restaurant now, you won't reach it in time!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "Si se dan prisa, llegarán al bar antes de las 10.",
+      "back": "If they hurry up, they'll reach the bar by 10.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "¿Por qué están disminuyendo la velocidad? Si no aceleran, ¡no llegarán a la iglesia a tiempo!",
+      "back": "Why are they slowing down?! If they don't speed up, they won't reach the church in time!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "Si sales para la estación de trenes ahora, llegarás antes de las 11.",
+      "back": "If you leave for the train station now, you'll reach it by 11.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "Susan y Peter han logrado sus metas este mes.",
+      "back": "Susan and Peter have achieved their goals this month.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-061",
+      "front": "Jennifer ha logrado sus metas este año.",
+      "back": "Jennifer has achieved her goals this year.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "Él no ha logrado ninguna de sus metas aún.",
+      "back": "He hasn't achieved any of his goals yet.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "Ella logró la nota más alta de su clase, ¿no?",
+      "back": "She achieved the highest grade in her class, didn't she?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "Él logró la nota más alta entre sus compañeros, ¿no?",
+      "back": "He achieved the highest grade among his classmates, didn't he?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "Ella logró la nota más alta entre mayo y junio, ¿no?",
+      "back": "She achieved the highest grade between May and June, didn't she?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "Ella ha logrado todos sus objetivos este mes, ¿no?",
+      "back": "She has achieved all of her objectives this month, hasn't she?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-067",
+      "front": "La empresa ha logrado sus objetivos, ¿no?",
+      "back": "The company has achieved their objectives, haven't they?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "No has logrado ninguno de tus objetivos, ¿verdad?",
+      "back": "You haven't achieved any of your objectives, have you?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "A pesar de no tener formación académica, ella cumplió sus sueños.",
+      "back": "Despite not having an education, she achieved her dreams.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "A pesar de no tener ningún apoyo, él cumplió sus sueños.",
+      "back": "In spite of not having any support, he achieved his dreams.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "A pesar de no tener dinero, ella cumplió sus sueños.",
+      "back": "Despite not having any money, she achieved her dreams.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "Ella ha logrado sus propósitos, ¿no?",
+      "back": "She has achieved her aims, hasn't she?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "A pesar de no tener tiempo, él logró sus propósitos, ¿no?",
+      "back": "In spite of not having any time, he achieved his aims, didn't he?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "Él estaba intentando lograr sus propósitos, ¿no?",
+      "back": "He was trying to achieve his aims, wasn't he?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "No te preocupes; tarde o temprano lograrás tus propósitos.",
+      "back": "Don't worry; sooner or later you'll achieve your aims.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-076",
+      "front": "No estoy preocupada por ello; ¡tarde o temprano cumpliré mis sueños!",
+      "back": "I'm not worried about it; sooner or later I'll achieve my dreams!",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Si trabajas mucho, lograrás tus metas tarde o temprano.",
+      "back": "If you work hard, sooner or later you'll achieve your goals.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "Él quiere lograr la puntuación máxima enseguida.",
+      "back": "He wants to achieve the highest score right away.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "No te preocupes, tarde o temprano cumplirás tus sueños, ¡pero no enseguida!",
+      "back": "Don't worry, sooner or later you will achieve your dreams but not right away!",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "¡No puedo creerlo! ¡Ella logró la mejor puntuación enseguida!",
+      "back": "I can't believe it! She achieved the best score right away!",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "Si no te arriesgas, nunca cumplirás tus sueños.",
+      "back": "If you don't take risks, you'll never achieve your dreams.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-082",
+      "front": "Necesitas asumir riesgos para lograr tus metas.",
+      "back": "You need to take risks in order to achieve your goals.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "Si la empresa quiere lograr sus objetivos, necesita arriesgarse más.",
+      "back": "If the company wants to achieve its objectives, it needs to take more risks.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "Lograrás tus metas sin lugar a dudas.",
+      "back": "Without a doubt, you'll achieve your goals.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Ella trabaja mucho; ¡cumplirá sus propósitos sin lugar a dudas!",
+      "back": "She works so hard; she'll achieve her aims without a doubt!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Él es tan inteligente; logrará la máxima puntuación sin lugar a dudas.",
+      "back": "He's so intelligent; he'll achieve the highest score without a doubt.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "Siempre que estudies, lograrás las puntuaciones que necesitas.",
+      "back": "As long as you study you'll achieve the scores that you need.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Siempre que contraten a más gente, lograrán cumplir sus objetivos.",
+      "back": "As long as they hire more people, they'll achieve their objectives.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Siempre que sigas intentándolo, lograrás cumplir tus sueños.",
+      "back": "As long as you continue trying, you'll achieve your dreams.",
+      "sourcePage": 45
+    }
+  ]
+}

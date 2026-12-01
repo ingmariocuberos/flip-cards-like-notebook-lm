@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-110",
+  "bookTitle": "Libro 110",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "Él estiró el brazo para coger el vaso que caía, pero se estrelló contra el suelo.",
+      "back": "He reached out to catch the falling glass, but it crashed to the ground.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-002",
+      "front": "Si él hubiera estirado el brazo para coger el vaso, no se habría estrellado contra el suelo.",
+      "back": "Had he reached out and caught the glass, it wouldn't have crashed to the ground.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-003",
+      "front": "Si él hubiera estirado el brazo para coger el brazo de su novia, ella no se habría caído.",
+      "back": "Had he reached out and caught his girlfriend's arm, she wouldn't have fallen.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-004",
+      "front": "¡Sabes que es muy grosero extender el brazo sobre la mesa de esa manera, Max!",
+      "back": "You know it is so rude reaching across the table like that, Max!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-005",
+      "front": "¿Desde cuándo es grosero extender el brazo sobre la mesa?",
+      "back": "Since when is reaching across the table rude?",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-006",
+      "front": "¡Extender el brazo sobre la mesa cuando todos están comiendo es de lo más grosero!",
+      "back": "Reaching across the table when everyone is eating is the height of ignorance!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-007",
+      "front": "Al haberle visto meterse la mano en el bolsillo, ella asumió que iba a pagar él.",
+      "back": "Having seen him reach into his pocket, she assumed he was going to pay.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-008",
+      "front": "Al haberla visto meterse la mano en el bolso, él dio por hecho que iba a pagar ella.",
+      "back": "Having seen her reach into her handbag he took for granted that she was going to pay.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-009",
+      "front": "Se metió la mano en su bolso y sacó unos chicles.",
+      "back": "She reached into her handbag and took out some chewing gum.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-010",
+      "front": "Se estiraron y se besaron ligeramente en la mejilla.",
+      "back": "They reached over and kissed each other lightly on the cheek.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-011",
+      "front": "¿Te has estirado alguna vez para besar a alguien y se ha apartado?",
+      "back": "Have you ever reached over to kiss someone and they turned away?",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-012",
+      "front": "Si se hubieran estirado para besarse, no habría sido tan embarazoso.",
+      "back": "Had they reached over and kissed each other, it wouldn't have been so awkward.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-013",
+      "front": "Intenté alcanzar la leche, pero acabé derramándola por todas partes.",
+      "back": "I tried to reach for the milk, but I ended up spilling it everywhere.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-014",
+      "front": "La niña intentó alcanzar el té caliente de su madre y acabó quemándose.",
+      "back": "The little girl tried to reach for her mother's hot tea and ended up burning herself.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-015",
+      "front": "No intentes alcanzar algo que está muy alto. Te podrías acabar cayendo.",
+      "back": "Don't try to reach for something too high. You could end up falling.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-016",
+      "front": "¿Van a llegar alguna vez a un acuerdo sobre cómo abordar la cuestión?",
+      "back": "Will they ever reach an agreement on how to approach this issue?",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-017",
+      "front": "¡Llegar a un acuerdo sobre cómo criar a tus niños puede resultar difícil!",
+      "back": "Reaching an agreement on how to bring your children up can be tricky!",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-018",
+      "front": "Me sorprendería si llegan a algún acuerdo. ¡Raramente lo hacen!",
+      "back": "I'll be surprised if they reach any agreement. They rarely do!",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-019",
+      "front": "Vamos a tener que llegar a un mutuo acuerdo. No podemos seguir así.",
+      "back": "We're going to have to reach a compromise. We cannot carry on like this.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-020",
+      "front": "No estoy seguro de que vayan a llegar a un mutuo acuerdo si siguen a este ritmo.",
+      "back": "I'm not sure they'll reach a compromise if they carry on at this rate.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-021",
+      "front": "¿No podemos llegar a un mutuo acuerdo y acabar con esto ya?",
+      "back": "Can't we just reach a compromise and be done with it?",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-022",
+      "front": "He llegado a mi límite. ¡No podría comer otro bocado ni aunque me obligaras!",
+      "back": "I've reached my limit. I couldn't eat another bite even if you made me!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-023",
+      "front": "Ella sabía que había llegado a su límite cuando el botón de sus pantalones se abrió.",
+      "back": "She knew she'd reached her limit when the button of her trousers popped open.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-024",
+      "front": "Si él hubiese llegado a su límite en el bufé, no estaría comiendo todavía.",
+      "back": "If he'd reached his limit at the buffet, he wouldn't still be eating.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-025",
+      "front": "Lo siento, he llegado a mi punto de saturación. ¡No puedo más!",
+      "back": "I'm sorry, I've reached saturation point. I simply cannot take it anymore!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-026",
+      "front": "Ella ha alcanzado su punto de saturación a estas alturas. ¡Sencillamente está agotada!",
+      "back": "She's reached saturation point at this stage. She's simply exhausted!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-027",
+      "front": "¡No puedo más! ¿No ves que he llegado a mi punto de saturación con este proyecto?",
+      "back": "I can't take it! Can't you see I've reached saturation point with this project?",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-028",
+      "front": "Después de sólo seis meses, él había conseguido sus objetivos de ventas del año.",
+      "back": "After just six months he'd reached his sales' goal for the year.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-029",
+      "front": "Ella lleva trabajando aquí dos meses y ya ha conseguido sus objetivos de ventas del primer trimestre.",
+      "back": "She's been working here for two months and she's already reached her sales' goal for the first quarter.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-030",
+      "front": "No estoy seguro de que él consiga los objetivos que establecimos para él este trimestre.",
+      "back": "I'm not sure he's reached the goals we set out for him this quarter.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-031",
+      "front": "¡Qué gran logro! No puedo creer que lo sacaras adelante solo.",
+      "back": "What an achievement! I can't believe you pulled it off on your own.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-032",
+      "front": "¿Lo sacó adelante sola? ¡Eso sí que es un logro!",
+      "back": "Did she pull it off on her own? Now that's an achievement.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-033",
+      "front": "Sacar adelante un evento de ese tamaño es un logro muy grande.",
+      "back": "Pulling off an event of that size is a great achievement.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-034",
+      "front": "Debes de estar muy orgulloso de tu hijo. Graduarse en la universidad es un gran logro.",
+      "back": "You must be incredibly proud of your son. Graduating from university is a great accomplishment.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-035",
+      "front": "Debería estar orgulloso de sí mismo. Graduarse con honores en Físicas es un logro maravilloso.",
+      "back": "He should be so proud of himself. Graduating with honours in Physics is a wonderful accomplishment.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-036",
+      "front": "Tienes que estar orgulloso de ti mismo. Lo que has hecho es un logro increíble.",
+      "back": "You have to be proud of yourself. What you've done is an incredible accomplishment.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-037",
+      "front": "¡Te aseguro que el parto no es una hazaña fácil!",
+      "back": "Childbirth is no easy feat I can tell you!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-038",
+      "front": "¡No es una hazaña fácil que te saquen un diente sin anestesia!",
+      "back": "It's no easy feat getting a tooth out without any anesthetic!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-039",
+      "front": "¡Qué hazaña! ¡Tuvo trillizos justo la semana pasada y ya está en casa!",
+      "back": "What a feat! She had her triplets just last week and she's already home!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-040",
+      "front": "Ser galardonado con el Premio Nobel en tu campo es un logro espectacular.",
+      "back": "Being awarded a Nobel Prize in your field is an outstanding achievement.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-041",
+      "front": "En tu ámbito de trabajo, llegar al final del día de una pieza es un logro espectacular.",
+      "back": "In your field of work, getting to the end of the day in one piece is an outstanding achievement.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-042",
+      "front": "Dominar un segundo idioma es un logro espectacular.",
+      "back": "Mastering a second language is an outstanding achievement.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-043",
+      "front": "Deberías de estar muy orgulloso de ti mismo. Graduarse en la Facultad de Medicina es un logro espectacular.",
+      "back": "You must be so proud of yourself. Graduating from Medical School is an outstanding accomplishment.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-044",
+      "front": "¡Sacar adelante un evento de ese tamaño no es una hazaña fácil!",
+      "back": "Pulling off an event of that size is no easy feat!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-045",
+      "front": "¡Qué logro! ¡Él ganó el Oscar al mejor actor de reparto!",
+      "back": "What an achievement! He won an Oscar for best actor in a secondary role!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-046",
+      "front": "¡Todos pueden alcanzar sus metas si se lo proponen!",
+      "back": "Everyone can achieve their goals if they put their minds to it!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-047",
+      "front": "Conseguir esas metas es un logro excepcional.",
+      "back": "Achieving those goals is an outstanding accomplishment.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-048",
+      "front": "Si alcanzas tus metas este trimestre, podrás optar a un aumento el próximo trimestre.",
+      "back": "If you achieve your goals for this quarter, you might be in for a raise next quarter.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-049",
+      "front": "Logré alcanzar el éxito mediante el trabajo duro y la dedicación.",
+      "back": "I achieved success through hard work and dedication.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-050",
+      "front": "Él dijo que había alcanzado el éxito mediante el trabajo duro y la dedicación.",
+      "back": "He said that he'd achieved success through hard work and dedication.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-051",
+      "front": "Si te lo propones, puedes alcanzar el éxito en tu área.",
+      "back": "If you put your mind to it, you can achieve success in your field.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-052",
+      "front": "A pesar de haber logrado sus objetivos de ventas este mes, seguían presionados para mejorar.",
+      "back": "Although they achieved their sales' targets this month, they were still under pressure to improve.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-053",
+      "front": "A pesar de que ella consiguió los objetivos de ventas, continuó vendiendo.",
+      "back": "Even though she achieved her sales targets, she carried on selling.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-054",
+      "front": "A pesar de que logré los objetivos de ventas, continué vendiendo.",
+      "back": "Even though I achieved the sales targets, I carried on selling.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-055",
+      "front": "Les preocupaba no conseguir los objetivos que propuso el director general.",
+      "back": "They worried that they wouldn't achieve the objectives the CEO proposed.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-056",
+      "front": "El director general no estaba preocupado por si conseguirían sus objetivos.",
+      "back": "The CEO wasn't worried as to whether they would achieve their objectives.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-057",
+      "front": "Los accionistas confirmaron que los objetivos se lograron.",
+      "back": "The shareholders confirmed that the objectives were achieved.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-058",
+      "front": "Si cumples las metas que he planteado para este trimestre, puede que te consideren para un ascenso.",
+      "back": "If you achieve the goals I've set out this quarter, you might be in for a promotion.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-059",
+      "front": "Sin duda alguna, puedes alcanzar el éxito si te lo propones.",
+      "back": "Without a doubt, you can achieve success if you put your mind to it.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-060",
+      "front": "El director general se preocupaba por que los objetivos del primer trimestre se cumplieran.",
+      "back": "The CEO worried that the first quarter objectives were achieved.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-061",
+      "front": "Siempre y cuando nos lo propongamos, es definitivamente realizable.",
+      "back": "As long as we put our minds to it, it's certainly achievable.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-062",
+      "front": "Es realizable siempre y cuando te atengas a ello hasta el final.",
+      "back": "It's achievable providing you stick with it all the way.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-063",
+      "front": "Siempre y cuando te atengas a la dieta, perder peso es definitivamente alcanzable.",
+      "back": "Providing you stick with the regime, losing the weight is certainly achievable.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-064",
+      "front": "No es que no sea obtenible, pero es bastante difícil de encontrar.",
+      "back": "It's not that it's not obtainable, but it's quite difficult to come across.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-065",
+      "front": "Basamos la encuesta en información fácil de obtener. Básicamente, cualquier cosa que pudiésemos encontrar.",
+      "back": "We based the survey on easily obtainable data. Basically whatever we could come across.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-066",
+      "front": "Si lo encuentras, cómpralo. No es tan fácil de conseguir.",
+      "back": "If you come across it, buy it. It's not that easily obtainable.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-067",
+      "front": "Creo que ese cliente está a nuestro alcance, si es que nos atenemos a nuestros objetivos de ventas originales.",
+      "back": "I think that client is attainable, if we stick with our original sales' objectives.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-068",
+      "front": "El director general les dijo que se lo propusieran, ya que el cliente estaba a su alcance.",
+      "back": "The Managing Director told them to put their minds to it as the client was attainable.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-069",
+      "front": "Planteé los objetivos de ventas y les dije que se propusieran lograrlos, ya que el cliente estaba a nuestro alcance.",
+      "back": "I set out the sales objectives and I told them to put their minds to it, as the client was attainable.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-070",
+      "front": "Simplemente no es factible ir allá y volver en un día. Está a 600 km de distancia.",
+      "back": "It's simply not feasible to get there and back in one day. It's 600 km away.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-071",
+      "front": "No es factible en realidad. Deberíamos atenernos al itinerario original.",
+      "back": "It's not really feasible. We should stick with the original itinerary.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-072",
+      "front": "¿De verdad crees que es factible viajar tan lejos en un día?",
+      "back": "Do you really think it's feasible to travel that far in one day?",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-073",
+      "front": "Siempre que te atengas al programa, perder peso es definitivamente alcanzable.",
+      "back": "As long as you stick to the programme, losing the weight is definitely achievable.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-074",
+      "front": "No es factible ir allá y volver en un día.",
+      "back": "It's not feasible to travel there and back in one day.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-075",
+      "front": "El director general les dijo que si se lo proponían, los objetivos eran alcanzables.",
+      "back": "The Managing Director told them that if they put their minds to it, the targets were achievable.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-076",
+      "front": "A pesar de que intentó acudir a su familia, no tuvo mucho éxito.",
+      "back": "Even though she tried to reach out to her family, she wasn't very successful.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-077",
+      "front": "El proyecto fue diseñado para llegar a los desfavorecidos en el corazón de la ciudad.",
+      "back": "The project was designed to reach out to the underprivileged in the heart of the city.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-078",
+      "front": "El político intentó llegar a todo su electorado, pero no tuvo éxito.",
+      "back": "The politician tried to reach out to all of his electorate, but he wasn't successful.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-079",
+      "front": "Esa casa es muy linda, pero creo que está un poco fuera de mi alcance.",
+      "back": "That house is so beautiful, but I think it's a little out of my reach.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-080",
+      "front": "Ella es asombrosamente bonita y está definitivamente fuera de tu alcance.",
+      "back": "She's astoundingly beautiful and she's definitely out of your reach.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-081",
+      "front": "Simplemente me encantaría ir en ese crucero, pero creo que está fuera de mi alcance en este momento.",
+      "back": "I'd simply love to go on that cruise, but I think it's out of my reach at the moment.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-082",
+      "front": "La discusión alcanzó su punto álgido cuando ella le dio un portazo en las narices a él.",
+      "back": "The argument reached boiling point when she slammed the door in his face.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-083",
+      "front": "Creo que alcancé mi punto álgido cuando ella me dio un portazo en las narices.",
+      "back": "I think I reached boiling point when she slammed the door in my face.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-084",
+      "front": "La situación llegó a su punto álgido cuando él cerró de un portazo la puerta del coche y se fue.",
+      "back": "The situation reached boiling point when he slammed the door of the car and left.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-085",
+      "front": "Está justo a mi alcance. ¡Creo que puedo hacerlo!",
+      "back": "It's just about within my reach. I think I can do it!",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-086",
+      "front": "El ascenso estaba a su alcance (de él), pero en el último momento el nuevo se quedó con el puesto.",
+      "back": "The promotion was within his reach, but at the last minute the new guy got the post.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-087",
+      "front": "Creo que a estas alturas el puesto de director general en Canadá está a mi alcance.",
+      "back": "I think the CEO post in Canada is within my reach at this stage.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-088",
+      "front": "Ella llegó hasta su límite, y estaba claro que no podía continuar en esa posición.",
+      "back": "She'd reached the end of her tether and it was quite clear that she couldn't carry on in that position.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-089",
+      "front": "Si ella no hubiese llegado hasta su límite, el puesto de directora habría estado a su alcance.",
+      "back": "If she hadn't reached the end of her tether, the manager position would've been within her reach.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-090",
+      "front": "No lo puedo soportar más. ¡He llegado finalmente hasta mi límite con ese comportamiento!",
+      "back": "I can't take it anymore. I have finally reached the end of my tether with this behaviour!",
+      "sourcePage": 73
+    }
+  ]
+}

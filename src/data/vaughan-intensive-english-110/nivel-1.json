@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-110",
+  "bookTitle": "Libro 110",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "No puedo alcanzar ése. ¡Está demasiado alto!",
+      "back": "I can't reach that. It's too high!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Ella no puede alcanzar esa caja. ¡Está demasiado alta!",
+      "back": "She can't reach that box. It's too high!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "¡Claro que puedes alcanzar esa caja!",
+      "back": "Of course you can reach that box!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "No puedo alcanzar esos juguetes. ¡Están demasiado altos!",
+      "back": "I can't reach those toys. They're too high!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "¡Claro que podemos alcanzar aquellas manzanas! ¡No están tan altas!",
+      "back": "Of course we can reach those apples! They're not that high!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "¿Puedes alcanzar esas manzanas? ¡No están tan altas!",
+      "back": "Can you reach those apples? They're not that high!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "La caja está demasiado lejos. ¡No pueden alcanzarla!",
+      "back": "The box is too far away. They can't reach it!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Ella no puede alcanzarlo. ¡Está demasiado lejos!",
+      "back": "She can't reach it. It's too far away!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "¿Piensas que ellos pueden alcanzarlo?",
+      "back": "Do you think they can reach it?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Aquellas botellas están demasiado lejos. ¡No pueden alcanzarlas!",
+      "back": "Those bottles are too far away. They can't reach them!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Los juguetes están demasiado lejos. ¡Él no puede alcanzarlos!",
+      "back": "The toys are too far away. He can't reach them!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Las cajas no están demasiado lejos. ¿Piensas que puedes alcanzarlas?",
+      "back": "The boxes aren't too far away. Do you think you can reach them?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "No podemos alcanzar ésos. ¡Están demasiado altos para que los alcancemos!",
+      "back": "We can't reach those. They are too high for us to reach them!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "Ella no puede alcanzar esa caja. ¡Está demasiado lejos para que ella la alcance!",
+      "back": "She can't reach that box. It's too far away for her to reach it!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "-¿Puedes alcanzar esos juguetes? -No, están demasiado altos para que nosotros los alcancemos.",
+      "back": "- Can you reach those toys? - No, they're too high for us to reach them.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "¿Puedes alcanzar mi abrigo? ¡Lo necesito!",
+      "back": "Can you reach my coat? I need it!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "No puedo alcanzar mi teléfono, ¡y realmente lo necesito!",
+      "back": "I can't reach my phone and I really need it!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "¿Crees que ella puede alcanzar mi portátil?",
+      "back": "Do you think she can reach my laptop?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Ella necesita alcanzar su portátil. ¡Es importante!",
+      "back": "She needs to reach her laptop. It's important!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "Él no puede alcanzar su traje. ¡Lo necesita!",
+      "back": "He can't reach his suit. He needs it!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "No pueden alcanzar su pelota (de él). ¡Está muy alta!",
+      "back": "They can't reach his ball. It's too high!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "-¿Puedes alcanzar tu portátil? -No, no puedo.",
+      "back": "- Can you reach your laptop? - No, I can't.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "Puedo alcanzar tu abrigo. ¿Necesitas ayuda?",
+      "back": "I can reach your coat. Do you need help?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "No puedo alcanzar tu teléfono, ¡lo siento!",
+      "back": "I can't reach your phone, sorry!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "¡No podemos alcanzar nuestros juguetes, y los necesitamos!",
+      "back": "We can't reach our toys and we need them!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "¡Él puede alcanzar nuestros juguetes! ¡Pidámosle ayuda!",
+      "back": "He can reach our toys! Let's ask him for help!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "-¿Puedes alcanzar nuestros juguetes? -Sí, puedo.",
+      "back": "- Can you reach our toys? - Yes, I can.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "Ella no puede alcanzar su abrigo y yo tampoco puedo.",
+      "back": "She can't reach her coat and I can't either.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "-¿Pueden alcanzar sus cajas? -No, y yo tampoco puedo.",
+      "back": "- Can they reach their boxes? - No, and I can't either.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "-¿Puedes alcanzar tu teléfono? -No, y tú tampoco puedes.",
+      "back": "- Can you reach your phone? - No, and you can't either.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "-¿Quién puede alcanzar esas cajas? -Ambos podemos alcanzar esas cajas.",
+      "back": "- Who can reach those boxes? - Both of us can reach those boxes.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "-¿Pueden ambos alcanzar los juguetes? -Sí, ambos pueden alcanzar los juguetes.",
+      "back": "- Can both of them reach the toys? - Yes, both of them can reach the toys.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "-Necesito ayuda. ¿Quién puede alcanzar ese abrigo? -Ambos podemos alcanzar ese abrigo.",
+      "back": "- I need help. Who can reach that coat? - Both of us can reach that coat.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "Ninguno de nosotros dos puede alcanzar esa caja. ¡Está muy lejos!",
+      "back": "Neither of us can reach that box. It's too far away!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "Ninguno de ellos dos puede alcanzar esas botellas. ¡Están muy arriba!",
+      "back": "Neither of them can reach those bottles. They are too high!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "Ninguno de vosotros dos puede alcanzar el portátil. ¡Está muy alto!",
+      "back": "Neither of you can reach the laptop. It's too high!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "Está muy cerca. ¡Todos vosotros podéis alcanzarlo!",
+      "back": "It's very close. You can all reach it!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "¡No está tan alto! Todos vosotros podéis alcanzar esa caja. ¡Estoy segura de ello!",
+      "back": "It's not that high! All of you can reach that box. I'm sure about it!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "Todos nosotros podemos alcanzar esas botellas. ¡No están muy altas!",
+      "back": "We can all reach those bottles. They aren't too high!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "Ninguno de nosotros puede alcanzar la guitarra. ¡Está muy lejos!",
+      "back": "None of us can reach the guitar. It's too far away!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "-¿Podéis todos vosotros alcanzar esa pelota? -No, ninguno de nosotros puede alcanzarla.",
+      "back": "- Can you all reach that ball? - No, none of us can reach it.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "-¿Quién puede alcanzar esos libros? -Ninguno de nosotros puede alcanzar esos libros. ¡Están muy altos!",
+      "back": "- Who can reach those books? - None of us can reach those books. They're too high!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "Sarah no puede alcanzar el vaso. Tom tampoco puede alcanzarlo. ¡Ninguno de los dos puede alcanzar el vaso!",
+      "back": "Sarah can't reach the glass. Tom can't reach it either. Neither of them can reach the glass!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Peter y Matt pueden alcanzar el portátil. ¡Ambos pueden alcanzarlo!",
+      "back": "Peter and Matt can reach the laptop. Both of them can reach it!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "No puedo alcanzar el vaso. Tú y Natalie tampoco podéis alcanzar el vaso. ¡Ninguno de nosotros puede alcanzarlo!",
+      "back": "I can't reach the glass. You and Natalie can't reach the glass either. None of us can reach it!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "Necesito contactar con mi jefe. ¡Es urgente!",
+      "back": "I need to reach my boss. It's urgent!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "¿Quién puede contactar con el jefe? ¡Necesitamos su ayuda!",
+      "back": "Who can reach the boss? We need his help!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "¡Ninguno de nosotros puede contactar con nuestra jefa! ¡No contesta al móvil!",
+      "back": "Neither of us can reach our boss! She isn't answering her cell phone!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "Ella necesita contactar con su sobrina. ¡Es muy importante!",
+      "back": "She needs to reach her niece. It's very important!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "¡Queremos que su tía venga! ¿Puedes intentar contactar con ella?",
+      "back": "We want his aunt to come! Can you try to reach her?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "Necesito contactar con mi abuelo y preguntarle si me presta el libro.",
+      "back": "I need to reach my grandfather and ask him if he can lend me the book.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "La hermana de Tom no contesta al teléfono. ¡No podemos contactar con ella!",
+      "back": "Tom's sister is not answering her phone. We can't reach her!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "El hermano de mi amigo necesita contactar con sus padres. ¿Le puedes prestar tu teléfono?",
+      "back": "My friend's brother needs to reach his parents. Can you lend him your phone?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "Necesito la ayuda de mi tío. ¿Puedes contactar con él?",
+      "back": "I need my uncle's help. Can you reach him?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "Amanda no contesta el teléfono. ¡No puedo contactar con ella!",
+      "back": "Amanda isn't answering her phone. I can't reach her!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "-¿Llamó a su jefe (ella)? -Sí, ¡no puede contactar con él!",
+      "back": "- Did she call her boss? - Yes, she can't reach him!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "Ambos están intentando contactar con su madre, ¡pero no pueden!",
+      "back": "They are both trying to reach her mom, but they can't!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "¿Puedes intentar contactar con el amigo de tu sobrina?",
+      "back": "Can you try to reach your niece's friend?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "¡Ninguno de nosotros puede contactar con nuestro jefe!",
+      "back": "None of us can reach our boss!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "¡Necesitan contactar con su hermano, pero no contesta!",
+      "back": "They need to reach their brother, but he isn't answering!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "El tren llegó a Londres a las 10.",
+      "back": "The train reached London at 10.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "Llegamos a la ciudad temprano.",
+      "back": "We reached the city early.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Ambos llegamos a Brighton a la misma hora.",
+      "back": "Both of us reached Brighton at the same time.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "Él fue a Londres en tren y llegó a su destino puntual.",
+      "back": "He went to London by train and he reached his destination on time.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "Ninguno de nosotros dos llegó a la ciudad puntual.",
+      "back": "Neither of us reached the city on time.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "Ambos llegamos tarde. No llegamos a la ciudad puntuales.",
+      "back": "Both of us were late. We didn't reach the city on time.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "Ambos llegaron a la reunión a tiempo.",
+      "back": "Both of them reached the meeting in time.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "Fueron en tren y llegaron a Londres a tiempo.",
+      "back": "They went by train and reached London in time.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "Llegamos a la estación justo a tiempo.",
+      "back": "We reached the station just in time.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "Llegaremos a la ciudad a primera hora de la tarde.",
+      "back": "We'll reach the city in the early afternoon.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Todos nosotros llegaremos a la ciudad al final de la mañana.",
+      "back": "All of us will reach the city in the late morning.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "Brian llegará a Brighton a primera hora de la tarde.",
+      "back": "Brian will reach Brighton in the early evening.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Llegaron a la ciudad a media mañana.",
+      "back": "They reached the city in the mid morning.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "El tío de Clara llegó a la ciudad a media tarde.",
+      "back": "Clara's uncle reached the city in the mid afternoon.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "La novia de Rich llegó a la ciudad a media tarde.",
+      "back": "Rich's girlfriend reached the city in the mid afternoon.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "Necesito lograr mucho hoy.",
+      "back": "I need to achieve a lot today.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Ambos necesitamos lograr mucho hoy.",
+      "back": "Both of us need to achieve a lot today.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Necesitamos lograr mucho esta semana.",
+      "back": "We need to achieve a lot this week.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "Necesitamos llegar a esas metas.",
+      "back": "We need to achieve those goals.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "¿Vas a conseguir todas las metas?",
+      "back": "Are you going to achieve all the goals?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "Sí, vamos a lograr todos los objetivos.",
+      "back": "Yes, we are going to achieve all the goals.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "¿Qué quieres lograr en esta empresa?",
+      "back": "What do you want to achieve in this company?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "¿Qué quieren lograr hoy?",
+      "back": "What do they want to achieve today?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "¿Qué quiere ella conseguir aquí?",
+      "back": "What does she want to achieve here?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "Ninguno de nosotros dos logró nuestros objetivos.",
+      "back": "Neither of us achieved our goals.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "Ambos logramos nuestros objetivos.",
+      "back": "Both of us achieved our goals.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "Todos logramos mucho.",
+      "back": "All of us achieved a lot.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "¿Qué quiere (él) lograr en esa empresa?",
+      "back": "What does he want to achieve in that company?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "Ninguno de ellos consiguió sus objetivos.",
+      "back": "None of them achieved their goals.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Necesitan conseguir mucho este mes.",
+      "back": "They need to achieve a lot this month.",
+      "sourcePage": 17
+    }
+  ]
+}
