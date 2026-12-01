@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-100",
+  "bookTitle": "Libro 100",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "-¿Verde o azul? -Decide tú.",
+      "back": "-Green or blue? -You decide.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "-¿Mediano o grande? -Decide tú.",
+      "back": "-Medium or large? -You decide.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "-¿Tarta o helado? -Decide tú.",
+      "back": "-Cake or ice-cream? -You decide.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "-¿Griego o italiano? -Me da igual, decide tú.",
+      "back": "-Greek or Italian? -I don't mind, you decide.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "-¿Vino tinto o vino blanco? -Me da igual, decide tú.",
+      "back": "-Red wine or white wine? -I don't mind, you decide.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "-¿Tarta o helado? -Me da igual, decide tú.",
+      "back": "-Cake or ice-cream? -I really don't mind, you decide.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "No me importa, decide tú. (con «I don't care»)",
+      "back": "I don't care, you decide.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "-¿Azul o verde? -No me importa, decide tú.",
+      "back": "-Blue or green? -I don't care, you decide.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "-¿Vino tinto o vino blanco? -No me importa, decide tú.",
+      "back": "-Red wine or white wine? -I don't care, you decide.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "No me importa, decide tú. (con «I'm not bothered»)",
+      "back": "I'm not bothered, you decide.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "-¿Cartas o juegos de mesa? -Me da igual, decide tú.",
+      "back": "-Cards or board games? -I'm really not bothered, you decide.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "-¿Francia o Italia? -No me importa. Decide tú.",
+      "back": "-France or Italy? -I'm really not bothered. You decide.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Me da igual. Decide tú.",
+      "back": "It makes no difference to me. You decide.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "-¿Quieres comida china o italiana? -Decide tú. No me importa.",
+      "back": "-Do you want Chinese or Italian? -You decide. It makes no difference to me.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "De verdad, no me importa. Decide tú.",
+      "back": "It doesn't make any difference to me. You decide.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "Probablemente él decidirá quedarse.",
+      "back": "He'll probably decide to stay.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Probablemente ella decidirá aceptar el trabajo.",
+      "back": "She'll probably decide to take the job.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Probablemente decidirán irse.",
+      "back": "They'll probably decide to leave.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Si decides que quieres venir a casa, tienes nuestro apoyo total.",
+      "back": "If you decide that you want to come home, you'll have our full support.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "Si ella decide que quiere irse, tendrá nuestro apoyo total.",
+      "back": "If she decides that she wants to leave, she'll have our full support.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "Si el jefe decide darle un ascenso a ella, él tendrá que aceptarlo.",
+      "back": "If the boss decides that he wants to promote her, he'll have to accept that fact.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "Tenemos que decidirnos por una acción apropiada.",
+      "back": "We need to decide on appropriate action.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "No estoy lista para decidirme por una universidad.",
+      "back": "I'm not ready to decide on a university.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "¿Estás listo para decidirte por una trayectoria profesional?",
+      "back": "Are you ready to decide on an appropriate career path?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "No puedo elegir entre el verde y el azul.",
+      "back": "I can't decide between the green one and the blue one.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "Es difícil elegir entre los dos.",
+      "back": "It's difficult to decide between the two.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "Necesito ayuda para elegir entre los dos.",
+      "back": "I need help deciding between the two.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "Él no puede decidir si aceptar el trabajo o no.",
+      "back": "He can't decide whether or not to take the job.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "Ella no puede decidir si mudarse de casa o no.",
+      "back": "She can't decide whether or not to move house.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "Necesito decidir si comprar las cortinas o no.",
+      "back": "I need to decide whether to buy the curtains or not.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "¡No puedo decidirme!",
+      "back": "I can't decide!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "No puedo decidirme ahora mismo.",
+      "back": "I can't decide right now.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "No puedo decidirme hasta que tenga más información.",
+      "back": "I can't decide until I have more information.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "No puedo decidir adónde irme de vacaciones.",
+      "back": "I can't decide where to go on holiday.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "Ella no puede decidir dónde comer.",
+      "back": "She can't decide where to have lunch.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "No puedo decidir adónde ir este fin de semana.",
+      "back": "I can't decide where to go this weekend.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "¡No pueden decidir qué hacer!",
+      "back": "They can't decide what to do!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "No puedo decidir qué cenar.",
+      "back": "I can't decide what to have for dinner.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "Él no puede decidir qué decirle (a ella).",
+      "back": "He can't decide what to tell her.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "¡No puedo decidir a quién invitar!",
+      "back": "I can't decide who to invite!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "No pueden decidir a quién preguntarle acerca de ello.",
+      "back": "They can't decide who to ask about it.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Él no puede decidir con quién comer.",
+      "back": "He can't decide who to have lunch with.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "No pueden decidir a cuánta gente invitar.",
+      "back": "They can't decide how many people to invite.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Ella no puede decidir cuántas velas comprar.",
+      "back": "She can't decide how many candles to buy.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "No podemos decidir cuántas copias imprimir.",
+      "back": "We can't decide how many copies to print.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "Tienes que decidir.",
+      "back": "You have to decide.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "Tienes que decidir ahora.",
+      "back": "You have to decide now.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "Él tiene que decidir ahora. Ya no puede esperar más.",
+      "back": "He has to decide now. He can't wait any longer.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "Tienes que decidir para la próxima semana.",
+      "back": "You have to decide by next week.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "Ella tiene que decidir qué hacer antes de mañana.",
+      "back": "She has to decide what to do by tomorrow.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "Tienes que decidir adónde quieres ir para mañana.",
+      "back": "You have to decide where you want to go by tomorrow.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "No lo sé. Decide tú por una vez.",
+      "back": "I don't know. You decide for once.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "-¿Comida griega o italiana? -No me importa. ¡Decide tú por una vez!",
+      "back": "-Greek or Italian food? -I don't mind. You decide for once!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "-¿Adónde quieres ir este verano? -No me importa. ¡Decide tú por una vez!",
+      "back": "-Where do you want to go this summer? -I don't care. You decide for once!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "No tienes mucho tiempo para decidir.",
+      "back": "You don't have much time to decide.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "No tenemos mucho tiempo para decidir qué hacer.",
+      "back": "We don't have much time to decide what to do.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "No tienen mucho tiempo para decidir qué curso tomar.",
+      "back": "They don't have much time to decide which course to take.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "De verdad que no me importa. ¿Por qué no decides tú?",
+      "back": "I really don't mind. Why don't you decide?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "No me importa adónde ir. ¿Por qué no decides tú?",
+      "back": "I'm not bothered where we go. Why don't you decide?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "¿Por qué no decides tú? A mí me da lo mismo adónde ir.",
+      "back": "Why don't you decide? It makes no difference to me where we go.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Tienes que tomar una decisión.",
+      "back": "You have to make a decision.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "Tengo que tomar una decisión para mañana.",
+      "back": "I have to make a decision by tomorrow.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Tienes que tomar una decisión ahora. No puedes esperar más.",
+      "back": "You have to make a decision now. You can't wait any longer.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "Necesitas tomar una decisión.",
+      "back": "You need to make a decision.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "Él necesita tomar una decisión pronto.",
+      "back": "He needs to make a decision soon.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "Necesitas tomar una decisión ahora. No puedes esperar más.",
+      "back": "You need to make a decision now. You can't wait any longer.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "Es hora de tomar una decisión.",
+      "back": "It's time to make a decision.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "Me temo que es hora de tomar una decisión.",
+      "back": "I'm afraid it's time to make a decision.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "No puedes esperar más. Es hora de tomar una decisión.",
+      "back": "You can't wait any longer. It's time to make a decision.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "Sé que tomarás la decisión correcta.",
+      "back": "I know you'll make the right decision.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Estoy segura de que tomarán la decisión correcta.",
+      "back": "I'm sure they'll make the right decision.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "Confío en que él tomará la decisión correcta.",
+      "back": "I trust he'll make the right decision.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "No tomes la decisión errónea.",
+      "back": "Don't make the wrong decision.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "Confío en que no tomarás la decisión errónea.",
+      "back": "I trust you won't make the wrong decision.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "Estoy segura de que ella no tomará la decisión errónea.",
+      "back": "I'm sure she won't make the wrong decision.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "Tienes un día para decidir.",
+      "back": "You have one day to decide.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Ella tiene un día para decidir qué hacer.",
+      "back": "She has one day to decide what to do.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Ella tiene un día para decidir cuál quiere quedarse.",
+      "back": "She has one day to decide which one she wants to keep.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "Te daré tres días para decidir.",
+      "back": "I'll give you three days to decide.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "Tienes tres días para decidir qué hacer.",
+      "back": "You have three days to decide what to do.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "No tienes que decidir de inmediato; te daré tres días.",
+      "back": "You don't have to decide right now; I'll give you three days.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "Ella tiene una semana para decidir con cuál quedarse.",
+      "back": "She has a week to decide which one to keep.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Dale una semana para decidirse.",
+      "back": "Give her a week to decide.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "Le estoy dando una semana para decidir con cuál se quiere quedar.",
+      "back": "I'm giving her one week to decide which one she wants to keep.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "No me estás dando suficiente tiempo para decidir.",
+      "back": "You're not giving me enough time to decide.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "No te preocupes. Tienes suficiente tiempo para decidir.",
+      "back": "Don't worry. You have enough time to decide.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "¿Tienes suficiente tiempo para decidir?",
+      "back": "Do you have enough time to decide?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Tienes una semana. Eso es bastante tiempo para decidir.",
+      "back": "You have one week. That's plenty of time to decide.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "Ella tiene tres días; eso es bastante tiempo para decidir.",
+      "back": "She has three days; that's plenty of time to decide.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Tengo bastante tiempo para decidir qué estudiar.",
+      "back": "I have plenty of time to decide what to study.",
+      "sourcePage": 17
+    }
+  ]
+}

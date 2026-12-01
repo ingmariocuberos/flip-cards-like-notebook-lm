@@ -21,9 +21,9 @@ def main():
     if len(sys.argv) != 2:
         raise SystemExit(__doc__)
     source = Path(sys.argv[1])
-    match = re.fullmatch(r'book-(\d{2})\.tsv', source.name)
+    match = re.fullmatch(r'book-(\d{2,3})\.tsv', source.name)
     if not match:
-        raise SystemExit('Source must be named book-NN.tsv')
+        raise SystemExit('Source must be named book-NN.tsv (or book-NNN.tsv)')
     number = int(match.group(1))
     book_id = f'vaughan-intensive-english-{number:02}'
     root = Path(__file__).resolve().parents[1]
