@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-112",
+  "bookTitle": "Libro 112",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "Tengo el examen de conducir mañana y no podría sentir más terror.",
+      "back": "I have my driving test tomorrow and I couldn't be more terrified.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "He suspendido el examen de conducir dos veces ya. A la tercera va la vencida, ¿verdad?",
+      "back": "I've failed my driving test twice already. Third time lucky, right?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "¡Choqué contra una farola durante mi primer examen de conducir!",
+      "back": "I crashed into a lamppost on my first driving test!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "Mi coche tiene 22 años, así que no espero que pase la ITV este año.",
+      "back": "My car is 22 years old so I don't really expect it to pass the MOT test this year.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "¿Por qué la ITV tiene que ser tan cara? ¡Vaya robo!",
+      "back": "Why do MOT tests have to be so expensive? It's such a rip off!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "Llevamos el coche al taller hoy para la ITV anual.",
+      "back": "We're taking our car to the garage today for its annual MOT test.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "No puedo aprobar el examen de conducir hasta que no haga el examen teórico.",
+      "back": "I can't pass my driving test until I've done my theory test.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "¡El examen teórico es imposible! Hay demasiado que aprender.",
+      "back": "The theory test is impossible! There's just too much to learn.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "¡Suspendí mi examen teórico! ¡Increíble!",
+      "back": "I failed my theory test! Unbelievable!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "Me di una vuelta para probar el coche. Se conduce de maravilla.",
+      "back": "I took the car out for a test drive. It's an amazing drive.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "El viaje de prueba resultó un fracaso total. El coche ni siquiera arrancó.",
+      "back": "The test drive proved a total failure. The car wouldn't even start.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "¡Durante el viaje de prueba el coche se estropeó!",
+      "back": "During the test drive the car broke down!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "El coche resultó uno de los más seguros en la prueba de choque.",
+      "back": "The car proved one of the safest in the crash test.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Después de la prueba de choque, examinaron el coche e hicieron modificaciones.",
+      "back": "After the crash test, they examined the car and made modifications.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "¿Se parecen todos los maniquís de prueba de choque?",
+      "back": "Do crash test dummies all look the same?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Vamos a probar el programa nuevo durante unas semanas antes de aplicarlo oficialmente.",
+      "back": "We're going to try out the new programme for a few weeks before officially phasing it in.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "Después de haber probado el teléfono actualizado, él lo devolvió y se quedó con el viejo.",
+      "back": "After trying out the upgrade, he took it back and kept his old phone.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "Él probó con el equipo de rugby de la universidad, pero no le escogieron.",
+      "back": "He tried out for the university rugby team but wasn't selected.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "El ensayo tuvo lugar el jueves y la representación de verdad fue el viernes.",
+      "back": "The dry run took place on Thursday and the actual performance on Friday.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "El ensayo fue un desastre total. Nadie sabía lo que estaba haciendo.",
+      "back": "The dry run was an absolute disaster. No one knew what they were doing.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "No hay tiempo para un ensayo, ¡vamos a tener que tirarnos de cabeza y ver qué pasa!",
+      "back": "There's no time for a dry run, we're just going to have to go for it and see what happens!",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "No me puedo creer que perdiera la oportunidad de probar lo que repartían.",
+      "back": "I can't believe I missed the chance to sample the stuff they were giving out.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "Él probó todos los nuevos sabores y decidió que el sabor del caramelo salado era el mejor de lejos.",
+      "back": "He sampled all the new flavours and decided that the salted caramel flavour was the best by far.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "Estaban repartiendo muestras gratis del nuevo sabor, pero la cola para cogerlas era enorme.",
+      "back": "They were giving away free samples of the new flavour but the queue for them was enormous.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Llevaron a cabo un ensayo clínico y los resultados parecían muy prometedores.",
+      "back": "They carried out a medical trial and the results looked very promising.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "Él lo hizo mal en los ensayos, pero luego en la competición ganó a todos.",
+      "back": "He did badly in the trials but then in the competition he beat everyone.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "El período de prueba gratuita es de treinta días. Cuando caduque, tienes la opción de cancelar tu suscripción.",
+      "back": "The free trial period is 30 days. When it expires, you have the option to cancel your subscription.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "El resultado de la evaluación fue fabuloso.",
+      "back": "The assessment came back as outstanding.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Nos evaluaron durante cinco días antes de tomar la decisión final.",
+      "back": "We were assessed for 5 days before they made their final decision.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Te evaluarán a diario hasta que la formación llegue a un final.",
+      "back": "You will be assessed daily, until the training comes to an end.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "Fue una prueba de fuerza, pero logré terminarla.",
+      "back": "It was a real test of strength, but I managed to finish it.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "Resultó ser una prueba de fuerza de principio a fin.",
+      "back": "It proved to be a test of strength from start to finish.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "La prueba midió nuestra fuerza, pero la superamos.",
+      "back": "The try-out tested our strength but we got through.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "Fue una verdadera prueba para medir su iniciativa, pero a ella se le ocurrió una fantástica solución.",
+      "back": "It was a real test of her initiative, but she came up with a brilliant solution.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "Pusimos a prueba sus iniciativas y salieron victoriosos.",
+      "back": "We tested their initiative and they came out on top.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "La crisis ha puesto a prueba su iniciativa (de ella).",
+      "back": "The crisis proved a test of her initiative.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "¡Enviar a mi marido a su despedida de soltero fue una verdadera prueba de su lealtad!",
+      "back": "Sending my husband away on his stag do was a real test of his loyalty!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "Fue una verdadera prueba de lealtad cuando mi novia se fue a Ibiza sola.",
+      "back": "It was a real test of loyalty when my girlfriend went to Ibiza alone.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "Ayer probé su lealtad preguntándole si Cameron Diaz era más bonita que yo.",
+      "back": "I tested his loyalty yesterday asking him if Cameron Diaz was prettier than me.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "Fue una verdadera prueba de su fortaleza que ella no se rindiera.",
+      "back": "It was a true test of her character that she didn't give in.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "¿Cuál es la verdadera prueba de fortaleza para comprobar el carácter de una persona?",
+      "back": "What is the true test of a person's character?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "Al haberlo puesto en esa posición, sentí que estaba comprobando su carácter.",
+      "back": "Putting him in that position, I felt tested his character.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "Todo este ejercicio ha sido una prueba de mi determinación.",
+      "back": "This whole exercise has been a test of my resolve.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "Todos los sacerdotes experimentan una prueba de fe en algún momento.",
+      "back": "All priests experience a test of faith at some point.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "Los trágicos eventos han supuesto una prueba de su determinación (de él).",
+      "back": "The tragic events proved a test of his resolve.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "Su test de embarazo resultó ser negativo. ¡Estaba tan aliviada!",
+      "back": "Her pregnancy test came back negative. She was so relieved!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "Me hice el test de embarazo y resultó ser... ¡positivo!",
+      "back": "I took the pregnancy test and it came back... positive!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "¡No entiendo por qué los tests de embarazo son tan caros!",
+      "back": "I don't understand why pregnancy tests are so expensive!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "Nos sometieron a un test psicológico antes de ser aceptados en el ensayo.",
+      "back": "We were given a psychological test before being accepted onto the trial.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "Durante el ensayo clínico nos sometieron a un test psicológico.",
+      "back": "During the clinical trial they gave us a psychological test.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "¿Tuviste que hacer un test psicológico? ¿Cómo es?",
+      "back": "Did you have to do a psychological test? What's it like?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "La prueba de alergia reveló que soy alérgica a la piña.",
+      "back": "The allergy test revealed I am allergic to pineapples.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "Fue a hacerse una prueba de alergia para ver si era alérgica al pescado.",
+      "back": "She went for an allergy test to see if she's allergic to fish.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Estoy esperando el resultado de mis pruebas de alergia.",
+      "back": "I'm waiting for my allergy test results.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "Su test de personalidad reveló que él tenía profundos problemas psicológicos.",
+      "back": "The personality test revealed he had deep psychological issues.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "¡No hay manera de que yo haga un test de personalidad!",
+      "back": "There's no way I would do a personality test!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "Todos tuvieron que hacer un test de personalidad como parte de su terapia.",
+      "back": "They all had to sit a personality test as part of their therapy.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "Estoy 100% en contra de las pruebas en animales.",
+      "back": "I am 100% against animal testing.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "¿Cómo puede alguien estar a favor de las pruebas en animales? No lo entiendo.",
+      "back": "How can anyone be for animal testing? I don't understand it.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "Las pruebas en animales son un tema controvertido.",
+      "back": "Animal testing is a controversial issue.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "Él está en esa etapa de su carrera en la que no tiene nada que demostrar.",
+      "back": "He's at that stage in his career where he's got nothing to prove.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "Como dice Pete, ¡no tiene nada que demostrar!",
+      "back": "As Pete says, he's got nothing to prove!",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "Son tan famosos que no tienen nada que demostrar.",
+      "back": "They're so famous they've got nothing to prove.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "Ella probó su inocencia en el tribunal y le retiraron los cargos.",
+      "back": "She proved her innocence in court and they dropped the charges.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "Has probado tu inocencia con éxito frente al jurado.",
+      "back": "You've proved your innocence successfully in front of the jury.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "A él le llevó un tiempo probar su inocencia, ¡pero finalmente lo hizo!",
+      "back": "It took a while for him to prove his innocence but he finally did it!",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "Finalmente resultó ser muy arriesgado, por lo que no seguimos adelante.",
+      "back": "In the end it proved too great a risk and we didn't go ahead with it.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "Irse al extranjero con 17 niños de 5 años resultó ser un gran riesgo.",
+      "back": "Going abroad with 17 5-year-olds proved too great a risk.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "Dijeron que resultaba ser un gran riesgo y que no valía la pena hacerlo.",
+      "back": "They said it proved too great a risk and wasn't worth doing.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "¡Finalmente se demostró que ella llevaba razón! Fue un gran alivio.",
+      "back": "In the end she was proved right! It was such a relief.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "¡Eso probó que él no llevaba razón! Sabía que así sería.",
+      "back": "That proved him wrong! I knew it would.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "¡Me encanta que se demuestre que llevo razón!",
+      "back": "I love being proved right!",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "¡Sólo lo hice para demostrar que estaba en lo cierto!",
+      "back": "I only did it to prove a point!",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "Creo que él demostró que estaba en lo cierto. ¡Ya puede dejarlo!",
+      "back": "I think he's proved his point. He can drop it now!",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "Ok, ok, has demostrado estar en lo cierto. ¡Ahora olvidémoslo y sigamos!",
+      "back": "Ok, ok, you've proved your point. Now let's just forget about it and move on!",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "¿Cómo conseguiste catear el examen esta vez?",
+      "back": "How did you manage to flunk the exam this time?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Cuando mi hermano escuchó que había cateado su examen, rompió a llorar.",
+      "back": "When my brother heard he had flunked his exam, he burst into tears.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "La pobre Shelley cateó su examen. ¡Había estudiado tanto!",
+      "back": "Poor Shelley flunked her exam. She had studied so hard!",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Ella volverá a hacer la prueba la semana que viene. Realmente espero que le salga bien.",
+      "back": "She's retaking the test next week. I really hope she does well.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "Hice la prueba de nuevo y me fue mucho mejor. Estaba muy satisfecho.",
+      "back": "I redid the test and did much better. I was so pleased.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "Una vez que vuelvas a hacer el examen, te saldrá genial. ¡Tú espera y verás!",
+      "back": "Once you retake the exam you'll do brilliantly. Just you wait and see!",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Suspendí el examen y tuve que hacer la recuperación en septiembre.",
+      "back": "I failed the exam and had to do the resit in September.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "¿Toda la clase tuvo que recuperar el examen? ¡Creo que tiene que haber habido un error en alguna parte!",
+      "back": "The whole class had to do a resit? I think there must have been a mistake somewhere!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "¿Estás nervioso por la recuperación del examen? ¡No lo estés!",
+      "back": "Are you nervous about the resit? Don't be!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "¡No tengo ninguna duda de que vas a clavar el examen!",
+      "back": "I have no doubt whatsoever that you'll ace the exam!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Brian clavó el examen como siempre. ¡Es repugnante!",
+      "back": "Brian aced the exam as usual. It's sickening!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "¡Has clavado cada examen que has hecho! ¿Por qué estás preocupado?",
+      "back": "You've aced every exam you've ever done! Why are you worried?",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Ella aprobó el examen con la gorra y salió a celebrarlo.",
+      "back": "She passed the exam with flying colours and went out to celebrate.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Se enteraron de que habían aprobado el examen con la gorra y se quedaron muy aliviados.",
+      "back": "They found out they had passed the exam with flying colours and were so relieved.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "Estoy segura de que aprobarás con la gorra. ¡Sólo espera y verás!",
+      "back": "I'm sure you'll pass with flying colours. Just you wait and see!",
+      "sourcePage": 45
+    }
+  ]
+}

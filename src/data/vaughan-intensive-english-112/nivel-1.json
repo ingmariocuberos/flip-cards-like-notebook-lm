@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-112",
+  "bookTitle": "Libro 112",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Tengo que hacer un examen mañana, ¡pero es muy fácil!",
+      "back": "I have to do a test tomorrow, but it's easy!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Hacemos un examen antes de terminar cada curso. ¡Es tan difícil!",
+      "back": "We do a test before finishing each course. It's so difficult!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "Ellos tienen que hacer un examen antes de terminar el curso.",
+      "back": "They have to do a test before finishing the course.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Tengo un examen mañana. Estoy muy preocupada.",
+      "back": "I have a test tomorrow. I'm so worried.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "Estoy muy nervioso por el examen que tengo más tarde.",
+      "back": "I'm really nervous about the test I have later.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "Estoy preocupada por el examen que tengo la semana que viene porque quiero hacerlo bien.",
+      "back": "I'm worried about the test I have next week, as I want to do well.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Hacemos un examen cada trimestre. Es muy difícil.",
+      "back": "We take a test every term. It's really hard.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Él tiene que hacer un examen al final de cada trimestre.",
+      "back": "He has to take a test at the end of every term.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "Ellos van a hacer el examen al final del trimestre.",
+      "back": "They're going to take the test at the end of the term.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Nuestro profesor va a ponernos un examen mañana sobre los verbos irregulares.",
+      "back": "Our teacher will give us a test tomorrow on the irregular verbs.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Te voy a poner un examen de las capitales.",
+      "back": "I'll give you a test on the capital cities.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "¡No nos pongas un examen de eso, señorita! ¡Por favor, no lo hagas!",
+      "back": "Don't give us a test on that, Miss! Please don't!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Voy a hacer un examen mañana. ¡Estoy tan nerviosa!",
+      "back": "I'm sitting a test tomorrow. I'm so nervous!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "Ella va a hacer un examen más tarde. Espero que le vaya bien.",
+      "back": "She's sitting a test later on. I hope she does well.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "¿Vas a hacer el examen hoy o mañana?",
+      "back": "Are you sitting the test today or tomorrow?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "Presta atención, ¡te pondré a prueba luego!",
+      "back": "Pay attention, I'll test you later!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Él lo pondrá a prueba más tarde con su pronunciación.",
+      "back": "He will test him on his pronunciation later.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Nos examinarán de todo el nuevo material a final de año.",
+      "back": "They will test us on all the new material at the end of the year.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Necesito ponerme a prueba con el tiempo pasado.",
+      "back": "I need to test myself on the past tense.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "Deberías ponerte a prueba con el tiempo futuro.",
+      "back": "You should test yourself on the future tense.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "¡Pongámonos a prueba con el presente continuo!",
+      "back": "Let's test ourselves on the present continuous!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "Van a probar la estructura más tarde para ver si es lo suficientemente fuerte.",
+      "back": "They're going to test the structure later to see if it's strong enough.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "(Él) Va a probar el nuevo programa la semana que viene para ver si funciona.",
+      "back": "He'll test the new programme next week to see if it works.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "¿Puedes probar la máquina por mí para ver si funciona correctamente?",
+      "back": "Can you test the machine for me to see if it's working properly?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Van a analizar las muestras.",
+      "back": "They're going to test the samples.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "¿Analizarán las muestras de sangre?",
+      "back": "Will they test the blood samples?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "¿Me estás diciendo que analizan las muestras de orina?",
+      "back": "Are you telling me they test urine samples?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "¡Te lo advierto! ¡No pongas a prueba mi paciencia!",
+      "back": "I'm warning you! Don't test my patience!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "¡No pongas a prueba mi paciencia! Si lo haces te arrepentirás...",
+      "back": "Don't test my patience! If you do you'll be sorry...",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "No pongas a prueba mi paciencia. ¡Te lo advierto!",
+      "back": "Don't test my patience. I'm warning you!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "—¡De verdad espero aprobar el examen! —¡Estoy seguro de que aprobarás!",
+      "back": "—I really hope I pass the test! —I'm sure you will pass!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "Sin duda, él va a aprobar el examen.",
+      "back": "He is definitely going to pass the test.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "Si estudian mucho, aprobarán.",
+      "back": "If they study hard, they will pass.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "—¡Espero no suspender el examen! —Seguro que no suspenderás.",
+      "back": "—I really hope I don't fail the test! —You definitely won't fail.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "¡Estoy seguro de que no suspenderemos el examen!",
+      "back": "I'm sure we won't fail the exam!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "Ella suspenderá el examen si no estudia.",
+      "back": "She will fail the test if she doesn't study.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "La señorita Hicks devolverá los exámenes el miércoles.",
+      "back": "Miss Hicks will give back the tests on Wednesday.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "La profesora devuelve los exámenes a sus estudiantes después de cada examen.",
+      "back": "The teacher gives back the tests to her students after every exam.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "Nos devolverán los exámenes mañana.",
+      "back": "We will get back the tests tomorrow.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "¡No hagas trampas en el examen! ¡Se lo diré a la señorita Hicks!",
+      "back": "Don't cheat on the test! I'll tell Miss Hicks!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "Espero que no hagas trampas en el examen como la última vez.",
+      "back": "I hope you don't cheat on the test like last time.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Para de hacer trampas en los exámenes. ¡No es justo!",
+      "back": "Stop cheating on the tests. It's not fair!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "Ella no aprobará el examen. ¡Qué lástima!",
+      "back": "She won't pass the test. It's a shame!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Él no aprobará el examen. No está listo.",
+      "back": "He won't pass the test. He just isn't ready.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "¿No aprobarás? ¿Cómo lo sabes?",
+      "back": "You won't pass? How do you know?!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "Estoy revisando las máquinas para ver si funcionan.",
+      "back": "I'm checking the machines to see if they work.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "(Él) Está revisando la estructura para ver si es lo suficientemente fuerte.",
+      "back": "He's checking the structure to see if it's strong enough.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "Si tienes tiempo, ¿revisarás que todas las fotocopiadoras estén funcionando?",
+      "back": "If you have time, will you check that all the photocopiers are working?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "En cada revisión médica analizan tu sangre.",
+      "back": "In every medical check-up they analyse your blood.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "¿Por qué necesitan analizar la orina?",
+      "back": "Why do they need to analyse your urine?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "¡Se analiza todo para comprobar que todo está funcionando bien!",
+      "back": "They analyse everything to see that it's all working OK!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "Evalúan a todos los alumnos cada trimestre.",
+      "back": "They evaluate all the students every term.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "¡Espero que no nos evalúen esta semana!",
+      "back": "I hope they don't evaluate us this week!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "Están evaluando la situación.",
+      "back": "They are evaluating the situation.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "—¿Con qué frecuencia examinan a los alumnos? —Los examinan cada mes.",
+      "back": "—How often do they examine the students? —They examine them every month.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "¿Van a examinarnos al final del curso?",
+      "back": "Are they going to examine us at the end of the course?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "¿Examinarán los resultados al final?",
+      "back": "Will they examine the results at the end?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "Nos van a poner un examen al final de la clase.",
+      "back": "They are going to quiz us at the end of the class.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "Espero que no nos hagan un examen sobre esto luego.",
+      "back": "I hope they don't quiz us about this later.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "Al final de la clase habrá un examen.",
+      "back": "At the end of the class there will be a quiz.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Los científicos pueden probar la teoría del Big bang.",
+      "back": "Scientists can prove the big bang theory.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "Para probar la teoría tienes que mostrar tus cálculos.",
+      "back": "To prove the theory you must show your calculations.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Los científicos son capaces de probar la teoría de la relatividad.",
+      "back": "Scientists are able to prove the theory of relativity.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "¡No creo que puedas vencerme en una carrera! ¡Pruébalo!",
+      "back": "I don't believe you could beat me in a race! Prove it!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "¿Dices que el mundo es redondo? ¡Pruébalo!",
+      "back": "You say the world is round? Prove it!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "¡Si de verdad crees que la Tierra es plana, entonces pruébalo!",
+      "back": "If you really think the Earth is flat, then prove it!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "Probarán que es cierto.",
+      "back": "They will prove it to be true.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "No, no lo harán. ¡Probarán que es falso!",
+      "back": "No they won't. They will prove it to be false!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "¿Crees que se probará que es cierto finalmente?",
+      "back": "Do you think it will prove true in the end?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "¡Espero que demuestren que él es culpable!",
+      "back": "I hope they prove him guilty!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "De verdad que espero que demuestren que ella es inocente.",
+      "back": "I really hope they prove her innocent.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "No me importa si demuestran que él es culpable o inocente.",
+      "back": "I don't care if they prove him guilty or innocent.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Resulta que es verdad.",
+      "back": "It turns out to be true.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "Resulta que es totalmente falso.",
+      "back": "It turns out it's all totally false.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "Resulta que la teoría es correcta.",
+      "back": "It turns out the theory is correct.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "El resultado del análisis de anemia (de ella) dio positivo.",
+      "back": "She tested positive for anemia.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Su resultado sobre la enfermedad dio positivo. ¡Pobre chico!",
+      "back": "He tested positive for the disease. Poor guy!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Espero que su análisis de tuberculosis (de él) no dé positivo.",
+      "back": "I hope he doesn't test positive for tuberculosis.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "El resultado del análisis de anemia (de ella) dio negativo.",
+      "back": "She tested negative for anemia.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "Nuestros resultados del análisis sobre la malaria dieron negativo, ¡menos mal!",
+      "back": "We tested negative for malaria, thank goodness!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "El resultado del análisis de diabetes de mi madre dio negativo.",
+      "back": "My mother tested negative for diabetes.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "El resultado de la prueba de alcoholemia dio negativo.",
+      "back": "He tested negative after the alcohol test.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Le hicieron (a ella) un análisis de alcoholemia y dio positivo. ¡Está en apuros!",
+      "back": "They tested her and she tested positive for alcohol. She's in trouble!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "Su análisis de alcoholemia dio positivo. ¡Él está en grandes apuros!",
+      "back": "The alcohol test tested positive. He's in big trouble.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "Su análisis de drogas (de él) dio positivo. Está en un gran problema.",
+      "back": "His drug test was positive. He is in huge trouble.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "Él dio negativo en el análisis de drogas, menos mal.",
+      "back": "He tested negative in the drug test, thank goodness.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "El famoso ciclista dio positivo en el análisis de drogas.",
+      "back": "The famous cyclist tested positive in the drugs test.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Creo que ella no superará la prueba de detección de mentiras.",
+      "back": "I think she will fail a lie detector test.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "Espero pasar la prueba de detección de mentiras.",
+      "back": "I hope I pass the lie detector test.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Mañana le harán una prueba de detección de mentiras.",
+      "back": "They will give her a lie detector test tomorrow.",
+      "sourcePage": 17
+    }
+  ]
+}
