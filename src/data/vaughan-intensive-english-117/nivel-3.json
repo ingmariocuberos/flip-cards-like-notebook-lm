@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-117",
+  "bookTitle": "Libro 117",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "Si guardas la mermelada bien, no se enmohece.",
+      "back": "If you preserve jam correctly, it doesn't get mouldy.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-002",
+      "front": "Si no protegemos nuestros hábitats naturales, ciertas especies protegidas desaparecerán.",
+      "back": "If we don't preserve our natural habitats, certain protected species get wiped out.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-003",
+      "front": "Si las tradiciones no se preservan, finalmente se perderán.",
+      "back": "If traditions aren't preserved, they eventually get lost.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-004",
+      "front": "Si no conservamos los edificios históricos ahora, las futuras generaciones no podrán apreciarlos.",
+      "back": "If we don't preserve historical buildings now, future generations won't be able to appreciate them.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-005",
+      "front": "La vieja estructura se caerá a pedazos si no somos capaces de preservarla.",
+      "back": "The old structure will crumble away if we aren't able to preserve it.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-006",
+      "front": "Si no son capaces de mantener la paz, habrá otra guerra.",
+      "back": "If they aren't able to preserve the peace, there will be another war.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-007",
+      "front": "Podrían proteger los edificios históricos mejor si hubiera más financiación.",
+      "back": "They would be able to preserve historical buildings better if there were more funding.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-008",
+      "front": "Si hubiera más concienciación, sería más fácil preservar las tradiciones locales.",
+      "back": "If there were more awareness, it would be easier to preserve the local traditions.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-009",
+      "front": "Preservar las especies protegidas sería más fácil si pudiéramos prohibir la caza.",
+      "back": "Preserving protected species would be easier if we could ban hunting.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-010",
+      "front": "Podríamos haber preservado los artefactos mejor si hubiéramos tenido más financiación.",
+      "back": "We would have been able to preserve the artifacts better if we had had more funding.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-011",
+      "front": "Podrían haber preservado la especie si hubiera habido más concienciación.",
+      "back": "They could have preserved the species if there had been more awareness.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-012",
+      "front": "La comida se habría preservado mejor si hubiéramos utilizado un recipiente hermético.",
+      "back": "The food would have been better preserved if we had used an air-tight container.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-013",
+      "front": "¿Cuál es la diferencia entre mermelada y confitura?",
+      "back": "What's the difference between jams and preserves?",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-014",
+      "front": "En inglés americano, «preserves» describe todo tipo de mermelada y jalea.",
+      "back": "In American English \"preserves\" describes all jams and jellies.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-015",
+      "front": "En inglés británico, «preserves» se usa para mermeladas con alto contenido de fruta y como un término de marketing.",
+      "back": "In British English \"preserves\" is used for high-fruit content jams and as a marketing term!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-016",
+      "front": "Si me presionas, voy a sufrir el bloqueo del escritor.",
+      "back": "If you pressure me, I'm going to get writer's block.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-017",
+      "front": "Ella presionó tanto a Jim que al final se rindió y le dio el dinero.",
+      "back": "She pressured Jim so much that he eventually gave in and gave her the money.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-018",
+      "front": "Se sintió presionada para terminar el trabajo, así que se quedó en la oficina hasta medianoche.",
+      "back": "She felt pressured to get the work done so she stayed in the office until midnight.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-019",
+      "front": "(Ella) Presionó a sus padres hasta que cedieron y le compraron un gatito.",
+      "back": "She put pressure on her parents until they gave in and bought her a kitten.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-020",
+      "front": "Su jefe le presionó tanto que se sentía constantemente estresado.",
+      "back": "His boss put so much pressure on him that he constantly felt stressed.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-021",
+      "front": "Nos presionaron tanto que al final cedimos.",
+      "back": "They put so much pressure on us that eventually we caved in.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-022",
+      "front": "Estamos sometidos a mucha presión para acabar esto.",
+      "back": "We're under a lot of pressure to get this done.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-023",
+      "front": "Estaba sometido a mucha presión por parte de sus padres para casarse con Lorna.",
+      "back": "He was under a lot of pressure from his parents to get married to Lorna.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-024",
+      "front": "Estaba sometido a mucha presión por parte de mi novia, ¡así que al final cedí y le pedí la mano!",
+      "back": "I was under so much pressure from my girlfriend that eventually I caved in and proposed!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-025",
+      "front": "¡Tenemos que presionar para que pare de sangrar!",
+      "back": "We need to apply pressure to stop him bleeding!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-026",
+      "front": "Si presionas esta zona, aliviará el dolor.",
+      "back": "If you apply pressure to this area, it will relieve the pain.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-027",
+      "front": "Presionar un músculo distendido puede aliviar el dolor.",
+      "back": "Applying pressure to a strained muscle can help ease the pain.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-028",
+      "front": "Tu tensión es demasiado alta. Necesitas reducir la cafeína.",
+      "back": "Your blood pressure is far too high. You need to cut down on caffeine.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-029",
+      "front": "¡La presión atmosférica en la cabina está cayendo!",
+      "back": "The air pressure in the cabin is dropping!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-030",
+      "front": "Hay una zona de baja presión sobre el sur del país.",
+      "back": "There is an area of low pressure over the south of the country.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-031",
+      "front": "¡Propongo un brindis!",
+      "back": "I propose a toast!",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-032",
+      "front": "Él propuso ciertas fechas límite para tener las cosas hechas.",
+      "back": "He proposed certain deadlines to have things done.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-033",
+      "front": "¿Propones que lo hagamos todo esto nosotros mismos?",
+      "back": "Are you proposing that we do this all ourselves?",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-034",
+      "front": "Él sugirió una manera más rápida de obtener los mismos resultados.",
+      "back": "He suggested a quicker way to obtain the same results.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-035",
+      "front": "Ella sugirió ir de vacaciones de esquí, pero yo propuse una semana en el Caribe.",
+      "back": "She suggested going on a ski holiday, but I proposed a week in the Caribbean.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-036",
+      "front": "Sugirieron usar una tarta falsa en vez de apoquinar por una de verdad.",
+      "back": "They suggested using a fake cake, instead of forking out for a real one.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-037",
+      "front": "Pretendo hacerlo yo mismo y no dejaré que me paren.",
+      "back": "I intend to do it by myself and I won't let anyone stop me.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-038",
+      "front": "Ella pretende salir a las seis y así tendrá tiempo para coger el vuelo.",
+      "back": "She intends to be out by 6 and that way she'll have time to catch her flight.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-039",
+      "front": "Ellie pretendía decírselo a él, pero se le olvidó por completo.",
+      "back": "Ellie intended to tell him but it totally slipped her mind.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-040",
+      "front": "¡Él me pidió la mano anoche debajo de la cascada!",
+      "back": "He proposed to me last night, under the waterfall!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-041",
+      "front": "¡Estaba más que encantada de que él por fin le pidiera la mano!",
+      "back": "She was over the moon that he finally proposed!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-042",
+      "front": "¡Se armó de valor para pedirle la mano y ella dijo que sí!",
+      "back": "He plucked up the courage to propose and she said yes!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-043",
+      "front": "Pretendían ir solos, pero yo propuse hacer una cita doble.",
+      "back": "They intended to go alone, but I proposed going on a double date.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-044",
+      "front": "Sugiero mirar otras opciones antes de apoquinar.",
+      "back": "I suggest looking at other options before forking out.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-045",
+      "front": "¡Estoy encantada de que por fin se armara de valor para pedirme la mano!",
+      "back": "I'm over the moon that he finally plucked up the courage to propose!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-046",
+      "front": "A pesar de la ausencia del director general, vamos a continuar.",
+      "back": "In spite of the CEO's absence, let's proceed.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-047",
+      "front": "Ahora parece muy improbable que la propuesta salga adelante.",
+      "back": "The proposal is now looking very unlikely to proceed.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-048",
+      "front": "Necesitamos continuar, pero, ¿cómo podemos si no disponemos de ninguno de los materiales?",
+      "back": "We need to proceed, but how can we if we don't have any of the materials available?",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-049",
+      "front": "Sr. Donald Harper, por favor, diríjase directamente a la puerta de embarque.",
+      "back": "Mr. Donald Harper, please proceed directly to the boarding gate.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-050",
+      "front": "Señores clientes, por favor, diríjanse a las cajas. La tienda cerrará en diez minutos.",
+      "back": "All remaining shoppers, please proceed to check-out. The store will be closing in 10 minutes.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-051",
+      "front": "Los pasajeros con niños o bebés, por favor, diríjanse a los mostradores de facturación.",
+      "back": "Passengers with children or infants, please proceed to the check-in desk.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-052",
+      "front": "En este tipo de asunto tan delicado, tenemos que proceder con precaución.",
+      "back": "In this type of sensitive matter, we have to proceed with caution.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-053",
+      "front": "La carretera es traicionera más adelante. Procedan con precaución.",
+      "back": "The road up ahead is treacherous. Proceed with caution.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-054",
+      "front": "Ella se pone puntillosa cuando no se sale con la suya. Yo procedería con cuidado si fuera tú.",
+      "back": "She gets prickly when she doesn't get her way. I'd proceed with caution if I were you.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-055",
+      "front": "Los procedimientos legales discurrieron sin ningún problema.",
+      "back": "The court proceedings went along without a hitch.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-056",
+      "front": "Aunque puede que lo encuentres aburrido, es de vital importancia que sigas el procedimiento rutinario.",
+      "back": "Although you may find it tedious, it's of vital importance to follow routine procedure.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-057",
+      "front": "Sé que da miedo, pero, aunque sea peligroso, este procedimiento podría salvarte la vida.",
+      "back": "I know it's scary but, although it's dangerous, this procedure could save your life.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-058",
+      "front": "¿A qué se destinará la recaudación del evento solidario?",
+      "back": "Where will the proceeds of the charity event go?",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-059",
+      "front": "La recaudación de esta tómbola se destinará a ayudar a niños desfavorecidos de Indonesia.",
+      "back": "The proceeds of this raffle will go to helping disadvantaged children in Indonesia.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-060",
+      "front": "La recaudación de la gala se invertirá de nuevo en la empresa.",
+      "back": "All the proceeds of the ball will be reinvested back into the company.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-061",
+      "front": "Todo el mundo se beneficiará de una idea como ésta.",
+      "back": "Everyone will profit from an idea like this.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-062",
+      "front": "Al traerle, nuestra intención es que todo el mundo se beneficie de su experiencia.",
+      "back": "By bringing him in, our aim is that everyone will profit from his expertise.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-063",
+      "front": "Da asco verla beneficiarse de los errores de los demás.",
+      "back": "It's sickening to watch her profiting from other people's mistakes.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-064",
+      "front": "Si nos sale bien la jugada podríamos obtener muchos beneficios de este trato.",
+      "back": "If we play our cards right we could make a hefty profit off this deal.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-065",
+      "front": "Obtuvimos muchos beneficios el año pasado: ingresamos el 15% más que el año pasado.",
+      "back": "We made a tidy profit last year: we brought home 15% more than last year.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-066",
+      "front": "Él obtuvo muchos beneficios vendiendo trastos que encontraba en contenedores como si fueran antigüedades.",
+      "back": "He made a handsome profit selling junk he found in skips and selling them as antiques.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-067",
+      "front": "Somos una empresa estrictamente sin ánimo de lucro.",
+      "back": "We are strictly a non-profit organization.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-068",
+      "front": "Creía que estaba claro que llevamos una empresa con ánimo de lucro.",
+      "back": "I thought it was clear that we are running a for-profit organization.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-069",
+      "front": "Una pequeña parte de nuestra empresa es sin ánimo de lucro, pero el resto busca beneficios.",
+      "back": "A small part of our company is non-profit but the rest is profit seeking.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-070",
+      "front": "La cuenta de pérdidas y ganancias es lo que más le interesa (a él).",
+      "back": "The profit and loss account is what interests him most.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-071",
+      "front": "¿Qué narices significa 'pérdidas y ganancias'?",
+      "back": "What does \"profit and loss\" even mean?",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-072",
+      "front": "Una cuenta de pérdidas y ganancias es un documento financiero que muestra los ingresos y gastos de una empresa.",
+      "back": "A profit and loss account is a financial document that shows the revenues and expenditures of a company.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-073",
+      "front": "Si vuelvo a oír las palabras 'margen de beneficio' en estas reuniones, me voy a volver loco.",
+      "back": "If I hear the words \"profit margin\" in these meetings again, I'm going to go crazy.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-074",
+      "front": "¿Por qué? ¿Qué tiene de malo decir 'margen de beneficio'?",
+      "back": "Why? What's wrong with saying \"profit margin\"?",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-075",
+      "front": "'Margen de beneficios' es sólo una expresión de moda. ¡¿Por qué no dice la gente simplemente 'porcentaje de beneficios'?!",
+      "back": "Profit margin is a buzz word. Why don't people just say \"profit percentage\"?!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-076",
+      "front": "¡Los tramposos no prosperan!",
+      "back": "Cheats never prosper!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-077",
+      "front": "Pensaba que el dicho era 'Los mentirosos no prosperan'.",
+      "back": "I thought the saying was \"Liars never prosper\".",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-078",
+      "front": "¡Eso no viene al caso! ¡Lo único que importa al final es que la gente que se lo merece prospera!",
+      "back": "That's beside the point! All that matters in the end is that the people who deserve to, prosper!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-079",
+      "front": "Las compañías de bajo coste están prosperando en la crisis actual.",
+      "back": "Low cost airlines are prospering in the current crisis.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-080",
+      "front": "Nunca pensé que fuéramos a triunfar con una idea tan sencilla.",
+      "back": "I never thought we would be able to prosper from such a simple idea.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-081",
+      "front": "Me alegra oír que después de un año tan difícil como el pasado, su negocio por fin está triunfando.",
+      "back": "I'm glad to hear that after such a difficult year last year his business is finally prospering.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-082",
+      "front": "Daniel está progresando en su nuevo papel como director financiero.",
+      "back": "Daniel is thriving in his new position as finance director.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-083",
+      "front": "Es lo contrario de mí. ¡Progresa con el estrés!",
+      "back": "He's the opposite of me. He thrives on stress!",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-084",
+      "front": "El ciervo volante prosperó en el clima más caluroso.",
+      "back": "The stag beetles thrived in the warmer climate.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-085",
+      "front": "Las orquídeas florecieron en el clima húmedo.",
+      "back": "The orchids flourished in the humid climate.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-086",
+      "front": "Debido al veranillo de San Martín que hemos tenido, nuestras coles de Bruselas han estado floreciendo.",
+      "back": "Due to the Indian summer we've had, our Brussels sprouts have been flourishing.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-087",
+      "front": "Las comunidades florecen cuando los niños prosperan.",
+      "back": "Communities flourish when children thrive.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-088",
+      "front": "La riqueza y la prosperidad no traen necesariamente la felicidad.",
+      "back": "Wealth and prosperity don't necessarily bring happiness.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-089",
+      "front": "Él rechazó la riqueza y la prosperidad y eligió un camino más sencillo en la vida.",
+      "back": "He rejected wealth and prosperity and chose a simpler path in life.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-090",
+      "front": "¡Te deseamos felicidad y prosperidad!",
+      "back": "We wish you happiness and prosperity!",
+      "sourcePage": 73
+    }
+  ]
+}
