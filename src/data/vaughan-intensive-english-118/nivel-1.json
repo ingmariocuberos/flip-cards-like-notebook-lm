@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-118",
+  "bookTitle": "Libro 118",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Te voy a examinar la rodilla.",
+      "back": "I'm going to examine your knee.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Me van a examinar la lesión.",
+      "back": "They're going to examine my injury.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "Le vamos a examinar la lesión de la mano (a ella).",
+      "back": "We're going to examine her hand injury.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Van a examinar las pruebas.",
+      "back": "They're going to examine the evidence.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "El equipo va a examinar la escena del crimen.",
+      "back": "The team has to examine the crime scene.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "La policía está examinando las pruebas.",
+      "back": "Police are examining the evidence.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Están examinando los resultados.",
+      "back": "They're examining the results.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Están examinando los datos.",
+      "back": "They're examining the data.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "Están examinando el comportamiento de los sujetos.",
+      "back": "They're examining the subjects' behavior.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "El joyero está examinando las joyas ahora mismo.",
+      "back": "The jeweler is examining the jewels right now.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "El anticuario está examinando las antigüedades ahora mismo.",
+      "back": "The antiques dealer is examining the antiques right now.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "El mecánico está examinando el coche ahora mismo.",
+      "back": "The mechanic is examining the car right now.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Están examinando las pruebas detenidamente.",
+      "back": "They're examining the evidence closely.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "Estamos examinando su comportamiento (de él) detenidamente.",
+      "back": "We're examining his behavior closely.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "Él está examinando los datos detenidamente.",
+      "back": "He's examining the data closely.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "¡Disculpa el desorden!",
+      "back": "Excuse the mess!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Disculpa el desorden. ¡Tengo que organizar!",
+      "back": "Excuse the mess. I need to tidy up!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Disculpa el desorden, ¡tengo que arreglar esta habitación!",
+      "back": "Excuse the mess, I need to tidy this room up!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Discúlpale, por favor, solamente está bromeando.",
+      "back": "Please excuse him, he's only joking.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "Discúlpala, por favor, está un poco estresada.",
+      "back": "Please excuse her, she's a bit stressed.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "Discúlpalos, por favor, ¡están un poco borrachos!",
+      "back": "Please excuse them, they're a bit drunk!",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "Por favor, disculpen la molestia.",
+      "back": "Please excuse the inconvenience.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "Por favor, disculpen cualquier molestia.",
+      "back": "Please excuse any inconvenience.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "Por favor, disculpen cualquier molestia causada (por esto).",
+      "back": "Please excuse any inconvenience caused (by this).",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "No hay excusa para este comportamiento.",
+      "back": "There's no excuse for this behavior.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "No hay excusa para este retraso.",
+      "back": "There's no excuse for this delay.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "No hay excusa para este desorden.",
+      "back": "There's no excuse for this mess.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "No me pongas excusas, ¡hazlo!",
+      "back": "Don't give me excuses, just do it!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "Deja de ponerme excusas, ¡haz tu trabajo!",
+      "back": "Stop giving me excuses, just do your work!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "No quiero excusas, ¡termínalo!",
+      "back": "I don't want excuses, just finish it!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "¡Prepárense para un retraso!",
+      "back": "Expect a delay!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "¡Prepárate para que haya mucha gente!",
+      "back": "Expect a lot of people!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "¡Prepárate para lo inesperado!",
+      "back": "Expect the unexpected!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "¿Esperas algún problema?",
+      "back": "Do you expect any problems?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "¿Espera él más dinero?",
+      "back": "Does he expect more money?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "¿Esperan algún cambio?",
+      "back": "Do they expect any changes?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "Espero una llamada telefónica.",
+      "back": "I'm expecting a phone call.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "Esperamos a unos amigos para cenar.",
+      "back": "We're expecting some friends for dinner.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "Él espera un aumento de sueldo el año que viene.",
+      "back": "He's expecting a raise next year.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "Está embarazada.",
+      "back": "She's expecting.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "Mi hermana está embarazada.",
+      "back": "My sister's expecting.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Mi cuñada está embarazada.",
+      "back": "My sister-in-law's expecting.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "¿Esperas invitados?",
+      "back": "Are you expecting company?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "No espero invitados.",
+      "back": "I'm not expecting company.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "Ella espera invitados.",
+      "back": "She's expecting company.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "Esta sustancia explota con facilidad.",
+      "back": "This substance explodes easily.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "Este recipiente no explota en el microondas.",
+      "back": "This container doesn't explode in the microwave.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "En las pelis de acción explotan muchas cosas.",
+      "back": "Lots of things explode in action movies.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "¡Corre! ¡Está a punto de explotar!",
+      "back": "Run! It's about to explode!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "¡La bomba está a punto de explotar!",
+      "back": "The bomb's about to explode!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "¡Él está a punto de explotar!",
+      "back": "He's about to explode!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "El precio de la vivienda se está disparando.",
+      "back": "House prices are exploding.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "La demanda de acero se está disparando.",
+      "back": "Demand for steel is exploding.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "El mercado de la vivienda se está desbordando.",
+      "back": "The housing market is exploding.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "El diálogo de esta peli es explosivo.",
+      "back": "The dialogue in this film is explosive.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Él tiene un temperamento explosivo.",
+      "back": "He has an explosive temper.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "Ten cuidado, esta sustancia es muy explosiva.",
+      "back": "Careful, this substance is highly explosive.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "Trabajo con explosivos todos los días.",
+      "back": "I work with explosives every day.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "Almacenamos los explosivos en una habitación especial.",
+      "back": "We store the explosives in a special room.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "Necesitan proteger los explosivos.",
+      "back": "They need to protect the explosives.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Nunca hago ejercicio.",
+      "back": "I never exercise.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "Ella hace mucho ejercicio.",
+      "back": "She exercises a lot.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Él hace un poco de ejercicio.",
+      "back": "He exercises a bit.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "Tienes que ejercitar los hombros.",
+      "back": "You need to exercise your shoulders.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "Él tiene que ejercitar la espalda más.",
+      "back": "He needs to exercise his back more.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "Ella tiene que ejercitar el pie izquierdo.",
+      "back": "She needs to exercise her left foot.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "¿Haces suficiente ejercicio?",
+      "back": "Are you exercising enough?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "Él no hace suficiente ejercicio.",
+      "back": "He isn't exercising enough.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "No estoy de acuerdo, creo que él hace suficiente ejercicio.",
+      "back": "I disagree, I think he is exercising enough.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "¿Hace él suficiente ejercicio?",
+      "back": "Does he get enough exercise?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Él no hace suficiente ejercicio (con «get»).",
+      "back": "He doesn't get enough exercise.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "¿Por qué no hace él suficiente ejercicio?",
+      "back": "Why doesn't he get enough exercise?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Él ejerce su derecho a ser defendido por un abogado.",
+      "back": "He's exercising his right to an attorney.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "¿Va a ejercer usted su derecho a un abogado defensor?",
+      "back": "Are you going to exercise your right to an attorney?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "¿Por qué ella no ejerce su derecho a un abogado defensor?",
+      "back": "Why isn't she exercising her right to an attorney?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "Nuestro país exporta mucho café.",
+      "back": "Our country exports a lot of coffee.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Ese país exporta más de 500.000 toneladas al año.",
+      "back": "That country exports over 500,000 tons a year.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Exportan la mayor parte de su algodón.",
+      "back": "They export the majority of their cotton.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "Exportan petróleo de Oriente Medio.",
+      "back": "They export oil from the Middle East.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "Exportamos hierro de Brasil.",
+      "back": "We export iron from Brazil.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "Exportan algodón de Estados Unidos.",
+      "back": "They export cotton from the United States.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "Brasil exporta mucho hierro a otros países.",
+      "back": "Brazil exports a lot of iron to other countries.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Perú exporta mucho café a otros países latinoamericanos.",
+      "back": "Peru exports a lot of coffee to other South American countries.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "Japón exporta mucho acero a otros países asiáticos.",
+      "back": "Japan exports a lot of steel to other Asian countries.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "La exportación de mascotas exóticas es ilegal.",
+      "back": "The export of exotic pets is illegal.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "La exportación de petróleo a ese país es ilegal.",
+      "back": "The export of oil to that country is illegal.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "La exportación de semillas a ese país es polémica.",
+      "back": "The export of seeds to that country is controversial.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Ellos están exportando más de lo que están importando.",
+      "back": "They're exporting more than they're importing.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "Exportar acero nos aporta mucho dinero.",
+      "back": "Exporting steel makes us a lot of money.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Estamos exportando demasiados recursos.",
+      "back": "We're exporting too many resources.",
+      "sourcePage": 17
+    }
+  ]
+}
