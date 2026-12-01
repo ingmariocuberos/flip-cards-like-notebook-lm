@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-106",
+  "bookTitle": "Libro 106",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "¡Te preocupas mucho, mamá!",
+      "back": "You worry a lot, mum!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "¡Mis padres se preocupan mucho!",
+      "back": "My parents worry a lot!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "¡Helen y John se preocupan mucho!",
+      "back": "Helen and John worry a lot!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "¡Es simpático, pero se preocupa mucho!",
+      "back": "He's nice but he worries a lot!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "Silvia está loca. ¡Se preocupa mucho!",
+      "back": "Silvia is crazy. She worries a lot!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "Mi padre se preocupa mucho, pero es una buena persona.",
+      "back": "My father worries a lot but he's a good person.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Te preocupas demasiado, Mark. ¡Relájate!",
+      "back": "You worry too much, Mark. Relax!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Intenta relajarte, mamá. ¡Te preocupas demasiado!",
+      "back": "Try to relax, mum. You worry too much!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "Nick se preocupa demasiado. ¡Necesita relajarse!",
+      "back": "Nick worries too much. He needs to relax!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Me preocupa cuando no me llamas.",
+      "back": "I worry when you don't call me.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "¿Te preocupa cuando (él) no viene a casa?",
+      "back": "Do you worry when he doesn't come home?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Silvia se preocupa cuando no vengo a casa a tiempo.",
+      "back": "Silvia worries when I don't come home on time.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Me preocupa que él me olvide.",
+      "back": "I worry that he'll forget me.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "Le preocupa que no la acepten.",
+      "back": "She worries that they won't accept her.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "A Chris le preocupa suspender sus exámenes.",
+      "back": "Chris worries that he'll fail his exams.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "Él se preocupa por su trabajo.",
+      "back": "He worries about his job.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Ella se preocupa por el medio ambiente.",
+      "back": "She worries about the environment.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Nos preocupamos por nuestros hijos.",
+      "back": "We worry about our children.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Estoy preocupado por mi amigo Dave.",
+      "back": "I'm worried about my friend Dave.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "Todo el mundo está preocupado por el medioambiente estos días.",
+      "back": "Everyone is worried about the environment these days.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "Dave está preocupado por mí.",
+      "back": "Dave is worried about me.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "¿Por qué estás preocupado por él? ¡Está bien!",
+      "back": "Why are you worried about him? He's fine!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "¿Por qué está preocupada Silvia por sus exámenes?",
+      "back": "Why is Silvia worried about her exams?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "¿Por qué tus padres están preocupados por ti?",
+      "back": "Why are your parents worried about you?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Me preocupo por lo que pasará mañana...",
+      "back": "I worry about what will happen tomorrow...",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "Mi padre está preocupado por lo que está pasando en Libia.",
+      "back": "My dad is worried about what's happening in Libya.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "¿Estás preocupado por lo que va a pasar?",
+      "back": "Are you worried about what's going to happen?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "Se nota que estás preocupado por algo.",
+      "back": "I can tell that you're worried about something.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "Se nota que estás preocupada por algo, Marta.",
+      "back": "We can tell that you're worried about something, Marta.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "Habla conmigo. Se nota que estás preocupado por algo muy serio.",
+      "back": "Talk to me. I can tell that you're worried about something serious.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "¡Por favor, no te preocupes!",
+      "back": "Please, don't worry!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "No te preocupes, Víctor. No es grave.",
+      "back": "Don't worry, Victor. It's not serious.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "No suspenderás los exámenes, Shelley. ¡No te preocupes!",
+      "back": "You won't fail your exams, Shelley. Don't worry!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "—¡Lo siento! —No hay problema. No te preocupes.",
+      "back": "-I'm sorry! -No problem. Don't worry about it!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "—¡Oh, no! No tengo tu dinero. —¡No te preocupes!",
+      "back": "-Oh no! I don't have your money. -Don't worry about it!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "No te preocupes. ¡No tiene importancia!",
+      "back": "Don't worry about it. It's not important!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "¡No deberías preocuparte tanto!",
+      "back": "You shouldn't worry so much!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "No deberías preocuparte tanto por el trabajo.",
+      "back": "You shouldn't worry about your job so much.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "No deberías preocuparte tanto por tus hijos.",
+      "back": "You shouldn't worry about your children so much.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "No te preocupes por el trabajo. ¡Estará bien!",
+      "back": "Don't worry about your job. It'll be fine!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "No deberías preocuparte tanto por el dinero. ¡Estará bien!",
+      "back": "You shouldn't worry about money so much. It'll be fine!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "No te preocupes por la hipoteca. Estará bien.",
+      "back": "Don't worry about the mortgage. It'll be fine.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "Intenta no preocuparte por el dinero. Todo estará bien.",
+      "back": "Try not to worry about money. Everything will be OK.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Todo estará bien, papá. No te preocupes por mí.",
+      "back": "Everything will be OK, dad. Try not to worry about me.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "Intenta no preocuparte por la hipoteca. Todo estará bien.",
+      "back": "Try not to worry about the mortgage. Everything will be OK.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "Él se está preocupando porque ella llega tarde.",
+      "back": "He's getting worried because she's late.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "¿Dónde estás? Estamos preocupándonos porque llegas tarde.",
+      "back": "Where are you? We're getting worried because you're late.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "Se están preocupando por su puesto en la empresa.",
+      "back": "They're getting worried about their position in the company.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "Sabes que tu madre se preocupa muy fácilmente. ¡Por favor, llámala!",
+      "back": "You know your mom gets worried very easily. Please call her!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "Te preocupas muy fácilmente. ¡Intenta relajarte!",
+      "back": "You get worried very easily. Try to relax!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "No le vamos a hablar del plan porque se preocupa con mucha facilidad.",
+      "back": "We aren't going to tell him about the plan because he gets worried very easily.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "Ella suele preocuparse cuando él no llama.",
+      "back": "She usually gets worried when he doesn't call.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "Siempre me preocupo cuando no me llamas.",
+      "back": "I always get worried when you don't call me.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "Él suele preocuparse cuando ella llega tarde.",
+      "back": "He usually gets worried when she's late.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "Me preocuparé si no me devuelve la llamada.",
+      "back": "I'll get worried if he doesn't call me back.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Se preocuparán si se dan cuenta de que el perro no está.",
+      "back": "They'll get worried if they realize that the dog is gone.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "Ella se preocupará si no le devuelves la llamada esta noche.",
+      "back": "She'll get worried if you don't call her back tonight.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "Si él no llama, me preocuparé un poco.",
+      "back": "If he doesn't call, I'll get a bit worried.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "Si se dan cuenta de que el perro no está, se preocuparán un poco.",
+      "back": "If they realize that the dog is gone, they'll get a bit worried.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "Si María no le devuelve la llamada a su madre, ella se preocupará un poco.",
+      "back": "If Mary doesn't call her mom back, she'll get a bit worried.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "¿Estás preocupado por tus exámenes finales?",
+      "back": "Are you worried about your finals?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "¿Está Derek preocupado por sus exámenes finales? Parece preocupado.",
+      "back": "Is Derek worried about his finals? He seems worried.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "¿Están los niños preocupados por sus exámenes finales?",
+      "back": "Are the children worried about their finals?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "¿No estás preocupado por ese sarpullido?",
+      "back": "Aren't you worried about that rash?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "¡Ese sarpullido es asqueroso! ¿No estás preocupado por ello?",
+      "back": "That rash is disgusting! Aren't you worried about it?",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "¿No está ella preocupada por ese sarpullido? ¡Es asqueroso!",
+      "back": "Isn't she worried about that rash? It's disgusting!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "Estás muy preocupado por tu trabajo, ¿no?",
+      "back": "You're really worried about your job, aren't you?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "Kim está preocupada por su trabajo, ¿no? Se nota.",
+      "back": "Kim's worried about her job, isn't she? I can tell.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "Todo el mundo está preocupado por su trabajo, ¿no? Se nota.",
+      "back": "Everyone's worried about their jobs, aren't they? I can tell.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "¿No estás preocupado por el futuro de Billy? No está estudiando.",
+      "back": "Aren't you worried about Billy's future? He isn't studying.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Está preocupada por el futuro de su hijo, ¿no?",
+      "back": "She's worried about her son's future, isn't she?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "—¿Estás preocupado por el futuro de tu hija? —No, estoy preocupado por el futuro de mi hijo.",
+      "back": "-Are you worried about your daughter's future? -No, I'm worried about my son's future.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "¿Estás preocupándote por las facturas?",
+      "back": "Are you getting worried about the bills?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "Frieda está preocupándose por sus facturas, ¿no?",
+      "back": "Frieda's getting worried about her bills, isn't she?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "¿No está (él) preocupándose por sus facturas de teléfono?",
+      "back": "Isn't he getting worried about his telephone bills?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "Estoy preocupado por mi amigo Dave. (con «concerned»)",
+      "back": "I'm concerned about my friend Dave.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Todo el mundo está preocupado por el medioambiente estos días. (con «concerned»)",
+      "back": "Everyone is concerned about the environment these days.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Dave está preocupado por mí. (con «concerned»)",
+      "back": "Dave is concerned about me.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "¿Por qué estás preocupado por ese sarpullido? ¡No es nada!",
+      "back": "Why are you concerned about that rash? It's nothing!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "¿Por qué estás preocupado por los exámenes finales? Todo saldrá bien.",
+      "back": "Why are you concerned about your finals? Everything will be OK.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "¿Por qué están preocupados tus padres por ti? (con «concerned»)",
+      "back": "Why are your parents concerned about you?",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "¡Se nota que estás preocupada por algo, Martha!",
+      "back": "We can tell you're concerned about something, Martha!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Está preocupada por las facturas. Se nota.",
+      "back": "She's concerned about her bills. I can tell.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "¡Se nota que estás preocupado por los exámenes finales!",
+      "back": "I can tell you're concerned about the finals!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "Estás preocupado por el futuro de Billy, ¿no? No te preocupes, estará bien.",
+      "back": "You're concerned about Billy's future, aren't you? Don't worry, it'll be alright.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "Sus padres están preocupados por él, pero yo creo que estará bien.",
+      "back": "His parents are concerned about him but I think he'll be alright.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "Ya sé que estás preocupado, pero estará bien.",
+      "back": "I know you're concerned, but it'll be alright.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Estoy preocupado de que pase algo malo.",
+      "back": "I'm concerned that something bad will happen.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "Le preocupa (a ella) que vaya a pasar algo malo.",
+      "back": "She's concerned that something bad is happening.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "¡¿No estás preocupada por si pasa algo en Libia?!",
+      "back": "Aren't you concerned that something will happen in Libya?!",
+      "sourcePage": 17
+    }
+  ]
+}

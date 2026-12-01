@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-106",
+  "bookTitle": "Libro 106",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "Ella se preocupa siempre por su aspecto.",
+      "back": "She always worries about how she looks.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "Nunca me preocupo por mi aspecto.",
+      "back": "I never worry about how I look.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "Todo el mundo se preocupa por su aspecto. ¡Hasta tú!",
+      "back": "Everyone worries about how they look. Even you!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "¡Estoy muy preocupado por lo que piense Don!",
+      "back": "I'm really worried about what Don thinks!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "¡No estoy preocupado por lo que piensen!",
+      "back": "I'm not worried about what they think!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "Debbie está muy preocupada por lo que piense la gente. ¡Es absurdo!",
+      "back": "Debbie is so worried about what people think. It's silly!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "¿No estás preocupado por lo que opine tu jefe acerca de ti?",
+      "back": "Aren't you worried about what your boss thinks of you?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "Estoy muy preocupado por lo que opine John de mí. ¿Crees que le gusta mi aspecto?",
+      "back": "I'm so worried about what John thinks of me. Do you think he likes how I look?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "Estoy muy preocupada por qué opinará de mí. ¿Qué aspecto tengo?",
+      "back": "I'm really worried about what she'll think of me. How do I look?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "Jessica está muy preocupada por lo que opine la gente de ella.",
+      "back": "Jessica is very worried about what people say about her.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "Estás muy preocupada por lo que diga la gente de ti. ¡Es absurdo!",
+      "back": "You're too worried about what people say about you. It's silly!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "Creo que todo el mundo se preocupa por lo que diga la gente de ellos. ¡Hasta tú!",
+      "back": "I think everyone worries about what people say about them. Even you!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "¡Lo único por lo que se preocupa esa chica es por el aspecto que tiene!",
+      "back": "The only thing that girl worries about is how she looks!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Lo único por lo que te preocupas es por lo que piense tu jefe de ti.",
+      "back": "The only thing you're worried about is what your boss thinks of you.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "Lo único por lo que se preocupa es por su aspecto. ¡Debería preocuparse más por lo que piensa la gente de él!",
+      "back": "The only thing he worries about is how he looks. He should worry more about what people think of him!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Oye, ¡no te preocupes! No nos quedaremos sin dinero.",
+      "back": "Listen, don't worry! We won't run out of money.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "No vamos a quedarnos sin petróleo. ¡No te preocupes por ello!",
+      "back": "We're not going to run out of petrol. Don't worry about it!",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "No te preocupes por quedarte sin gasolina. Hay gasolineras por todas partes.",
+      "back": "Don't worry about running out of gas. There are gas stations everywhere.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "¡Deja de preocuparte por las cosas que no puedes cambiar!",
+      "back": "Stop worrying about things you can't change!",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "Deja de preocuparte por quedarte sin dinero.",
+      "back": "Stop worrying about running out of money.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "Tenemos que decirle (a él) que deje de preocuparse por las cosas que no puede cambiar.",
+      "back": "We have to tell him to stop worrying about things he can't change.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "¡Woh! ¿Por qué te estás rayando? ¡Tranquilízate!",
+      "back": "Woh! Why are you freaking out? Calm down!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "Ella está rayándose. Dile que se calme.",
+      "back": "She's freaking out. Tell her to calm down.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "¿Por qué estás rayándote por algo que no puedes cambiar? ¡Tranquilízate!",
+      "back": "Why are you freaking out about things you can't change? Calm down!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Está muy preocupado por lo que la gente piensa de él. Necesita relajarse.",
+      "back": "He's so worried about what people think of him. He needs to chill out.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "—Estoy muy preocupado por él, ¡llega muy tarde! —¡Relájate!",
+      "back": "-I'm so worried about him, he's really late! -Chill out!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "Necesitas relajarte. Deja de rayarte por la boda.",
+      "back": "You need to chill out. Stop freaking out about the wedding.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "De verdad que necesitas tomártelo con calma. Te estás preocupando demasiado.",
+      "back": "You seriously need to take it easy. You're worrying far too much.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Ella de verdad necesita tomárselo con calma. El tiempo no se nos va a acabar.",
+      "back": "She seriously needs to take it easy. We're not going to run out of time.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Se preocupan por sus niños todo el tiempo. De verdad que necesitan relajarse un poco.",
+      "back": "They worry about their kids all the time. They seriously need to take it easy.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "Él se preocupaba por si algo pudiera pasarles.",
+      "back": "He worried that something might happen to them.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "Ella siempre se preocupaba por si alguien pudiera hacerse daño.",
+      "back": "She always worried that someone might get hurt.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "Nos preocupábamos por si te pudieras hacer daño.",
+      "back": "We worried that you might get hurt.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "No estás tan entregado como cuando te conocí. Eso me preocupa.",
+      "back": "You're not as dedicated as when I met you. That worries me.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "Me preocupa que no estés tan seguro como cuando te conocí.",
+      "back": "It concerns me that you aren't as confident as when I met you.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "David no está tan feliz como cuando le conocí. ¡Eso me preocupa!",
+      "back": "David's not as happy as when I met him. That concerns me!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "¡No sabía dónde estabas! ¡Estaba muy preocupado!",
+      "back": "I didn't know where you were! I was so worried!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "Estábamos muy preocupados. No nos llamaste para decir que estabas bien.",
+      "back": "We were so concerned. You didn't call us to say you were alright.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "¡Claro que estábamos preocupados! ¡No sabíamos si estabas vivo o muerto!",
+      "back": "Of course we were concerned! We didn't know if you were dead or alive!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "¿Estabas preocupado por el dinero en Navidad?",
+      "back": "Were you worried about money at Christmas?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "Supongo que todos estábamos preocupados por el futuro cuando éramos jóvenes.",
+      "back": "I suppose we were all worried about the future when we were young.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "Todo el mundo estaba preocupado por ti. ¡Pensábamos que podrías hacerte daño!",
+      "back": "Everyone was concerned about you. We thought you might get hurt!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "Estoy preocupado por decirle la verdad.",
+      "back": "I'm worried about telling him the truth.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "He estado muy preocupado por decir la verdad.",
+      "back": "I've been so concerned about telling the truth.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "¿Estás preocupado por no tener el tiempo suficiente para terminar el examen? ¡Deja de preocuparte por las cosas que no puedes cambiar!",
+      "back": "Are you concerned about not having enough time to finish the test? Stop worrying about things you can't change!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "Escucha, ¡éste no es tu problema!",
+      "back": "Listen, this isn't your worry!",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "Mi preocupación es que a Jim no le guste el plan.",
+      "back": "My worry is that Jim won't like the plan.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "Mi preocupación es que Jim diga una mentira.",
+      "back": "My worry is that Jim will tell a lie.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "El proyecto en Irak era la mayor preocupación.",
+      "back": "The project in Iraq was the biggest concern.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "La mayor preocupación en ese momento era que a Jim no le gustara el plan.",
+      "back": "The biggest concern at the time was that Jim wouldn't like the plan.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "Pensamos que Jim diría una mentira. Ésa era la mayor preocupación en ese momento.",
+      "back": "We thought Jim would tell a lie. That was the biggest concern at the time.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "Mi principal preocupación es que todo el personal esté contento con los cambios.",
+      "back": "My main concern is that all my staff are happy about the changes.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "—¿Cuál es tu principal preocupación? —Mi principal preocupación es que el total de trabajadores es muy alto.",
+      "back": "-What's your main concern? -My main concern is that the workforce is too big.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "La mayor preocupación de Steve en ese momento era conseguir un contrato indefinido.",
+      "back": "Steve's main concern at the time was getting a permanent contract.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "La ansiedad no es buena para ti. Te pondrá enfermo.",
+      "back": "Worry isn't good for you. It'll make you sick.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "La ansiedad te pondrá enfermo. Intenta tomártelo con calma.",
+      "back": "Worry will only make you ill. Try to take it easy.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "Intenta relajarte. Estar ansioso no ayudará a la situación.",
+      "back": "Try to chill out. Worry won't help the situation.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "—¡Un millón de gracias por ayudarme ayer! —¡No hay problema!",
+      "back": "-Thanks a million for helping me yesterday. -No worries!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "—Un millón de gracias por tu consejo. —No hay problema, James.",
+      "back": "-Thanks a million for your advice. -No worries, James.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "—Un millón de gracias por aconsejarme que aceptara la oferta. —¡No hay problema, Jane!",
+      "back": "-Thanks a million for advising me to accept the offer. -No worries, Jane!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "Ha habido un cambio preocupante en su estado de ánimo.",
+      "back": "There's been a worrying change in his mood.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "He visto un cambio preocupante en su estado de ánimo últimamente.",
+      "back": "I've seen a worrying shift in his mood lately.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "Hemos notado un preocupante cambio de opinión últimamente.",
+      "back": "We've noticed a worrying shift in opinion lately.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "Su reciente comportamiento (de él) ha sido bastante preocupante.",
+      "back": "His recent behaviour has been very concerning.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "El problema de drogas en esa ciudad es realmente preocupante.",
+      "back": "The drug problem in that city is really concerning.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "El problema del crimen en ese barrio es muy preocupante.",
+      "back": "The crime problem in that neighbourhood is very concerning.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "—¿Leíste el informe? —Sí, lo hice. Era realmente inquietante.",
+      "back": "-Did you read the report? -Yeah, I did. It was really troubling.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "—¿Escuchasteis la noticia sobre la elección? —Sí, lo hicimos. Fue inquietante.",
+      "back": "-Did you hear the news about the election? -Yeah, we did. It was troubling.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "—¿Escuchaste lo que está sucediendo en Turquía? —Sí, lo escuché. Es muy inquietante.",
+      "back": "-Did you hear about what's happening in Turkey? -Yeah, I did. It's very troubling.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "Honestamente, la película me pareció muy perturbadora.",
+      "back": "Honestly, I found the film very disturbing!",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "Ella dijo que la película le pareció muy perturbadora.",
+      "back": "She said she found the documentary very disturbing.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "Encuentro que el cambio en su estado de ánimo es muy perturbador.",
+      "back": "I found the shift in his mood very disturbing.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "Ayer recibí una llamada muy alarmante de mi hermano.",
+      "back": "I got a very distressing phone call from my brother yesterday.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "El cambio en su estado de ánimo después del accidente fue muy alarmante.",
+      "back": "The change in his mood after the accident was very distressing.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "Encuentro que lo que está sucediendo en Turquía es muy alarmante.",
+      "back": "I find what's happening in Turkey very distressing.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "He estado muy ansioso por la fiesta de compromiso.",
+      "back": "I've been very anxious about the engagement party.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Todos nosotros hemos estado un poco ansiosos por tu comportamiento últimamente.",
+      "back": "We've all been a bit anxious about your behaviour recently.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "¿No estás ansioso por el nivel de crimen en este barrio?",
+      "back": "Aren't you anxious about the level of crime in this neighbourhood?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Tengo muchas ganas de ver a mi novio. ¡Ya han pasado dos meses desde que le vi!",
+      "back": "I'm so anxious to see my boyfriend. It's been two months since I saw him!",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "Tenía muchas ganas de quedar contigo. ¡Hacía tanto tiempo!",
+      "back": "I was so anxious to meet up with you. It's been too long!",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "¡Hace mucho tiempo desde que te vi! Tengo muchas ganas de reencontrarme contigo.",
+      "back": "It's been ages! I'm so anxious to catch up with you.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Una de cada diez personas tiene un trastorno de ansiedad.",
+      "back": "One in ten people have an anxiety disorder.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "¿De verdad? Pensaba que dos de cada diez personas tenían un trastorno de ansiedad.",
+      "back": "Really? I thought that two in ten people have an anxiety disorder.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "Me dijeron que tres de cada diez personas tienen un trastorno de ansiedad.",
+      "back": "I was told that three in ten people have an anxiety disorder.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Esperaba ansiosamente a que sonara el teléfono.",
+      "back": "I waited anxiously for the phone to ring.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Cinco de cada diez personas esperan ansiosamente a que suene el teléfono después de una cita.",
+      "back": "Five in ten people wait anxiously for the phone to ring after a date.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "Estoy esperando ansiosamente a saber algo de él. ¡No sabemos dónde está!",
+      "back": "I'm waiting anxiously to hear from him. We don't know where he is!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Escucha, no hay por qué ponerse ansioso.",
+      "back": "Listen, there's no point in getting anxious.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Veo que te estás poniendo ansioso por la fiesta de compromiso, pero no hay motivo.",
+      "back": "I can see that you're getting anxious about the engagement party but there's no point.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "No creo que haya por qué ponerse ansioso por el resultado. No cambiará nada.",
+      "back": "I don't think there's any point in getting anxious about the result. It won't change anything.",
+      "sourcePage": 45
+    }
+  ]
+}

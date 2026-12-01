@@ -265,3 +265,12 @@ Desajustes español/inglés resueltos alineando el español al inglés (que es l
 
 Desambiguación: la p34 repite el prompt español «El personal no está contento con los cambios» en los Focus Points 1 y 2 con dos respuestas distintas («Staff aren't happy...» vs «The staff isn't happy...»), así que el anverso lleva «(con «staff aren't»)» y «(con «the staff isn't»)».
 
+
+El libro 106 tiene 82 páginas individuales; `sources/english/Libro 106.ocr.txt`, sin dividir. Verbos estrella: "to worry" y "to concern" (más "to be anxious", "to take it easy"/"to chill out"/"to calm down" y, en avanzado, "to worry oneself sick", "to be worried to death", "carefree"/"happy-go-lucky"/"laid-back"/"blasé", "to play on one's mind", "to weigh heavy on one's mind", "to snap at someone"). Focus Points en el layout habitual (2–7/12–17, 30–35/40–45, 58–63/68–73). 90 tarjetas por nivel. Auditor: grounded 19.6%, on-page 18.5%, es-leak 0.
+
+Correcciones de OCR: en el nivel avanzado el OCR convierte sistemáticamente la «o» en «e» («I den't», «te hear», «happens te him», «end up deing», «den't be se blasê», «childheed», «nait»), todas restituidas; «or naciona concern»→«of national concern» (p69), «t68 laid-back»→«too laid-back» (p61), «it's hot so much»→«It's not so much» (p61), «wedding or hot»→«wedding or not» (p61), «It's not your conern»→«concern» (p62), «concernine»→«concerning» (p42), «engagaement»→«engagement» (p44), «I theught that twe in ten»→«I thought that two in ten» (p45), «erroresa»→«company» (p12), «попСУ»→«money» (p32), «Thanks a million... condolences on...» mantenido con «on» como en el original.
+
+Desajustes español/inglés resueltos alineando el español al inglés: p3 «Te preocupas mucho, Mark. ¡Relájate!» → «Te preocupas demasiado...» (EN «You worry too much»).
+
+Desambiguación: el Momento «¡Examen final!» del básico (p16–17) repite tres prompts del Momento «About» (p4) con «concerned» en vez de «worried» («Estoy preocupado por mi amigo Dave», «Todo el mundo está preocupado por el medioambiente estos días», «Dave está preocupado por mí»), así que esos anversos llevan «(con «concerned»)». Igual con «¿Por qué están preocupados tus padres por ti?» (p5 vs p16).
+

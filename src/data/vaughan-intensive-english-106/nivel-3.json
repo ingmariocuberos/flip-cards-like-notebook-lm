@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-106",
+  "bookTitle": "Libro 106",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "Te agradezco tu preocupación, pero de verdad no te preocupes.",
+      "back": "I appreciate your concern but really, don't worry yourself.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-002",
+      "front": "Por favor, no te preocupes por ello. ¡Fue sólo un accidente!",
+      "back": "Please don't worry yourself over it. It was just an accident.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-003",
+      "front": "Te agradezco que hayas admitido que lo rompiste, pero por favor, no te preocupes por eso.",
+      "back": "I appreciate you admitting you broke it but please, don't worry yourself over it.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-004",
+      "front": "Claire ha estado muy preocupada por nada.",
+      "back": "Claire's been worrying herself sick over nothing.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-005",
+      "front": "¿Por qué has estado tan preocupado por nada? ¡Es sólo un chequeo regular!",
+      "back": "Why have you been worrying yourself sick over nothing? It's just a regular check-up!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-006",
+      "front": "Él ha estado subiéndose por las paredes por ello, aunque es sólo una reunión regular.",
+      "back": "He's been worrying himself sick over it even though it's just a regular meeting.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-007",
+      "front": "¿Dónde narices has estado? ¡Me he estado subiendo por las paredes toda la noche!",
+      "back": "Where the hell have you been? I've been worried sick all night long!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-008",
+      "front": "Tu padre ha estado subiéndose por las paredes todo el día. ¿Qué narices has estado haciendo?",
+      "back": "Your father's been worried sick all day long. What the hell have you been doing?",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-009",
+      "front": "No sé qué narices has estado tramando, pero llevamos toda la semana subiéndonos por las paredes.",
+      "back": "I don't know what the hell you've been up to but we've been worried sick all week.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-010",
+      "front": "—No pudimos contactar con él durante dos semanas. —¡Os tenéis que haber vuelto locos de la preocupación!",
+      "back": "-We couldn't reach him for two weeks. -You must've been worried to death!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-011",
+      "front": "—No pudieron contactar con ella durante horas. —¡Debían de estar locos de la preocupación!",
+      "back": "-They weren't able to get through to her for hours. -They must've been worried to death!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-012",
+      "front": "—Todavía no pueden contactar con él. —¡Deben de estar locos de la preocupación!",
+      "back": "-They still can't reach him. -They must be worried to death!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-013",
+      "front": "Estuvo desaparecido durante un mes. ¡La preocupación por él nos tenía locos!",
+      "back": "He went missing for a month. We were out of our minds with worry over him!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-014",
+      "front": "El anillo de diamantes desapareció. La preocupación tenía locos a los conservadores del museo.",
+      "back": "The diamond went missing. The museum curators were out of their minds with worry.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-015",
+      "front": "He encontrado mi anillo de compromiso. ¡Gracias a Dios! ¡La preocupación me tenía loco!",
+      "back": "I've found my engagement ring. Thank God! I was out of my mind with worry!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-016",
+      "front": "¿Sabes algo de Will? Ha estado viviendo una vida despreocupada desde que se mudó al sur.",
+      "back": "Have you heard from Will? He's been living a carefree life since moving down south.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-017",
+      "front": "Todos deberíamos vivir una infancia despreocupada.",
+      "back": "Everyone should get to experience a carefree childhood.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-018",
+      "front": "Su infancia (de él) no fue para nada despreocupada por desgracia.",
+      "back": "His childhood was far from carefree unfortunately.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-019",
+      "front": "Es un chico despreocupado, ¿no?",
+      "back": "He's a really happy-go-lucky guy, isn't he?",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-020",
+      "front": "Desde que se mudó al norte, parece mucho más despreocupado.",
+      "back": "Since moving up north, he seems a lot more happy-go-lucky.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-021",
+      "front": "Por desgracia, su adolescencia (de él) no fue para nada despreocupada.",
+      "back": "His teenage years were far from happy-go-lucky unfortunately.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-022",
+      "front": "¡Qué pueblo más tranquilo! No tiene nada más que surf, arena y mar.",
+      "back": "What a laid-back town! It's nothing but surf, sand, and sea.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-023",
+      "front": "Todo eso le dará lo mismo. Él es demasiado tranquilo.",
+      "back": "He won't care about any of that. He's too laid-back.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-024",
+      "front": "Se ha convertido en un chico muy tranquilo desde que se mudó a España.",
+      "back": "He's become totally laid-back since moving to Spain.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-025",
+      "front": "¡Jo, no seas tan indiferente con todo esto! Es un gran día para mí.",
+      "back": "Oh, don't be so blasé about the whole thing! It's a big day for me.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-026",
+      "front": "No es tanto que sea tranquilo; es más que se muestra indiferente. ¡Y eso lo odio!",
+      "back": "It's not so much that he's carefree; it's more that he's blasé. And I hate that!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-027",
+      "front": "No es que sea despreocupado, es que se muestra indiferente.",
+      "back": "It's not so much that he's laid-back; it's more that he's blasé.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-028",
+      "front": "¡Me importa un comino si me invitan a su maldita boda o no!",
+      "back": "I couldn't care less if they invite me to their stupid wedding or not!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-029",
+      "front": "¡Ese chico es tan despreocupado que está tumbado! Le importa un comino lo que le pase.",
+      "back": "That guy is so laid-back he's horizontal! He couldn't care less what happens to him.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-030",
+      "front": "—Me da lo mismo qué proyecto acabemos haciendo. —¡Jo, no seas tan indiferente!",
+      "back": "-I couldn't care less which project we end up doing. -Oh, don't be so blasé!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-031",
+      "front": "¿Qué haces aún por aquí? Esto no es asunto tuyo.",
+      "back": "What are you still doing here? This doesn't concern you.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-032",
+      "front": "¿Aún estás hablando sin parar acerca de eso? Ni siquiera te concierne.",
+      "back": "Are you still going on about that? It doesn't even concern you.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-033",
+      "front": "¿Por qué ella aún está hablando sin parar acerca de eso? No le concierne mucho.",
+      "back": "Why is she still on about that? It doesn't really concern her.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-034",
+      "front": "No te metas en ello. No es asunto tuyo.",
+      "back": "Keep your nose out of it. It's not your concern.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-035",
+      "front": "Esto es un asunto privado. De verdad, no es asunto tuyo.",
+      "back": "This is a private matter. It's really not your concern.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-036",
+      "front": "Agradecemos tu interés en este proyecto. Sin embargo, creemos que no es asunto tuyo.",
+      "back": "We appreciate your interest in the project. However, we feel that it's not your concern.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-037",
+      "front": "Agradezco que estés preocupado, pero no es necesario. No te concierne.",
+      "back": "I appreciate that you're worried but you needn't be. This is none of your concern.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-038",
+      "front": "Lo que hago fuera del trabajo no le concierne.",
+      "back": "What I get up to outside of work is none of his concern.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-039",
+      "front": "Lo que ella hace en su tiempo libre no nos concierne.",
+      "back": "What she gets up to in her spare time is none of our concern.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-040",
+      "front": "De verdad, es complicadísimo. No tienes que preocuparte por ello.",
+      "back": "It really is extremely complicated. Don't worry your pretty little head over it.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-041",
+      "front": "Requiere unos cálculos muy difíciles, así que, de verdad, ¡no tienes que preocuparte por ello!",
+      "back": "It involves some very difficult calculations so really, don't worry your pretty little head over it!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-042",
+      "front": "¡No tienes que preocuparte por asuntos de adultos como éste!",
+      "back": "You needn't worry your pretty little head over grown-up issues like this!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-043",
+      "front": "No es asunto tuyo lo que hacen después del trabajo.",
+      "back": "It's none of your concern what they get up to after work.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-044",
+      "front": "No tienes que preocuparte por ello. Es un asunto bastante complicado.",
+      "back": "Don't worry your pretty little head over it. It's quite a complicated matter.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-045",
+      "front": "¿Qué haces aún por aquí? Esto no te concierne.",
+      "back": "What are you still doing here? This doesn't concern you.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-046",
+      "front": "Soy el presidente. ¡Tengo un anuncio que nos afecta a todos!",
+      "back": "This is the president. I have an announcement that concerns us all!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-047",
+      "front": "Necesitamos tu colaboración. ¡Esta guerra nos afecta a todos!",
+      "back": "We need your cooperation. This war concerns us all!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-048",
+      "front": "Él anunció algo que nos afectará a todos a largo plazo.",
+      "back": "He made an announcement that will concern us all in the long run.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-049",
+      "front": "Lo que pasa en la intimidad de su propia casa a mí no me afecta.",
+      "back": "What happens in the privacy of their home is of no concern to me.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-050",
+      "front": "Lo que hagan a puerta cerrada no nos afecta a nosotros.",
+      "back": "What they get up to behind closed doors is of no concern to us.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-051",
+      "front": "Lo que se están haciendo esos dos países no afecta a nuestra nación.",
+      "back": "What those two countries get up to with each other is of no concern to our nation.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-052",
+      "front": "El trato de las mujeres en educación es una cuestión nacional.",
+      "back": "The treatment of women in education is of national concern.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-053",
+      "front": "La sequía que ha afectado al sur del país es una cuestión nacional.",
+      "back": "The drought that has hit the south of the country is of national concern.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-054",
+      "front": "El presidente no ha hecho ningún anuncio para decir que esta guerra es una cuestión nacional.",
+      "back": "The President hasn't made an announcement to say that this war is of national concern.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-055",
+      "front": "Tengo que hablar contigo en privado. Se trata del evento de mañana por la noche.",
+      "back": "I need to speak to you in private. It concerns tomorrow night's event.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-056",
+      "front": "Nos gustaría invitarte a una conferencia de prensa. Se trata de la sequía que ha golpeado el sur.",
+      "back": "We would like to invite you to a press conference. It concerns the drought that has hit the south.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-057",
+      "front": "Necesitamos hablar en privado. Se trata de tu papel en la empresa.",
+      "back": "We need to talk in private. It concerns your role in the company.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-058",
+      "front": "La señorita Clement no está disponible en este momento. ¿De qué trata la llamada, señora?",
+      "back": "Ms. Clement is unavailable at the moment. What is your call concerning, madam?",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-059",
+      "front": "¿Me puede decir de qué se trata y miraré a ver si está disponible?",
+      "back": "Can you tell me what this is concerning and I'll check if he's available?",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-060",
+      "front": "Lo siento, señora, no dijo de qué se trataba.",
+      "back": "I'm sorry, madam, you didn't say what this is concerning.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-061",
+      "front": "Él es el hombre más despreocupado del mundo en lo que a mí respecta.",
+      "back": "He's the most happy-go-lucky guy in the world, as far as I'm concerned.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-062",
+      "front": "En lo que respecta a nosotros, te estás preocupando demasiado por nada.",
+      "back": "As far as we're concerned, you're worrying yourself sick over nothing.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-063",
+      "front": "En lo que a mí respecta, se están preocupando por nada.",
+      "back": "As far as I'm concerned, they're worrying themselves for nothing.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-064",
+      "front": "A quien corresponda, me gustaría sinceramente solicitar...",
+      "back": "To whom it may concern, I would sincerely like to apply for...",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-065",
+      "front": "A quien corresponda, me gustaría sinceramente disculparme por...",
+      "back": "To whom it may concern, I would sincerely like to apologize for...",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-066",
+      "front": "A quien corresponda, me gustaría sinceramente ofrecer mis condolencias por...",
+      "back": "To whom it may concern, I would sincerely like to offer my condolences on...",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-067",
+      "front": "—¡Me temo que no lograré llegar finalmente! —Bueno, ¡no te preocupes!",
+      "back": "-I'm afraid I won't be able to make it in the end! -Oh well, not to worry!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-068",
+      "front": "¡No te preocupes, tío! Habrá bastantes viajes durante el año.",
+      "back": "Not to worry, buddy! There'll be plenty more trips during the year.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-069",
+      "front": "Habrá otras entrevistas. ¡No te preocupes, tía!",
+      "back": "There'll be other interviews. Not to worry, buddy!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-070",
+      "front": "Escucha, nosotros nos ocuparemos de los preparativos. ¡No quiero que te preocupes por nada!",
+      "back": "Listen, we'll take care of all the preparations. I don't want you to worry about a thing!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-071",
+      "front": "¡No te preocupes por nada! Lo tenemos todo bajo control.",
+      "back": "Don't you worry about a thing! We've got it all under control.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-072",
+      "front": "Está todo bajo control. Dile a él que no se preocupe por nada.",
+      "back": "It's all under control. Tell him not to worry about a thing.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-073",
+      "front": "¡Oh, Dios mío! Es un agonías. Con lo relajado que solía ser.",
+      "back": "Oh my God! He's such a worry-wart. And he used to be so laid-back.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-074",
+      "front": "No te preocupes tanto. La guerra no nos afectará.",
+      "back": "Don't be such a worry-wart. The war isn't going to concern us.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-075",
+      "front": "—Se están preocupando mucho por nada. —Lo sé, ¡son un par de agonías!",
+      "back": "-They're worrying themselves to death over nothing. -I know, they're such a pair of worry-warts!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-076",
+      "front": "¿Qué estás pensando? Venga. ¡Escúpelo ya!",
+      "back": "What's on your mind? Come on. Spill the beans!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-077",
+      "front": "Está claro que está dándole vueltas a la cabeza, ¡pero no nos va a decir qué es!",
+      "back": "It's obvious that something's on his mind but he won't spill the beans!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-078",
+      "front": "Mira, si tienes algo en la cabeza tienes que hablar de ello.",
+      "back": "Look, if something's on your mind you've got to talk about it.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-079",
+      "front": "Estoy convencido de que está pensando en algo serio. Se guarda las cosas para sí mismo.",
+      "back": "I'm convinced that he has something serious on his mind. He keeps things to himself.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-080",
+      "front": "—¿Estás pensando en algo? —Sí, pero prefiero guardármelo para mí.",
+      "back": "-Do you have something on your mind? -Yes, but I'd rather keep it to myself.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-081",
+      "front": "Tengo muchas cosas en la cabeza en este momento.",
+      "back": "I have a lot on my mind at the moment.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-082",
+      "front": "Nunca debí haberte dicho lo que vi. No te lo has podido quitar de la cabeza.",
+      "back": "I should never have told you what I saw. It's been playing on your mind.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-083",
+      "front": "Escuché un rumor que no me he podido quitar de la cabeza en los últimos días.",
+      "back": "I heard a rumor that's been playing on my mind for the last few days.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-084",
+      "front": "No sé por qué, pero no te he podido sacar de la cabeza desde que nos encontramos el mes pasado.",
+      "back": "I don't know why, but you've been playing on my mind since running into you last month.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-085",
+      "front": "Le puso los cuernos a su novio y le ha pesado en su conciencia.",
+      "back": "She cheated on her boyfriend and it's been weighing heavy on her mind.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-086",
+      "front": "Tengo que despedir a la mitad del total de trabajadores. Me está agobiando mucho.",
+      "back": "I have to lay off half the workforce. It's weighing pretty heavy on my mind.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-087",
+      "front": "No puedo quitarme su muerte de la cabeza, como puedes imaginarte.",
+      "back": "His death has been weighing pretty heavy on my mind, as you can imagine.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-088",
+      "front": "De verdad siento haber sido tan brusco. He tenido muchas cosas en la cabeza últimamente.",
+      "back": "I'm really sorry I snapped at you. I've had a lot on my mind lately.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-089",
+      "front": "Últimamente ella ha estado hablándole mal a todo el mundo. Algo le está agobiando.",
+      "back": "She's been snapping at everyone lately. Something's weighing heavy on her mind.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-090",
+      "front": "La semana pasada te hablé mal y no he podido quitármelo de la cabeza desde entonces.",
+      "back": "I snapped at you last week and it's been playing on my mind since.",
+      "sourcePage": 73
+    }
+  ]
+}
