@@ -255,3 +255,13 @@ El libro 103 tiene 82 páginas individuales; `sources/english/Libro 103.ocr.txt`
 
 
 El libro 104 tiene 82 páginas individuales; `sources/english/Libro 104.ocr.txt`, sin dividir. Verbo estrella: "to suggest". Focus Points en el layout habitual. 90 tarjetas por nivel. Correcciones: «Des anyone have»→Does (p13), «Des evidence suggest»→Does (p17); en la p69 el libro descuadra el pronombre («él cooperará» / «they'll cooperate») y se alineó el español a «ellos».
+
+
+El libro 105 tiene 82 páginas individuales; `sources/english/Libro 105.ocr.txt`, sin dividir. Verbos estrella: "to hire", "to employ" y "to recruit" (más "to fire"/"to sack"/"to let go" y, en avanzado, "to make redundant", "to lay off", "to be head-hunted"). Focus Points en el layout habitual (2–7/12–17, 30–35/40–45, 58–63/68–73). 90 tarjetas por nivel. Auditor: grounded 27.8%, on-page 27.8%, es-leak 0.
+
+Correcciones de OCR: «profesional»→professional (p7, tres frases), «Let's a hire a boat»→«Let's hire a boat» (p13), «for one week. or two weeks?»→«for one week or two weeks?» (p12), «the work force»→«the workforce» (p35), «a tew more members»→«a few more members» (p69), «help me out with recruit a freelance copywriter»→«...with recruiting...» (p69), «four week's notice»→«four weeks' notice» (p63), «If we don't' give»→«If we don't give» (p73).
+
+Desajustes español/inglés resueltos alineando el español al inglés (que es la cara-respuesta): p7 «Necesitamos contratar a un profesor...» → «Queremos...» (EN «We want to recruit»); p13 «¿Dónde puedo encontrar un esmoquin?» → «¿Dónde puedo alquilar...?» (EN «Where can I hire»); p32 «como camarero» → «como camarera» (EN «as a waitress»); p40 «¿por qué deberíamos contratarte entonces?» → «¿por qué debería...?» (EN «why I should hire you»); p41 «háblame de tus habilidades» → «de tus fortalezas» (EN «your strengths»); p69 «Esos hombres siempre están intentando» → «Ese hombre siempre está intentando» (EN «That guy's always trying»).
+
+Desambiguación: la p34 repite el prompt español «El personal no está contento con los cambios» en los Focus Points 1 y 2 con dos respuestas distintas («Staff aren't happy...» vs «The staff isn't happy...»), así que el anverso lleva «(con «staff aren't»)» y «(con «the staff isn't»)».
+

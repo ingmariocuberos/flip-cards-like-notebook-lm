@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-105",
+  "bookTitle": "Libro 105",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "¡Buenas noticias! ¡Estás contratada!",
+      "back": "Good news! You're hired!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Tengo buenas noticias. ¡Estás contratado!",
+      "back": "I have some good news. You're hired!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "Tenemos buenas noticias para ti. ¡Estás contratada!",
+      "back": "We have some good news for you. You're hired!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "No te podemos contratar.",
+      "back": "We can't hire you.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "Lo siento, pero no lo podemos contratar.",
+      "back": "I'm sorry, but we can't hire him.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "Tengo una mala noticia. No puedo contratarla.",
+      "back": "I have some bad news. I can't hire her.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Tenemos que contratar a una arquitecta.",
+      "back": "We need to hire an architect.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Tienen que contratar a un contable.",
+      "back": "They need to hire an accountant.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "Él tiene que contratar a un asistente personal.",
+      "back": "He needs to hire a personal assistant.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Tenemos que contratar a más gente para nuestro departamento.",
+      "back": "We need to hire more people for our department.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Tienen que contratar a tres personas más para nuestro departamento.",
+      "back": "They need to hire three more people for our department.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Tenemos que contratar a más contables para nuestro departamento.",
+      "back": "We need to hire more accountants for our department.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "¡Estás contratada! ¿Puedes venir a firmar el contrato?",
+      "back": "You're hired! Can you come in to sign a contract?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "¿Cuándo puedes venir a firmar el contrato?",
+      "back": "When can you come in to sign a contract?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "Puedo venir a firmar el contrato el viernes.",
+      "back": "I can come in to sign the contract on Friday.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "Nuestra empresa emplea a 4.000 personas en España.",
+      "back": "Our company employs 4,000 people in Spain.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Felicity emplea a tres personas en Madrid.",
+      "back": "Felicity employs three people in Madrid.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "KGPM emplea a 55.000 personas en América.",
+      "back": "KGPM employs 55,000 people in America.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "La empresa emplea a más de 100 personas en Londres.",
+      "back": "The company employs more than 100 people in London.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "DTYP emplea a más de 500 personas en Nueva York.",
+      "back": "DTYP employs more than 500 people in New York.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "-¿Cuántas personas emplea la empresa en Irlanda? -Emplea a más de 800 personas.",
+      "back": "-How many people does the company employ in Ireland? -It employs more than 800 people.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "Empleamos a 6.000 personas en todo el mundo.",
+      "back": "We employ 6,000 people worldwide.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "¿Cuántas personas emplea la empresa en todo el mundo?",
+      "back": "How many people does the company employ worldwide?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "HGFD emplea a más de 300 personas en todo el mundo.",
+      "back": "HGFD employs more than 300 people worldwide.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Estoy parado ahora.",
+      "back": "I'm unemployed at the moment.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "-¿Estás parado? -Sí, estoy parado.",
+      "back": "-Are you unemployed? -Yes, I'm unemployed.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "-¿Está parado tu hermano también? -No, no está parado.",
+      "back": "-Is your brother unemployed too? -No, he isn't unemployed.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "Mi marido es autónomo.",
+      "back": "My husband is self-employed.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "-¿Eres autónomo? -Sí, lo soy.",
+      "back": "-Are you self-employed? -Yes, I am.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "Tengo una empresa de exportación. Soy autónomo.",
+      "back": "I have an export company. I'm self-employed.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "Queremos contratar a más gente joven.",
+      "back": "We want to recruit more young people.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "Sólo queremos contratar a gente joven ahora.",
+      "back": "We only want to recruit young people now.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "Necesitan contratar a más gente joven.",
+      "back": "They need to recruit more young people.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "¿Necesitamos reclutar a más voluntarios?",
+      "back": "Do we need to recruit more volunteers?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "¿A cuántos voluntarios quieres reclutar?",
+      "back": "How many volunteers do you want to recruit?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "¿A cuántos voluntarios podemos reclutar?",
+      "back": "How many volunteers can we recruit?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "¡Sólo contratamos a los mejores!",
+      "back": "We only recruit the best!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "Esa empresa sólo contrata a los mejores.",
+      "back": "That company only recruits the best.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "¡Todos saben que sólo contratamos a los mejores!",
+      "back": "Everyone knows that we only recruit the best!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "Necesitamos contratar a un conductor profesional.",
+      "back": "We need to recruit a professional driver.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "Queremos contratar a un profesor de inglés profesional.",
+      "back": "We want to recruit a professional English teacher.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "¿A cuántos conductores profesionales quieres contratar?",
+      "back": "How many professional drivers do you want to recruit?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "¿Cuál es la mejor agencia de contratación de la ciudad?",
+      "back": "What's the best recruitment agency in the city?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Queremos usar una buena agencia de contratación.",
+      "back": "We want to use a good recruitment agency.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "SHBB es la mejor agencia de contratación de la ciudad.",
+      "back": "SHBB is the best recruitment agency in the city.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "¿Vas a alquilar un coche?",
+      "back": "Are you going to hire a car?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "Vamos a alquilar un coche en Francia.",
+      "back": "We're going to hire a car in France.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "Van a alquilar un coche en Marruecos.",
+      "back": "They're going to hire a car in Morocco.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "Sally va a alquilar un coche durante dos días.",
+      "back": "Sally's going to hire a car for two days.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "¿Vas a alquilar un coche durante una semana o dos?",
+      "back": "Are you going to hire a car for one week or two weeks?",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "Liam va a alquilar un coche durante tres días.",
+      "back": "Liam's going to hire a car for three days.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "¡Alquilemos un barco!",
+      "back": "Let's hire a boat!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "¡Alquilemos un barco y hagamos esquí acuático!",
+      "back": "Let's hire a boat and go waterskiing!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "¡Alquilemos un barco y vayámonos de pesca!",
+      "back": "Let's hire a boat and go fishing!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "Tengo que alquilar un esmoquin para el baile.",
+      "back": "I need to hire a tuxedo for the ball.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Voy a un baile y tengo que alquilar un esmoquin.",
+      "back": "I'm going to a ball and I have to hire a tuxedo.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "¿Dónde puedo alquilar un esmoquin?",
+      "back": "Where can I hire a tuxedo?",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "El alquiler de coches es muy barato en Portugal.",
+      "back": "Car hire is very cheap in Portugal.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "El alquiler de coches es muy caro en Irlanda.",
+      "back": "Car hire is very expensive in Ireland.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "El transporte público es muy caro en China, pero el alquiler de coches es muy barato.",
+      "back": "Public transport is expensive in China but car hire is very cheap.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Es un trabajo interesante. ¡Espero que me contraten!",
+      "back": "It's an interesting job. I hope they hire me!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "El trabajo es interesante. Espero que lo contraten.",
+      "back": "The job is interesting. I hope they hire him.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Espero que la contraten. Es un buen trabajo.",
+      "back": "I hope they hire her. It's a good job.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "-Estamos contratando en este momento. -¿En serio? Mi novio necesita un trabajo.",
+      "back": "-We're hiring at the moment. -Really? My boyfriend needs a job.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "-GPM está contratando en este momento. -¿En serio? Necesito un trabajo.",
+      "back": "-GPM is hiring at the moment. -Really? I need a job.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "-¿Sabes de alguien que necesite un trabajo? -La empresa de mi mujer está contratando ahora.",
+      "back": "-Do you know anyone that needs a job? -My wife's company is hiring at the moment.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "¿Quieres trabajo? Porque estamos contratando camareros en este momento.",
+      "back": "Do you want to work? Because we're hiring waiters at the moment.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "Estamos contratando, pero Sharon no quiere trabajar.",
+      "back": "We're recruiting but Sharon doesn't want to work.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "-¿Estás trabajando en este momento? -Sí, pero soy autónomo.",
+      "back": "-Are you working at the moment? -Yes, but I'm self-employed.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "Estamos contratando redactores creativos en este momento y el trabajo es interesante.",
+      "back": "We're recruiting copywriters at the moment and the work is interesting.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "-El trabajo es interesante, pero no me gusta mi jefe. -Bueno, nosotros estamos contratando a gente en este momento.",
+      "back": "-The work is interesting but I don't like my boss. -Well, we're recruiting at the moment.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "-El trabajo es aburrido, pero el salario es bueno. -Bueno, nosotros estamos contratando profesores en este momento.",
+      "back": "-The work is boring but the salary is good. -Well, we're recruiting teachers at the moment.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Frank está en paro otra vez. ¡No puede mantener un trabajo!",
+      "back": "Frank is unemployed again. He can't keep a job!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "¡Él sigue desempleado! No puede conseguir un trabajo. Quizás no quiere trabajar.",
+      "back": "He's still unemployed! He can't get a job. Maybe he doesn't want to work.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "-¿Sigues en paro? -Sí, no puedo conseguir un trabajo.",
+      "back": "-Are you still unemployed? -Yes, I can't get a job.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "¡Estás despedido! ¡Sal de aquí!",
+      "back": "You're fired! Get out!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Estamos contratando a un nuevo asistente. ¡Sal de aquí! ¡Estás despedido!",
+      "back": "We're hiring a new assistant. Get out! You're fired!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Tengo malas noticias. ¡Estás despedido!",
+      "back": "I have some bad news. You're fired!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "El jefe despedirá a alguien mañana.",
+      "back": "The boss is going to fire someone tomorrow.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "Mi jefe me despedirá.",
+      "back": "My boss is going to fire me.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "Nuestro jefe despedirá a dos asistentes mañana.",
+      "back": "Our boss is going to fire two assistants tomorrow.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "Malas noticias. Tenemos que despedirte.",
+      "back": "Bad news. We have to let you go.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Lo despedirán mañana.",
+      "back": "They're going to let him go tomorrow.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "¿Cuándo la vamos a despedir?",
+      "back": "When are we going to let her go?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "¿Por qué están despidiendo a Jennifer?",
+      "back": "Why are they letting Jennifer go?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "¿Por qué están despidiendo a Malcolm?",
+      "back": "Why are they letting Malcolm go?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "Despedirán a Mark la semana que viene.",
+      "back": "They're letting Mark go next week.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Los jefes van a despedir a todo el mundo mañana.",
+      "back": "The bosses are going to fire everyone tomorrow.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "¿Van a despedir los jefes a alguien?",
+      "back": "Are the bosses going to let someone go?",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Van a despedir a todos nuestros jefes la semana que viene.",
+      "back": "They're going to fire all our bosses next week.",
+      "sourcePage": 17
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-105",
+  "bookTitle": "Libro 105",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "Adivina qué. ¡Conseguí trabajo y empiezo el lunes!",
+      "back": "Guess what? I got a job and I start on Monday!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "¡Mike consiguió trabajo! ¿Te lo puedes creer?",
+      "back": "Mike got a job! Can you believe it?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "¡He conseguido un trabajo! Estoy muy emocionado.",
+      "back": "I got a job! I'm so excited about it.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "¿Has oído? Mike por fin ha conseguido trabajo.",
+      "back": "Did you hear? Mike finally got a job.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "¿No lo has oído? ¡Por fin he conseguido un trabajo!",
+      "back": "Didn't you hear? I finally got a job!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "Por fin ella ha conseguido un trabajo en Londres. ¿Te lo puedes creer?",
+      "back": "She finally got a job in London. Can you believe it?",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "-¿Qué tipo de trabajo ha conseguido ella? -Ha encontrado un trabajo en marketing.",
+      "back": "-What kind of job did she get? -She got a job in marketing.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "-¿Qué tipo de trabajo consiguió Bobby? -Encontró un trabajo en finanzas.",
+      "back": "-What kind of job did Bobby get? -He got a job in finance.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "-¿Qué tipo de trabajo consiguió Lucy? -Consiguió un buen trabajo en informática.",
+      "back": "-What kind of job did Lucy get? -She got a good job in I.T.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "-Despidieron a Steven. -¿Cómo? ¿Por qué le despidieron?",
+      "back": "-Steven got fired. -What?! Why did he get fired?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "Por fin despidieron a mi jefe. ¡Ya era hora!",
+      "back": "My boss finally got fired. About time!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "Ya era hora de que la despidieran. Era inútil.",
+      "back": "About time she got fired. She was useless.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "No deberías hacer eso. ¡Te despedirán!",
+      "back": "You'd better not do that. You'll get fired!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "No debería decir eso. La despedirán.",
+      "back": "She'd better not say that. She'll get fired.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "No deberíamos intentar eso. Nos despedirán.",
+      "back": "We'd better not try that. We'll get fired.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Mi primo me va a contratar como secretaria.",
+      "back": "My cousin's going to take me on as a secretary.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "Me van a contratar como camarera.",
+      "back": "They're going to take me on as a waitress.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "¿Quién me va a contratar? No tengo habilidades.",
+      "back": "Who's going to take me on? I don't have any skills.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "Estaríamos encantados de contratarle como abogado.",
+      "back": "We'd be delighted to take you on as a lawyer.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "Estaría encantado de contratarle. Tiene usted muchas habilidades.",
+      "back": "I'd be delighted to take you on. You have a lot of skills.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "¡Enhorabuena! Estaríamos encantados de contratarle.",
+      "back": "Congratulations! We'd be delighted to take you on.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "¿Podemos permitirnos contratar a otra persona?",
+      "back": "Can we afford to take anyone else on?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "Lo siento, pero no podemos permitirnos contratarle.",
+      "back": "I'm sorry but we can't afford to take you on.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "La empresa puede permitirse contratar a unas cuantas personas más.",
+      "back": "The company can afford to take on a few more people.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Me contrataron como contable, pero terminé trabajando como asistente.",
+      "back": "They hired me as an accountant but I ended up working as an assistant.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "La empresa me contrató como redactor creativo, pero terminé trabajando como periodista.",
+      "back": "The company hired me as a copywriter but I ended up working as a journalist.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "Thomas terminó trabajando como gerente de proyectos, aunque le contrataron como abogado.",
+      "back": "Thomas ended up working as a project manager even though they hired him as a lawyer.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "La empresa está buscando contratar a otro consultor.",
+      "back": "The company is looking to hire another consultant.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Estamos buscando contratar a un abogado y estaríamos encantados de contratarle a usted.",
+      "back": "We're looking to hire a lawyer and we'd be delighted to take you on.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Mi marido está buscando contratar a una secretaria y tiene usted muchas habilidades.",
+      "back": "My husband is looking to hire a secretary and you have a lot of skills.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "El personal no está contento con los cambios. (con «staff aren't»)",
+      "back": "Staff aren't happy about the changes.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "El personal está quejándose por las nuevas reglas.",
+      "back": "Staff are complaining about the new rules.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "-¿Está el personal quejándose por el nuevo horario? -No, están contentos.",
+      "back": "-Are staff complaining about the new schedule? -No, they're happy about it.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "El personal no está contento con los cambios. (con «the staff isn't»)",
+      "back": "The staff isn't happy about the changes.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "El personal no estará de acuerdo con eso.",
+      "back": "The staff isn't going to agree to that.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "-¿Está el personal contento por el nuevo horario? -No, no están contentos.",
+      "back": "-Is the staff happy about the new schedule? -No, they're not happy about it.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "El año pasado había más de 1.000 empleados en la empresa.",
+      "back": "There were over 1,000 employees in the company last year.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "Había más de 50 empleados la última vez que conté.",
+      "back": "There were over 50 employees the last time I counted.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "-¿Cuántos empleados había en la empresa el año pasado? -Había más de 100.",
+      "back": "-How many employees were there in the company last year? -There were over 100.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "Hay casi 3.000 empleados.",
+      "back": "There are just under 3,000 employees.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "Tenemos casi 100 empleados ahora. ¡Estamos creciendo rápido!",
+      "back": "We have just under 100 employees now. We're growing fast!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "Había casi 40.000 empleados la última vez que conté.",
+      "back": "There were just under 40,000 employees the last time I counted.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "¡No contrates a nadie más! Necesitamos reducir el total de trabajadores a la mitad.",
+      "back": "Don't recruit anyone else! We need to cut the workforce in half.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "¡No contrates a nadie más! Necesitamos reducir el total de trabajadores.",
+      "back": "Don't take anyone else on. We need to cut the workforce.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "El total de trabajadores es muy amplio. ¡Deja de contratar! Necesitamos reducir la mano de obra a la mitad.",
+      "back": "The workforce is too big. Stop hiring! We need to cut the workforce in half.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "¿Por qué deberíamos contratarte?",
+      "back": "Why should we hire you?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "Bueno, dime, ¿por qué debería contratarte entonces?",
+      "back": "Alright, tell me why I should hire you then?",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "Quiero saber por qué deberíamos contratarte.",
+      "back": "I want to know why we should hire you.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "Debería contratarme porque soy muy trabajador.",
+      "back": "You should hire me because I'm hard-working.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "La empresa debería contratarme porque soy extremadamente leal.",
+      "back": "The company should hire me because I'm extremely loyal.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "Creo que debería contratarme porque tengo experiencia.",
+      "back": "I think you should hire me because I'm experienced.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "Tengo las habilidades que ustedes buscan. ¡Contrátenme ahora!",
+      "back": "I have the skills that you're looking for. Hire me now!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "Mmm... ¿Crees que ella tiene las habilidades que estamos buscando?",
+      "back": "Hmmm... Do you think she has the skills we're looking for?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Estoy convencida de que el segundo candidato tiene las habilidades que estamos buscando.",
+      "back": "I'm convinced that the second candidate has the skills we're looking for.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "-Entonces, háblame de tus fortalezas. -Soy muy colaborador.",
+      "back": "-So, tell me about your strengths? -I'm a team player.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "¿Cuál dirías tú que es tu mayor debilidad?",
+      "back": "What would you say is your biggest weakness?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "¿Cuál es tu punto fuerte trabajando en equipo?",
+      "back": "What's your greatest strength as a team player?",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "Estaríamos encantados de ofrecerte un puesto.",
+      "back": "We'd be delighted to offer you a position.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "Me temo que no podremos ofrecerle un puesto en este momento.",
+      "back": "I'm afraid we won't be able to offer you a position at the moment.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "Guardaremos su CV en nuestra base de datos, pero no podemos ofrecerle un puesto inmediatamente.",
+      "back": "We'll keep your CV on record but we can't offer you a position right now.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "¿Cuánto llevas sin trabajo?",
+      "back": "How long have you been unemployed?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "¿Cuánto lleva Michelle sin trabajo?",
+      "back": "How long has Michelle been unemployed?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "¿Sabes cuánto lleva Christopher sin trabajo?",
+      "back": "Do you know how long Christopher has been unemployed?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "Sí, creo que él lleva desde las últimas navidades sin trabajo. Sólo durante unos meses.",
+      "back": "Yeah, I think he's been unemployed since last Christmas. Just for a couple of months.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "Llevo desde el verano sin trabajo.",
+      "back": "I've been unemployed since the summer.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "Sólo llevan desde mayo sin trabajo.",
+      "back": "They've only been unemployed since last May.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "¿Conoces a alguien que reciba subsidios de desempleo?",
+      "back": "Do you know anyone on unemployment benefit?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "Sí, mi prima María lleva un año recibiendo el subsidio de desempleo.",
+      "back": "Yeah, my cousin Maria's been on unemployment benefit for a year.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "Llevo unos meses recibiendo subsidios de desempleo. ¡Es difícil conseguir trabajo!",
+      "back": "I've been on unemployment benefit for a couple of months. It's difficult to get a job!",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "-¿Recibes el paro? -Sí, recibo el paro.",
+      "back": "-Are you on the dole? -Yes, I'm on the dole.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "Ella lleva unos meses recibiendo el paro. Se está aburriendo.",
+      "back": "She's been on the dole for a couple of months. She's getting bored.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "Mi marido ha estado recibiendo el paro desde que su empresa lo despidió.",
+      "back": "My husband's been on the dole since his company let him go.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "Me despidieron y ahora me tengo que apuntar al paro.",
+      "back": "I got fired and now I have to sign on.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "Mi empresa acaba de despedirme. Más vale que vaya a apuntarme al paro.",
+      "back": "My company has just let me go. I'd better go and sign on right away.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "Tuve una entrevista, pero no me contrataron. Creo que me tendré que apuntar al paro.",
+      "back": "I had an interview but they didn't hire me. I think I'll have to sign on.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "Firmaré mi contrato el martes por la mañana.",
+      "back": "I'm going in to sign my contract on Tuesday morning.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "¿Cuándo firmarás tu contrato?",
+      "back": "When are you going to sign your contract?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "Por favor, venga a firmar su contrato tan pronto como le sea posible.",
+      "back": "Please come in to sign your contract as soon as possible.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "¿Qué tipo de contrato tienes?",
+      "back": "What kind of contract are you on?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "No tengo muy buen contrato desafortunadamente.",
+      "back": "I'm not on a very good contract unfortunately.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "Mi hermana tiene un contrato genial, pero yo no.",
+      "back": "My sister's on a great contract but I'm not.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "¿Tienes un contrato indefinido o temporal?",
+      "back": "Are you on a permanent contract or a temporary contract?",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "He tenido un contrato indefinido desde junio.",
+      "back": "I've been on a permanent contract since last June.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "Tuve un contrato temporal durante seis meses, pero ahora tengo un contrato indefinido.",
+      "back": "I was on a temporary contract for six months but I'm on a permanent contract now.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Tengo contrato con mi empresa telefónica hasta mayo del año que viene.",
+      "back": "I'm under contract with my phone company until next May.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Ese consultor tiene contrato con nosotros hasta que el proyecto termine.",
+      "back": "That consultant is under contract with us until the project is finished.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "Los constructores tienen contrato hasta que terminen el trabajo.",
+      "back": "The builders are under contract until they finish the job.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Asegúrate de revisar tu contrato antes de firmarlo.",
+      "back": "Make sure you read through your contract before you sign it.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Puedes llevarte el contrato a casa y revisarlo si quieres.",
+      "back": "You can take the contract home and read through it if you want.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "-¿Has revisado tu contrato? -Sí, y me gustaría firmarlo.",
+      "back": "-Have you read through the contract? -Yes, and I'd like to sign it.",
+      "sourcePage": 45
+    }
+  ]
+}
