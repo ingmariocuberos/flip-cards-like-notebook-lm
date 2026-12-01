@@ -1,0 +1,556 @@
+{
+  "bookId": "vaughan-intensive-english-96",
+  "bookTitle": "Libro 96",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "¡¿Quién iba a pensar que (él) llegaría a ser alcalde?!",
+      "back": "Whoever would have thought that he'd go on to become Mayor?!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-002",
+      "front": "¡¿Quién iba a pensar que (ella) llegaría a ser una estrella?!",
+      "back": "Whoever would have thought that she'd go on to become a star?!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-003",
+      "front": "¡¿Quién iba a pensar que llegarían a ser policías?! ¡Con lo tarambanas que eran antes!",
+      "back": "Whoever would have thought they'd go on to become police officers?! They used to be such tearaways!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-004",
+      "front": "¡Nunca habría pensado que (ella) llegaría a ser juez!",
+      "back": "I never would have thought that she'd go on to become a judge!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-005",
+      "front": "¡Con lo tarambana que era antes (ella)! Nunca habría pensado que llegaría a ser monja.",
+      "back": "She used to be such a tearaway! I never would have thought that she'd go on to become a nun.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-006",
+      "front": "Nunca habríamos pensado que nuestro hijo llegaría a ser millonario.",
+      "back": "We never would have thought that our son would go on to become a millionaire.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-007",
+      "front": "¡¿Quién iba a adivinar que nuestro Max se haría director financiero un buen día?!",
+      "back": "Whoever would have guessed that our Max would one day become a CFO?!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-008",
+      "front": "¡¿Quién iba a adivinar que nuestra Kirsty se haría contable un buen día?!",
+      "back": "Who on earth would have guessed that our Kirsty would one day become an accountant?!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-009",
+      "front": "(Él) Siempre odió las matemáticas. ¡¿Quién iba a adivinar que (él) un buen día se haría contable?!",
+      "back": "He always hated maths. Who would have guessed he'd one day become an accountant?!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-010",
+      "front": "Me habría gustado haber sido médico, pero las cosas de la vida se interpusieron entre yo y mis estudios.",
+      "back": "I would have liked to have become a doctor but life got in the way of my studies.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-011",
+      "front": "(A ella) Le habría gustado mucho haber sido pintora, pero la pintura nunca pagaba las facturas.",
+      "back": "She would really have liked to have become a painter but painting never paid the bills!",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-012",
+      "front": "Me habría gustado haberme hecho poeta, pero me quedé embarazada y tuve que conseguir un trabajo.",
+      "back": "I would have liked to have become a poet but I fell pregnant and had to get a job.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-013",
+      "front": "Me habría encantado haber sido abogado, pero mis notas no eran lo suficientemente buenas.",
+      "back": "I would have loved to have become a lawyer, but my grades weren't good enough.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-014",
+      "front": "(A ella) Le habría encantado haber sido economista, pero no encontró trabajo.",
+      "back": "She would have loved to have become an economist, but she couldn't find a job.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-015",
+      "front": "Me habría encantado haberme hecho dentista, pero me quedé embarazada.",
+      "back": "I would have loved to have become a dentist, but I fell pregnant.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-016",
+      "front": "¿Qué habrá sido de Brian? Hace años que no sé nada de él.",
+      "back": "Whatever became of Brian? I haven't heard from him for years.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-017",
+      "front": "¿Qué habrá sido del tal Tim? La última vez que oí hablar de él se había mudado a Toronto.",
+      "back": "Whatever became of that Tim? The last I heard, he'd moved to Toronto.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-018",
+      "front": "¿Qué habrá sido de Amy? La última vez que oí hablar de ella, se había mudado a París. ¡Desde entonces, nada!",
+      "back": "Whatever became of Amy? The last I heard, she'd moved to Paris. Since then, nothing!",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-019",
+      "front": "¿Qué habrá sido de Jake? No sé nada de él desde que se fue a Ciudad del Cabo.",
+      "back": "Whatever became of Jake? I haven't heard from him since he left for Cape Town.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-020",
+      "front": "¿Qué fue de Karen? No sé nada de ella desde que se fue a Seattle.",
+      "back": "Whatever became of Karen? I haven't heard from her since she left for Seattle.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-021",
+      "front": "No sabemos nada de Claire desde que se fue a la universidad. ¿Qué ha sido de ella?",
+      "back": "We haven't heard from Claire since she left university. Whatever became of her?",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-022",
+      "front": "Siempre me preocupo por lo que será de él.",
+      "back": "I always worry about what will become of him.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-023",
+      "front": "(Él) Siempre se está metiendo en líos. Siempre me pregunto qué será de él al final.",
+      "back": "He's always getting into trouble. I always wonder what will become of him in the end.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-024",
+      "front": "¿Qué será de nuestro Andy? Es tan tarambana.",
+      "back": "What will become of our Andy? He's such a tearaway.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-025",
+      "front": "Supongo que nunca sabremos qué fue de aquella Amy.",
+      "back": "I guess we'll never know what became of that Amy.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-026",
+      "front": "-¿Qué fue de aquel Ralph? -¡Supongo que nunca lo sabremos!",
+      "back": "-Whatever became of that Ralph? -I guess we'll never know!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-027",
+      "front": "-¿Qué fue de él? Un día estaba aquí y al siguiente se había ido. -Supongo que ya nunca lo sabremos.",
+      "back": "-Whatever became of him? One day he was here and the next he was gone! -I guess we'll never know now!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-028",
+      "front": "¿Qué le pasó a ese chico que trabajaba en la gasolinera?",
+      "back": "Whatever happened to that guy who used to work at the petrol station?",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-029",
+      "front": "¿Qué le pasó a ese chico que trabajaba en el lavadero de coches?",
+      "back": "Whatever happened to that guy who used to work at the carwash?",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-030",
+      "front": "Hace mucho que no veo a Grace por aquí. ¿Qué pasó con ella?",
+      "back": "I haven't seen Grace around here for a long time. Whatever happened to her?!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-031",
+      "front": "Conforme ha pasado el tiempo, me he vuelto algo escéptico.",
+      "back": "As time has gone by, I've become somewhat skeptical.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-032",
+      "front": "No puedes negar que a medida que ha pasado el tiempo, ella se ha vuelto algo escéptica.",
+      "back": "You can't deny that as time has gone by, she's become somewhat skeptical.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-033",
+      "front": "No se puede negar que, a medida que ha pasado el tiempo, ella se ha vuelto algo melancólica.",
+      "back": "There's no denying that as time has gone by, she's become somewhat forlorn.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-034",
+      "front": "Con el paso de los años, Hilda se ha vuelto bastante resentida.",
+      "back": "As the years have gone by, Hilda has become rather resentful.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-035",
+      "front": "Con el paso de los años, este parque se ha quedado bastante desolado.",
+      "back": "As the years have gone by, this park has become rather desolate.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-036",
+      "front": "Con el paso de los años, esta plaza, que fue tan animada, se ha quedado bastante desolada.",
+      "back": "As the years have gone by, this once vibrant square has become rather desolate.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-037",
+      "front": "Kevin se ha vuelto un poco melancólico en el último par de años.",
+      "back": "Kevin has become somewhat forlorn in the last couple of years.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-038",
+      "front": "No se puede negar que este pueblo se ha quedado algo desolado en el último par de años.",
+      "back": "There's no denying that this village has become somewhat desolate in the last couple of years.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-039",
+      "front": "No puedes negar que ella se ha vuelto bastante resentida en el último par de años.",
+      "back": "You can't deny that she's become rather resentful in the last couple of years.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-040",
+      "front": "Se ha vuelto bastante escéptica en los últimos años.",
+      "back": "She's become pretty skeptical in the last few years.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-041",
+      "front": "Este parque, que fue tan animado, ha quedado bastante desolado en los últimos años.",
+      "back": "This once vibrant park has become pretty desolate in the last few years.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-042",
+      "front": "Supongo que me he vuelto bastante escéptico en los últimos años.",
+      "back": "I guess I've become pretty skeptical in the last few years.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-043",
+      "front": "Con los años, este lugar se ha quedado cada vez más desolado.",
+      "back": "Over the years, this place has become more and more desolate.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-044",
+      "front": "Él parece haberse vuelto cada vez más resentido con los años.",
+      "back": "He seems to have become more and more resentful over the years.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-045",
+      "front": "Ella se ha vuelto cada vez más escéptica con los años.",
+      "back": "She's become more and more skeptical over the years.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-046",
+      "front": "¡Mira el chico de éxito en que se ha convertido Graham!",
+      "back": "Look at how successful Graham's become!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-047",
+      "front": "¡Mira la mujer de éxito en que se ha convertido Grace! ¡Nadie pensaba que llegaría a algo!",
+      "back": "Look at how successful Grace has become! Nobody thought she'd amount to anything!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-048",
+      "front": "¡Nadie pensaba que (él) llegaría a algo, pero mira el hombre de éxito en que se ha convertido!",
+      "back": "Nobody thought he'd amount to anything but just look at how successful he's become!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-049",
+      "front": "Mira qué seguro de sí mismo se ha vuelto Greg. ¡Sí que salió del cascarón!",
+      "back": "Look at how confident Greg's become; he's really come out of his shell!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-050",
+      "front": "Sí que ha salido Shania del cascarón.",
+      "back": "Shania's really come out of her shell.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-051",
+      "front": "¡Mira lo segura de sí misma que está últimamente!",
+      "back": "Just look at how confident she's become lately!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-052",
+      "front": "¡Mira qué seguro de sí mismo se ha vuelto James! ¡Sí que se ha convertido en un éxito entre las mujeres!",
+      "back": "Just look at how confident James has become! He's really become a hit with the ladies!",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-053",
+      "front": "¡Estamos todos asombrados por lo segura de sí misma que se ha vuelto! ¡Ha salido del cascarón de verdad!",
+      "back": "We're all amazed at how confident she's become! She's really come out of her shell!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-054",
+      "front": "Estoy asombrado por lo seguro de sí mismo que se ha vuelto Ian. ¡Ahora sí que tiene éxito entre las mujeres!",
+      "back": "I'm amazed at how confident Ian's become. He's really become a hit with the ladies!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-055",
+      "front": "Estoy asombrado por el chico de éxito en el que se ha convertido. Nadie pensaba que llegaría a algo.",
+      "back": "I'm amazed at how successful he's become. Nobody thought he'd amount to anything.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-056",
+      "front": "¡Es increíble lo segura de sí misma que se ha vuelto Helen últimamente!",
+      "back": "It's incredible just how confident Helen's become recently!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-057",
+      "front": "¡Es increíble el chico de éxito en el que se ha convertido James en los últimos años!",
+      "back": "It's incredible just how successful James has become over the last few years!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-058",
+      "front": "Es increíble lo segura de sí misma que se ha vuelto Shania últimamente. ¡Ha salido del cascarón de verdad!",
+      "back": "It's incredible just how confident Shania's become recently. She's really come out of her shell!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-059",
+      "front": "¡(Ella) Se ha convertido en una de 'esas' personas!",
+      "back": "She's become one of those people!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-060",
+      "front": "¡No me puedo creer que te hayas convertido en una de 'esas' personas!",
+      "back": "I can't believe you've become one of those people!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-061",
+      "front": "Entonces, antes fumabas pero ahora estás totalmente en contra de ello. ¡Puagh! ¡Te has convertido en una de 'esas' personas!",
+      "back": "So, you used to smoke but now you're dead against it. Ugh! You've become one of those people!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-062",
+      "front": "-No todos los licenciados en Biología se hacen biólogos. -Es verdad. Algunos sí y otros no.",
+      "back": "-Not all Biology graduates become biologists. -True, some do and some don't.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-063",
+      "front": "-No todos los licenciados en Derecho se hacen abogados. -Es verdad. Algunos sí y otros no.",
+      "back": "-Not all Law graduates become lawyers. -True, some do and some don't.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-064",
+      "front": "-No todos los licenciados en Economía se hacen economistas. -Es verdad. Unos sí y otros no.",
+      "back": "-Not all Economics graduates become economists. -True, some do and some don't.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-065",
+      "front": "No todos los licenciados en Economía llegan a ser economistas.",
+      "back": "Not all Economics graduates go on to become economists.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-066",
+      "front": "No todos los licenciados en Historia llegan a ser historiadores.",
+      "back": "Not all History graduates go on to become historians.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-067",
+      "front": "Algunos licenciados en Filosofía llegan a ser filósofos y otros no.",
+      "back": "Some Philosophy graduates go on to become philosophers and some don't.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-068",
+      "front": "Algunos licenciados en Economía se hacen economistas y otros no.",
+      "back": "Some Economics graduates become economists and others don't.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-069",
+      "front": "Algunos licenciados en Derecho se hacen abogados y otros no.",
+      "back": "Some Law graduates become lawyers and others don't.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-070",
+      "front": "Algunos licenciados en Contabilidad se hacen contables y otros no.",
+      "back": "Some Accounting graduates become accountants and others don't.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-071",
+      "front": "Algunos licenciados en Medicina llegan a ser médicos y otros no.",
+      "back": "Some Medicine graduates go on to become doctors and others don't.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-072",
+      "front": "Algunos licenciados en Ingeniería llegan a ser ingenieros y otros no.",
+      "back": "Some Engineering graduates go on to become engineers and others don't.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-073",
+      "front": "Algunos licenciados en Derecho llegan a ser abogados y otros no.",
+      "back": "Some Law graduates go on to become lawyers and others don't.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-074",
+      "front": "Sólo unos pocos licenciados en Periodismo llegan a ser periodistas al final.",
+      "back": "Only a few Journalism graduates eventually go on to become journalists.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-075",
+      "front": "Sólo unos pocos licenciados en Historia finalmente llegan a ser historiadores.",
+      "back": "Only a few History graduates eventually go on to become historians.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-076",
+      "front": "Sólo unos pocos licenciados en Arte finalmente llegan a ser artistas de éxito.",
+      "back": "Only a few Art graduates eventually go on to become successful artists.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-077",
+      "front": "Con los años se ha vuelto un amargado.",
+      "back": "He's grown bitter over the years.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-078",
+      "front": "Se ha vuelto un amargado a medida que se ha hecho mayor.",
+      "back": "He's grown bitter as he's got older.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-079",
+      "front": "A medida que ha ido envejeciendo, se ha hecho cada vez más amargado.",
+      "back": "As he's got older, he's grown more and more bitter.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-080",
+      "front": "Me he habituado a su (de ella) cara.",
+      "back": "I've grown accustomed to her face.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-081",
+      "front": "Me he habituado a su presencia (de ella) con el paso del tiempo.",
+      "back": "As time has gone by, I've grown accustomed to her presence.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-082",
+      "front": "Me habitué a su (de ella) cara con el paso de los años.",
+      "back": "As the years went by, I grew accustomed to her face.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-083",
+      "front": "Le he cogido mucho cariño (a él) con el paso de los años.",
+      "back": "I've grown quite fond of him over the years.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-084",
+      "front": "Nos hemos cogido mucho cariño con el paso del tiempo.",
+      "back": "We've grown quite fond of each other as time has gone by.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-085",
+      "front": "No se podían aguantar al principio, pero se han cogido cariño ahora.",
+      "back": "They couldn't stand each other at first but now they've grown quite fond of each other.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-086",
+      "front": "(Ella) Se ha cansado del proyecto y le gustaría concentrarse en otra cosa.",
+      "back": "She's grown weary of the project and wishes she could concentrate on something else.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-087",
+      "front": "Nick se ha cansado de vivir en la zona de guerra. Ahora quiere una vida sencilla en el campo.",
+      "back": "Nick's grown weary of living in the warzone. Now he wants a simple life in the country.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-088",
+      "front": "Con razón se siente tan cansada de la ciudad. Ha visto tanto crimen aquí con el paso de los años.",
+      "back": "It's no wonder she feels weary of the city. She's seen so much crime here over the years.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-089",
+      "front": "Estábamos tan enamorados; pero en los últimos años él se ha convertido en una persona distante.",
+      "back": "We used to be so in love but in recent years, he's grown cold.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-090",
+      "front": "Mi mujer se ha convertido en una persona distante con el paso de los años ¡y estábamos tan unidos antes!",
+      "back": "My wife has grown cold over the years and we used to be so close!",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-091",
+      "front": "No puedo quitarme de la cabeza la idea de que mi marido se ha convertido en una persona distante con el paso de los años.",
+      "back": "I can't shake the feeling that my husband's grown cold over the years.",
+      "sourcePage": 73
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-96",
+  "bookTitle": "Libro 96",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "Fue proclamado rey en 1940.",
+      "back": "He became king in 1940.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "Fue proclamada reina en 1952.",
+      "back": "She became queen in 1952.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "Si la memoria no me falla, fue proclamada reina en 1952.",
+      "back": "As far as I can remember, she became queen in 1952.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "Ella fue nombrada primera ministra en 2010.",
+      "back": "She became prime minister in 2010.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "Él fue nombrado presidente en 2011.",
+      "back": "He became president in 2011.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "Si la memoria no me falla, él fue nombrado primer ministro en 2013.",
+      "back": "As far as I can remember, he became prime minister in 2013.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "Peter III fue nombrado emperador en el siglo XV.",
+      "back": "Peter III became emperor in the 15th century.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "Anna Wells fue nombrada emperatriz en el siglo XX.",
+      "back": "Anna Wells became empress in the 20th century.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "Si la memoria no me falla, él fue nombrado emperador en el siglo XV.",
+      "back": "As far as I can remember, he became emperor in the 15th century.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "Fue nombrada embajadora hace dos años.",
+      "back": "She became an ambassador two years ago.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "Si la memoria no me falla, ella fue nombrada embajadora hace cinco años.",
+      "back": "As far as I can remember, she became ambassador five years ago.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "Él fue nombrado embajador de España en Estados Unidos el año pasado.",
+      "back": "He became the Spanish ambassador to the United States last year.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "¿Cuándo fue proclamada reina? -Fue proclamada reina en 2013.",
+      "back": "When did she become queen? -She became queen in 2013.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "¿Cuándo fue proclamado rey? -Fue proclamado rey en 2010.",
+      "back": "When did he become king? -He became king in 2010.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "¿Cuándo fue nombrada embajadora? -Fue nombrada embajadora en 2009, si la memoria no me falla.",
+      "back": "When did she become an ambassador? -She became an ambassador in 2009 as far as I can remember.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Se hizo rica tras realizar algunas inversiones inteligentes.",
+      "back": "She became rich after making some wise investments.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "¿Cómo se hizo rica?",
+      "back": "How did she become rich?",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "Se hizo rico tras realizar muchas inversiones inteligentes.",
+      "back": "He became rich after making lots of wise investments.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "Ella se hizo famosa después de aparecer en el programa.",
+      "back": "She became famous after she appeared on the show.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "¿Cómo se hizo famosa?",
+      "back": "How did she become famous?",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "Se hizo famosa después de casarse con el cantante.",
+      "back": "She became famous after she married the singer.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "Esa marca se puso de moda después de que ella comenzara a usarla.",
+      "back": "That brand became fashionable after she started wearing it.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "¿Cuándo se puso de moda esa marca?",
+      "back": "When did that brand become fashionable?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "Se puso de moda después de aparecer en la película.",
+      "back": "It became fashionable after it appeared in the film.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Él se distanció después de que se lo dijeran.",
+      "back": "He became distant after they told him.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "¿Sabes por qué (ella) se ha vuelto tan distante últimamente?",
+      "back": "Do you know why she's become so distant lately?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "Ella se volvió distante después de que él se fuera.",
+      "back": "She became distant after he left.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "¿Cómo se volvió más asertiva?",
+      "back": "How did she become more assertive?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "Ella se volvió más asertiva; tenía que hacerlo.",
+      "back": "She became more assertive; she had to.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Se volvió más asertiva porque no le quedaba otra opción.",
+      "back": "She became more assertive because she had no other choice.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "Esto está empezando a convertirse en un hábito.",
+      "back": "This is starting to become a habit.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "Él ha llegado tarde muchas veces este mes. Su tardanza está empezando a convertirse en un hábito.",
+      "back": "He's been late a lot this month. His tardiness is starting to become a habit.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "Sus (de él) cambios de humor se están empezando a convertir en un hábito.",
+      "back": "His mood swings are starting to become a habit.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "Sus quejas constantes (de él) están empezando a hacerse fastidiosas.",
+      "back": "His constant complaining is starting to become annoying.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "Su forma de masticar (de ella) se está volviendo fastidiosa.",
+      "back": "Her chewing is starting to become annoying.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "¿No crees que sus (de él) quejas constantes se están empezando a volver un fastidio?",
+      "back": "Don't you think his constant moaning is starting to become annoying?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "Los exámenes de acceso a la universidad están empezando a volverse más fáciles.",
+      "back": "University entrance exams are starting to become easier.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "Creo que los exámenes de acceso a la universidad están empezando a volverse más difíciles.",
+      "back": "I think university entrance exams are starting to become harder.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "No cabe duda de que aprender a conducir se está empezando a hacer más difícil.",
+      "back": "Learning to drive is definitely starting to become harder.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "La falta de zonas de aparcamiento en esta ciudad se está volviendo un problema.",
+      "back": "The lack of parking spaces in this city is starting to become an issue.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "El calentamiento global se está convirtiendo en un gran problema.",
+      "back": "Global warming is starting to become a big issue.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "El nivel de la moral en su departamento (de ellos) se está convirtiendo en un gran problema.",
+      "back": "The level of morale in their department is starting to become a big issue.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "(Ello) Se está empezando a convertir en un hábito.",
+      "back": "It's starting to become a bit of a habit.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "Él se está empezando a convertir en una molestia.",
+      "back": "He's starting to become a bit of a nuisance.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "Su (de ella) forma de masticar está empezando a hacerse un poco pesada.",
+      "back": "Her chewing is starting to become a bit trying.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "Él consiguió hacerse abogado después de sacar la carrera de medicina.",
+      "back": "He went on to become a lawyer, after getting a degree in medicine.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "Después de superar la ansiedad crónica, ella consiguió sacar una carrera.",
+      "back": "After recovering from chronic anxiety, she went on to get a degree.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "Él consiguió hacerse médico después de graduarse en Harvard.",
+      "back": "He went on to become a physician after graduating from Harvard.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "Él consiguió convertirse en uno de los autores más reconocidos de su tiempo.",
+      "back": "He went on to become one of the most recognized writers of his time.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "Ella consiguió convertirse en una de las empresarias más ricas de su tiempo.",
+      "back": "She went on to become one of the richest entrepreneurs of her time.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "Ella consiguió convertirse en una de las actrices con más éxito de todos los tiempos.",
+      "back": "She went on to become one of the most successful actresses of all time.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "Después de años de duro trabajo, ella al final consiguió convertirse en una emprendedora de éxito.",
+      "back": "After years of hard work, she eventually went on to become a successful entrepreneur.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "Andy se recuperó de su adicción a las drogas y al final consiguió hacerse policía.",
+      "back": "Andy recovered from drug addiction and eventually went on to become a policeman.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Él se especializó en periodismo, y con el tiempo consiguió hacerse un autor consumado.",
+      "back": "He specialized in journalism and he eventually went on to become an accomplished author.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "Nadie esperaba que él llegara a convertirse en el CEO.",
+      "back": "Nobody expected him to go on to become the CEO.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "Nunca esperé que ella consiguiera convertirse en presidenta de la compañía.",
+      "back": "I never expected her to go on to become the president of the company.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "Era un fracasado en el colegio. Nadie esperaba que consiguiera convertirse en una estrella.",
+      "back": "He was such a loser at school. Nobody expected him to go on to become a star.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "Desde entonces él ha conseguido convertirse en un emprendedor de éxito.",
+      "back": "He has since gone on to become a very successful entrepreneur.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "Desde que dejó el periódico, Jim ha conseguido convertirse en un autor consumado.",
+      "back": "Since leaving the newspaper, Jim's gone on to become an accomplished author.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "Él era un excelente estudiante y desde que se graduó ha conseguido convertirse en un abogado de éxito.",
+      "back": "He was a great student and since graduating, he's gone on to become a successful lawyer.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "La oruga se transformó en mariposa.",
+      "back": "The caterpillar turned into a butterfly.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "No todas las orugas se transforman en mariposas.",
+      "back": "Not all caterpillars turn into butterflies.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "Algunas orugas se transforman en polillas.",
+      "back": "Some caterpillars turn into moths.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "En este cuento de hadas el príncipe se convierte en rana.",
+      "back": "In this fairytale, the prince turns into a frog.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "La bruja convirtió al príncipe en una rana.",
+      "back": "The witch turned the prince into a frog.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "La princesa tuvo que besar a la rana para volver a convertirla en príncipe.",
+      "back": "The princess had to kiss the frog to turn him back into a prince.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "La manifestación pacífica rápidamente se transformó en disturbios.",
+      "back": "The peaceful protest quickly turned into a riot.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "Después de ser ascendido a director adjunto, se transformó en un pequeño dictador.",
+      "back": "After being promoted to deputy manager, he turned into a little dictator.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "Después de que Susan presentara las cifras de ventas, su jefe se transformó en un ogro.",
+      "back": "After Susan presented the sales figures, her boss turned into an ogre.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "Creo que él se está volviendo un poco pesado.",
+      "back": "I think he's turning into a bit of a pain in the neck.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "Desde que comenzó a trabajar como director adjunto, se ha convertido en un pesado.",
+      "back": "Since he started working as deputy manager, he's turned into a pain in the neck.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "En seguida se volvió una pesada cuando fue ascendida.",
+      "back": "She quickly turned into a pain in the neck when she was promoted.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "¿Sabías que Jesús fue capaz de transformar agua en vino?",
+      "back": "Did you know that Jesus was able to turn water into wine?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "Nadie nunca ha sido capaz de transformar plomo en oro.",
+      "back": "Nobody's ever been able to turn lead into gold.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "¿Cómo fue Jesús capaz de transformar agua en vino? -Fue un milagro.",
+      "back": "How was Jesus able to turn water into wine? -It was a miracle.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "Se casaron en una iglesia.",
+      "back": "They got married in a church.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Nos casamos en el registro civil.",
+      "back": "We got married in a registry office.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "¿Os casasteis en una iglesia o en el registro civil?",
+      "back": "Did you get married in a church or in a registry office?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Estoy empezando a cansarme. Creo que me voy a ir a la cama.",
+      "back": "I'm starting to get tired. I think I'm going to go to bed.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "Para serte sincera, empiezo a cansarme de ti.",
+      "back": "If I'm honest, I'm starting to get tired of you.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "Ella se enfrentó a él y le dijo que se estaba cansando de su actitud.",
+      "back": "She confronted him and told him she was getting tired of his attitude.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Empezaste lento, pero creo que tu trabajo está mejorando.",
+      "back": "You had a slow start, but I think your work is getting better.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "Me he sentido un poco enfermo últimamente, pero ya estoy empezando a mejorarme.",
+      "back": "I've been feeling a little ill recently, but I'm starting to get better now.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "Él estaba muy enfermo la semana pasada, pero ahora se está mejorando.",
+      "back": "He was feeling very ill last week but he's getting better now.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Pensé que tu trabajo mejoraría, pero en realidad está empeorando.",
+      "back": "I thought your work was going to improve but it's actually getting worse.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Tu trabajo no está mejorando; ¡en realidad está empeorando!",
+      "back": "Your work isn't getting better; it's actually getting worse!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "Tom empezó a sentirse mal ayer y ahora está empeorando.",
+      "back": "Tom started feeling ill yesterday and now he's just getting worse.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "¿Por qué estás tardando tanto en vestirte, Ian?",
+      "back": "Why is it taking you so long to get dressed, Ian?!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Perdona que lleguemos tarde, Helen; ¡Ian tardó media hora en vestirse!",
+      "back": "Sorry we're late, Helen; it took Ian half an hour to get dressed!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "Me vestí en 15 minutos. ¿Por qué no puedes ser rápida como yo?",
+      "back": "I got dressed in 15 minutes. Why can't you be quick like me?",
+      "sourcePage": 45
+    }
+  ]
+}
