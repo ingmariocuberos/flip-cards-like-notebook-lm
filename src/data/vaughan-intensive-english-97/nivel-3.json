@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-97",
+  "bookTitle": "Libro 97",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "Ojalá hubiera viajado más cuando era más joven.",
+      "back": "I wish I'd travelled more when I was younger.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-002",
+      "front": "A él le gustaría haber viajado más de joven. Ahora que tiene familia, no puede.",
+      "back": "He wishes he'd travelled more when he was younger. Now that he has a family, he can't.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-003",
+      "front": "A ella le gustaría no haber viajado durante un tiempo tan largo. ¡Ahora está sin un duro!",
+      "back": "She wishes she hadn't travelled for such a long time. She's completely broke now!",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-004",
+      "front": "Ojalá hubiera puesto más crema solar en la maleta.",
+      "back": "If only I'd packed more sunscreen.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-005",
+      "front": "Ojalá hubiera puesto menos jerseys en la maleta, tendría más espacio para regalos.",
+      "back": "If only I'd packed fewer jumpers, I'd have more space for gifts.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-006",
+      "front": "¡Ojalá no hubiera puesto tanto en la maleta! ¿Cómo voy a llevar todos estos regalos a casa?",
+      "back": "If only I hadn't packed so much! How am I going to bring back all these gifts?",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-007",
+      "front": "Aquí está mi crema para después del sol. Pensaba que se me había olvidado meterla en la maleta.",
+      "back": "Here's my after-sun (lotion). I thought I'd forgotten to pack it!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-008",
+      "front": "-Mira lo que he encontrado; tu maquinilla de afeitar. -Genial, pensaba que se me había olvidado meterla en la maleta.",
+      "back": "-Look what I've found; your razor. -Brilliant, I thought I'd forgotten to pack that.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-009",
+      "front": "(Ella) Pensaba que se le había olvidado meter su pasaporte en la maleta, así que puedes imaginar su alivio al encontrarlo.",
+      "back": "She thought she'd forgotten to pack her passport so you can imagine her relief when she found it!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-010",
+      "front": "¡Gracias a Dios! Estaba seguro/a de que se me había olvidado poner eso en la maleta.",
+      "back": "Thank God! I was sure I'd forgotten to pack that.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-011",
+      "front": "(Ella) Estaba segura de que se le había olvidado meter el pasaporte en la maleta.",
+      "back": "She was sure she'd forgotten to pack her passport.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-012",
+      "front": "(Él) Estaba seguro de que se le había olvidado poner su maquinilla de afeitar en la maleta. Se sintió tan aliviado al verla en su equipaje.",
+      "back": "He was sure he'd forgotten to pack his razor. He was so relieved to see it in his luggage.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-013",
+      "front": "(Yo) No habría viajado allí si hubiera sabido que iba a haber un huracán.",
+      "back": "I wouldn't have travelled there if I'd known there was going to be a hurricane.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-014",
+      "front": "(Ella) No habría puesto tanta ropa en la maleta si hubiera sabido que iba a hacer tanto calor.",
+      "back": "She wouldn't have packed so many clothes if she'd known it was going to be that hot.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-015",
+      "front": "No habríamos viajado allí si hubiéramos visto las noticias antes.",
+      "back": "We wouldn't have travelled there if we'd seen the news beforehand.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-016",
+      "front": "Gracias a las teleconferencias, no tengo que hacer tantos viajes de negocios hoy en día.",
+      "back": "Thanks to teleconferencing, I don't have to go on so many business trips these days.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-017",
+      "front": "(Ella) Me dijo que se iba de viaje de negocios la semana que viene.",
+      "back": "She told me that she was going on a business trip next week.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-018",
+      "front": "Ojalá (yo) no hubiera hecho tantos viajes de negocios.",
+      "back": "I wish I hadn't gone on so many business trips.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-019",
+      "front": "Estoy fuera por trabajo la semana que viene. No me llames a no ser que sea absolutamente urgente.",
+      "back": "I'm away on business next week. Don't ring me unless it's absolutely urgent.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-020",
+      "front": "Carlotta está de viaje por trabajo en estos momentos. ¿Quieres dejarle un mensaje?",
+      "back": "Carlotta is away on business at the moment. Would you like me to leave her a message?",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-021",
+      "front": "Siento haber tardado tanto en contestarte. He estado de viaje por trabajo.",
+      "back": "I'm sorry it's taken me so long to get back to you. I've been away on business.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-022",
+      "front": "Yo no pagaría asientos de clase Business de mi bolsillo.",
+      "back": "I'd never pay for seats in Business Class out of my own pocket.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-023",
+      "front": "Preferiría viajar en clase Business. Es mucho más cómodo que viajar en clase Turista.",
+      "back": "I'd rather travel in Business Class. It's far more comfortable than travelling in Economy Class.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-024",
+      "front": "(Ella) Preferiría que la empresa le pagara el viaje en clase Business.",
+      "back": "She'd rather the company paid for her to travel in Business class.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-025",
+      "front": "Nos han dado una tarjeta de crédito especial para cubrir los gastos del viaje.",
+      "back": "We've been given a special credit card to cover travel expenses.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-026",
+      "front": "Para reducir los gastos del viaje, siempre viajo en clase Turista dentro de la UE.",
+      "back": "In order to reduce travel expenses, I always travel in Economy Class within the EU.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-027",
+      "front": "A partir de ahora, quiero que viajes en clase Turista para recortar los gastos del viaje.",
+      "back": "From now on, I want you travelling in Economy Class in order to cut back on travel expenses.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-028",
+      "front": "Me temo que el señor Jones no está en la oficina hasta el lunes. ¿Quiere dejarle un mensaje?",
+      "back": "I'm afraid Mr. Jones is out of the office until Monday. Can I take a message?",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-029",
+      "front": "Respuesta automatizada: estaré fuera de la oficina desde el 17 de junio hasta el 21 de junio.",
+      "back": "Automated email response: I will be out of the office from June 17th to June 21st.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-030",
+      "front": "Estoy actualmente fuera de la oficina. Para cualquier pregunta, por favor póngase en contacto con Karen Smith.",
+      "back": "I am currently out of the office. If you have any questions, please contact my colleague Karen Smith.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-031",
+      "front": "Puede que encuentres un buen chollo si organizas tu viaje con la ayuda de un agente de viajes.",
+      "back": "You might find a good bargain if you organize your trip with the help of a travel agent.",
+      "sourcePage": 64
+    },
+    {
+      "id": "s3-032",
+      "front": "Como agente de viajes, tienes un viaje al año gratis. ¡Podrías ahorrar un dineral!",
+      "back": "As a travel agent, you get one free trip a year. You could save a fortune!",
+      "sourcePage": 64
+    },
+    {
+      "id": "s3-033",
+      "front": "Ir a una agencia de viajes puede ahorrarte el lío de organizar unas vacaciones.",
+      "back": "Going to a travel agent can take away all the hassle of organizing a holiday.",
+      "sourcePage": 64
+    },
+    {
+      "id": "s3-034",
+      "front": "No puedo hacer el suficiente hincapié en la importancia de adquirir un seguro de viaje antes de ir al extranjero.",
+      "back": "I can't stress enough the importance of getting travel insurance before going abroad.",
+      "sourcePage": 64
+    },
+    {
+      "id": "s3-035",
+      "front": "No le puedo insistir lo suficiente sobre la importancia de tener un seguro de viaje.",
+      "back": "I can't stress to you enough the importance of having travel insurance.",
+      "sourcePage": 64
+    },
+    {
+      "id": "s3-036",
+      "front": "¿Le gustaría comprar un seguro de viaje?",
+      "back": "Would you like to purchase travel insurance?",
+      "sourcePage": 64
+    },
+    {
+      "id": "s3-037",
+      "front": "Un adaptador europeo es totalmente inútil en Canadá.",
+      "back": "A European travel adaptor is totally useless in Canada.",
+      "sourcePage": 65
+    },
+    {
+      "id": "s3-038",
+      "front": "Compré por accidente un adaptador del RU en vez de uno de EEUU.",
+      "back": "I accidentally bought a UK travel adaptor instead of an American one.",
+      "sourcePage": 65
+    },
+    {
+      "id": "s3-039",
+      "front": "¿Le gustaría comprar uno de nuestros adaptadores de edición limitada? ¡Sólo cuesta 9,99 €!",
+      "back": "Would you like to purchase one of our limited edition travel adaptors? Only €9.99!",
+      "sourcePage": 65
+    },
+    {
+      "id": "s3-040",
+      "front": "Te haremos la reserva del hotel, pero tendrás que ocuparte tú de tus propios planes de viaje.",
+      "back": "We'll book the hotel for you, but you'll need to make your own travel arrangements.",
+      "sourcePage": 65
+    },
+    {
+      "id": "s3-041",
+      "front": "Yo que tú, no organizaría el viaje todavía.",
+      "back": "I wouldn't make travel arrangements just yet if I were you.",
+      "sourcePage": 65
+    },
+    {
+      "id": "s3-042",
+      "front": "Si desea modificar sus planes de viaje, tendrá que hacerlo en los próximos 30 días.",
+      "back": "If you wish to make any modifications to your travel arrangements, you'll need to do so within 30 days.",
+      "sourcePage": 65
+    },
+    {
+      "id": "s3-043",
+      "front": "El mareo que me entra al viajar es lo que más temo antes de hacer un viaje largo.",
+      "back": "Travel sickness is the thing I dread the most before going on a long journey.",
+      "sourcePage": 65
+    },
+    {
+      "id": "s3-044",
+      "front": "Siempre temo hacer viajes largos porque me mareo mucho al viajar.",
+      "back": "I always dread going on long journeys because I suffer from travel sickness.",
+      "sourcePage": 65
+    },
+    {
+      "id": "s3-045",
+      "front": "¿Se marea al viajar? Puede comprar pastillas para el mareo a bordo. ¡Sólo cuestan 12,99 €!",
+      "back": "Do you suffer from travel sickness? You can purchase travel sickness tablets on board. Only €12.99!",
+      "sourcePage": 65
+    },
+    {
+      "id": "s3-046",
+      "front": "¿Puedes ayudarme a guardar la vajilla de porcelana antes de que lleguen los niños?",
+      "back": "Can you help me pack away the china before the kids arrive?",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-047",
+      "front": "¿Puedes ayudarme a guardar los platos viejos y sacar la vajilla de porcelana? ¡Sólo para mantener las apariencias!",
+      "back": "Can you help me pack away the old plates and bring out the china? Just to keep up appearances!",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-048",
+      "front": "Este sitio es una pocilga. ¡Guarda todas estas herramientas y pasa la aspiradora!",
+      "back": "This place is a pigsty. Pack away all these tools and hoover up!",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-049",
+      "front": "Forra las cajas con papel de burbujas antes de meterlas en el maletero.",
+      "back": "Line the boxes with bubble wrap before you pack them into the boot.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-050",
+      "front": "Antes de meter los vasos en el maletero, recuerda forrar las cajas con papel de burbujas.",
+      "back": "Before you pack the glasses into the boot of the car, remember to line the boxes with bubble wrap.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-051",
+      "front": "Puedes meter toda la ropa en bolsas de basura, pero la vajilla tiene que meterse en cajas.",
+      "back": "You can pack all the clothes into bin bags but the crockery has to be packed into boxes.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-052",
+      "front": "(Ella) Hizo las maletas y se fue a vivir a España.",
+      "back": "She packed up and moved to Spain.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-053",
+      "front": "(Él) Hizo las maletas en el campo y se trasladó a la capital.",
+      "back": "He packed up his life in the country and moved to the capital.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-054",
+      "front": "Él le dijo que hiciera las maletas y se largara.",
+      "back": "He told her to pack up her things and get out.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-055",
+      "front": "A veces tengo la tentación de dejar este trabajo y emprender un viaje.",
+      "back": "Sometimes I feel tempted to pack in this job and go travelling.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-056",
+      "front": "Estoy a puntito de abandonar mi carrera y dejar todo atrás.",
+      "back": "I am this close to packing in my career and leaving everything behind.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-057",
+      "front": "Ella asombró a todos cuando acabó con su carrera y dejó todo atrás.",
+      "back": "She astonished everyone when she packed in her career and left everything behind.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-058",
+      "front": "Si una idea para un proyecto no funciona, olvídala y empieza con otra.",
+      "back": "If a project idea doesn't work, pack it in and start on another one.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-059",
+      "front": "¡Jacob! ¡Basta ya!",
+      "back": "Jacob! Pack it in, now!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-060",
+      "front": "(Él) Me estaba poniendo de los nervios, así que al final le dije que se acabó.",
+      "back": "He was really getting on my nerves so I eventually told him to pack it in.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-061",
+      "front": "Yo no podría imaginar nada más terrorífico que tropezarme con una manada de lobos.",
+      "back": "I couldn't imagine anything more frightening than coming across a pack of wolves.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-062",
+      "front": "¿Qué harías tú si estuvieras de acampada en el bosque y te tropezaras con una manada de lobos?",
+      "back": "What would you do if you were camping in the forest and you came across a pack of wolves?",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-063",
+      "front": "Los lobos suelen viajar en manadas por protección y porque son animales sociales.",
+      "back": "Wolves often travel in packs for protection and because they're social animals.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-064",
+      "front": "Cada vez que veo a una manada de perros, no puedo evitar ponerme nervioso.",
+      "back": "Whenever I see a pack of dogs, I can't help but feel nervous.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-065",
+      "front": "He visto a manadas de perros intimidar a gente antes. ¡Son terroríficos!",
+      "back": "I've seen packs of dogs intimidate people before. They're terrifying.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-066",
+      "front": "Los perros viajan en manadas por las mismas razones por las que lo hacen los lobos.",
+      "back": "Dogs travel in packs for the same reasons that wolves do.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-067",
+      "front": "A pesar de estar bajo juramento, aún así él le contó una sarta de mentiras al juez.",
+      "back": "Despite being under oath, he still told a pack of lies to the judge.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-068",
+      "front": "Ella no tiene conciencia. Le contó al juez una sarta de mentiras a pesar de estar bajo juramento.",
+      "back": "She has no conscience. She told the judge a pack of lies despite being under oath.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-069",
+      "front": "Sé que toda su historia es una sarta de mentiras. Conozco todos los hechos.",
+      "back": "I know that his entire account of the event is a pack of lies. I know all the facts.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-070",
+      "front": "Si estudias a una manada de lobos, verás que es fácil localizar al líder de la manada.",
+      "back": "If you study a pack of wolves, you'll see that it's easy to spot the pack leader.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-071",
+      "front": "¿Qué le pasaría al resto de la manada si muriera el líder de la manada?",
+      "back": "What would happen to the rest of the pack if the pack leader died?",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-072",
+      "front": "Si muriera el líder de la manada, entonces normalmente un nuevo líder le sustituiría.",
+      "back": "If the pack leader died, then a new pack leader would normally replace them.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-073",
+      "front": "El animal más fuerte se hará el líder de la manada.",
+      "back": "The strongest animal will become the leader of the pack.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-074",
+      "front": "Si tu perro siente que él es el líder de la manada en tu hogar, tienes un problema.",
+      "back": "If your dog feels like he or she is the leader of the pack in your home, you have a problem.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-075",
+      "front": "El líder de la manada suele ser el más fuerte.",
+      "back": "The leader of the pack is normally the strongest one.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-076",
+      "front": "Si yo fuera tú, viajaría con poco equipaje.",
+      "back": "If I were you, I'd travel light.",
+      "sourcePage": 74
+    },
+    {
+      "id": "s3-077",
+      "front": "Yo viajaría con poco equipaje si fuera tú. No te harán falta muchas cosas.",
+      "back": "I'd travel light if I were you. You won't need very much stuff.",
+      "sourcePage": 74
+    },
+    {
+      "id": "s3-078",
+      "front": "Cuando llegues allí, ya tendrás todo lo que te hace falta, así que viaja con poco equipaje.",
+      "back": "When you get there, you'll already have everything you need, so travel light.",
+      "sourcePage": 74
+    },
+    {
+      "id": "s3-079",
+      "front": "¡Se acabó! ¡Haz las maletas!",
+      "back": "Right, that's it! Pack your bags!",
+      "sourcePage": 74
+    },
+    {
+      "id": "s3-080",
+      "front": "¡No puedo más! ¡Haz las maletas y lárgate!",
+      "back": "I've had enough! Pack your bags and get out!",
+      "sourcePage": 74
+    },
+    {
+      "id": "s3-081",
+      "front": "Le dije (a ella) que hiciera las maletas y que se largara de mi casa.",
+      "back": "I told her to pack her bags and get out of my house.",
+      "sourcePage": 74
+    },
+    {
+      "id": "s3-082",
+      "front": "No te pases con el whisky. Pega muy fuerte.",
+      "back": "Don't overdo it on the whiskey. It really packs a punch.",
+      "sourcePage": 75
+    },
+    {
+      "id": "s3-083",
+      "front": "Yo no me pasaría con esas guindillas. Pegan fuerte de verdad.",
+      "back": "I wouldn't mess with those chilis. They really pack a punch.",
+      "sourcePage": 75
+    },
+    {
+      "id": "s3-084",
+      "front": "(Él) Aprendió a las malas que Philip sabe pegar fuerte cuando quiere.",
+      "back": "He found out the hard way that Philip knows how to pack a good punch when he wants to.",
+      "sourcePage": 75
+    },
+    {
+      "id": "s3-085",
+      "front": "-¿Sabes cuánto gana? -¡Pues aparentemente gana un dineral!",
+      "back": "-Do you know how much he earns? -Well, apparently he earns a packet!",
+      "sourcePage": 75
+    },
+    {
+      "id": "s3-086",
+      "front": "Ella ganó un dineral en su último trabajo, pero tenía que trabajar muchísimo.",
+      "back": "She earned a packet in her last job but she really had to work for it!",
+      "sourcePage": 75
+    },
+    {
+      "id": "s3-087",
+      "front": "Puede que ganara un dineral en su último trabajo, pero no estaba contenta trabajando allí.",
+      "back": "She may have earned a packet in her previous job, but she wasn't happy working there.",
+      "sourcePage": 75
+    },
+    {
+      "id": "s3-088",
+      "front": "Siempre viaja ligero porque compra todo lo que le falta allí. Aparentemente gana un dineral.",
+      "back": "He always travels light because he buys all he needs there. Apparently, he earns a packet.",
+      "sourcePage": 75
+    },
+    {
+      "id": "s3-089",
+      "front": "Mantente lejos de ese chico. Se enfada fácilmente y pega duro.",
+      "back": "Stay away from that guy. He gets angry very easily and he packs a punch.",
+      "sourcePage": 75
+    },
+    {
+      "id": "s3-090",
+      "front": "Llegué al punto en que no podía más y le dije que hiciera las maletas.",
+      "back": "I got to the point where I couldn't cope anymore, so I told him to pack his bags.",
+      "sourcePage": 75
+    }
+  ]
+}

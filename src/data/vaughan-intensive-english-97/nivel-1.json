@@ -1,0 +1,496 @@
+{
+  "bookId": "vaughan-intensive-english-97",
+  "bookTitle": "Libro 97",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Me gusta viajar.",
+      "back": "I like to travel.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-002",
+      "front": "A Michael le gusta viajar.",
+      "back": "Michael likes to travel.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-003",
+      "front": "A él le gusta mucho viajar.",
+      "back": "He really likes to travel.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-004",
+      "front": "Me encanta viajar.",
+      "back": "I love to travel.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-005",
+      "front": "A Catherine le encanta viajar.",
+      "back": "Catherine loves to travel.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-006",
+      "front": "A ella le fascina viajar.",
+      "back": "She really loves to travel.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-007",
+      "front": "Michael disfruta viajando.",
+      "back": "Michael enjoys travelling.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-008",
+      "front": "Disfruto viajando.",
+      "back": "I enjoy travelling.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-009",
+      "front": "Ella disfruta mucho viajando.",
+      "back": "She really enjoys travelling.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-010",
+      "front": "No me gusta viajar.",
+      "back": "I don't like to travel.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-011",
+      "front": "Ella no disfruta viajando.",
+      "back": "She doesn't enjoy travelling.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-012",
+      "front": "A ella no le gusta mucho viajar.",
+      "back": "She doesn't really like to travel.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-013",
+      "front": "Hugh disfruta viajando, pero Helen no.",
+      "back": "Hugh enjoys travelling but Helen doesn't.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-014",
+      "front": "A Hugh le encanta viajar, pero a Helen no.",
+      "back": "Hugh loves to travel but Helen doesn't.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-015",
+      "front": "A él le gusta viajar, pero a ella no.",
+      "back": "He likes to travel but she doesn't.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-016",
+      "front": "¡Buen viaje!",
+      "back": "Have a good trip!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-017",
+      "front": "Buen viaje, señora (RU).",
+      "back": "Have a good trip, Madam.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-018",
+      "front": "Que tenga un buen viaje a casa, señor.",
+      "back": "Have a good trip home, Sir.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-019",
+      "front": "Buen viaje.",
+      "back": "Have a nice trip.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-020",
+      "front": "Buen viaje, señor.",
+      "back": "Have a nice trip, Sir.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-021",
+      "front": "Buen viaje de vuelta, señora (EEUU).",
+      "back": "Have a nice trip back, Ma'am.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-022",
+      "front": "Que tengas un viaje estupendo.",
+      "back": "Have a great trip.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-023",
+      "front": "Que tenga un viaje estupendo, señora (RU).",
+      "back": "Have a great trip, Madam.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-024",
+      "front": "Que tengas un viaje de vuelta estupendo.",
+      "back": "Have a great trip back.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-025",
+      "front": "Que tengas un viaje agradable.",
+      "back": "Have a pleasant trip.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-026",
+      "front": "Que tenga un viaje agradable a casa, señor.",
+      "back": "Have a pleasant trip home, Sir.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-027",
+      "front": "Que tenga un viaje agradable, señora (EEUU).",
+      "back": "Have a pleasant trip, Ma'am.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-028",
+      "front": "¡Que tengas un viaje seguro!",
+      "back": "Have a safe trip!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-029",
+      "front": "Que tenga un viaje de vuelta seguro, señora (RU).",
+      "back": "Have a safe trip back, Madam.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-030",
+      "front": "Que tenga un viaje de vuelta a casa seguro, señor.",
+      "back": "Have a safe trip back home, Sir.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-031",
+      "front": "Tengo que hacer las maletas.",
+      "back": "I need to pack.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-032",
+      "front": "Tengo que hacer las maletas para mañana.",
+      "back": "I need to pack for tomorrow.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-033",
+      "front": "Tengo que irme. Necesito hacer las maletas para mañana.",
+      "back": "I have to go. I need to pack for tomorrow.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-034",
+      "front": "Estoy haciendo el equipaje.",
+      "back": "I'm packing.",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-035",
+      "front": "¿Estás haciendo el equipaje porque te vas de viaje?",
+      "back": "Are you packing because you're going on a trip?",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-036",
+      "front": "¡Sí! Estoy haciendo el equipaje porque me voy a Tailandia. ¡Yuhu!",
+      "back": "Yes! I'm packing because I'm going to Thailand. Yippie!",
+      "sourcePage": 8
+    },
+    {
+      "id": "s1-037",
+      "front": "Me tengo que ir a casa para hacer el equipaje.",
+      "back": "I need to go home and pack.",
+      "sourcePage": 9
+    },
+    {
+      "id": "s1-038",
+      "front": "Ahora me tengo que ir a casa y hacer el equipaje. Te veo la semana que viene.",
+      "back": "I need to go home and pack now. See you next week.",
+      "sourcePage": 9
+    },
+    {
+      "id": "s1-039",
+      "front": "-Me tengo que ir a casa para hacer el equipaje. -Vale, ¡que tengas buen viaje!",
+      "back": "-I need to go home and pack now. -Ok. Have a good trip!",
+      "sourcePage": 9
+    },
+    {
+      "id": "s1-040",
+      "front": "Siempre hago el equipaje la noche anterior.",
+      "back": "I always pack the night before.",
+      "sourcePage": 9
+    },
+    {
+      "id": "s1-041",
+      "front": "Ella nunca hace el equipaje la noche anterior.",
+      "back": "She never packs the night before.",
+      "sourcePage": 9
+    },
+    {
+      "id": "s1-042",
+      "front": "Es mejor hacer el equipaje la noche anterior.",
+      "back": "It's better to pack the night before.",
+      "sourcePage": 9
+    },
+    {
+      "id": "s1-043",
+      "front": "Necesito alrededor de dos horas para hacer el equipaje.",
+      "back": "I need about two hours to pack.",
+      "sourcePage": 9
+    },
+    {
+      "id": "s1-044",
+      "front": "Él necesita alrededor de una hora para hacer el equipaje.",
+      "back": "He needs about one hour to pack.",
+      "sourcePage": 9
+    },
+    {
+      "id": "s1-045",
+      "front": "¿Cuánto tiempo necesitas para hacer el equipaje?",
+      "back": "How long do you need to pack?",
+      "sourcePage": 9
+    },
+    {
+      "id": "s1-046",
+      "front": "Prefiero viajar en tren.",
+      "back": "I prefer travelling by train.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-047",
+      "front": "Prefiero viajar en tren, porque es más cómodo.",
+      "back": "I prefer travelling by train because it's more comfortable.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-048",
+      "front": "Viajar en tren es más cómodo que viajar en avión.",
+      "back": "Travelling by train is more comfortable than travelling by plane.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-049",
+      "front": "Prefiero viajar en avión.",
+      "back": "I prefer travelling by plane.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-050",
+      "front": "Prefiero viajar en avión porque es más rápido.",
+      "back": "I prefer travelling by plane because it's faster.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-051",
+      "front": "Viajar en avión es más rápido que viajar en tren.",
+      "back": "Travelling by plane is faster than travelling by train.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-052",
+      "front": "Él prefiere viajar en autocar.",
+      "back": "He prefers travelling by coach.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-053",
+      "front": "No me gusta viajar en autocar.",
+      "back": "I don't like travelling by coach.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-054",
+      "front": "A ella no le gusta viajar en autocar. Prefiere viajar en tren.",
+      "back": "She doesn't like travelling by coach. She prefers travelling by train.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-055",
+      "front": "Prefiero viajar en coche.",
+      "back": "I prefer travelling by car.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-056",
+      "front": "Viajo en autocar a menudo, pero prefiero viajar en coche.",
+      "back": "I often travel by coach but I prefer travelling by car.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-057",
+      "front": "No me gusta viajar en coche. Prefiero viajar en transporte público.",
+      "back": "I don't like travelling by car. I prefer travelling by public transport.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-058",
+      "front": "Prefiero viajar en barco.",
+      "back": "I prefer travelling by boat.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-059",
+      "front": "Viajo mucho en ferry, pero prefiero viajar en barco.",
+      "back": "I often travel by ferry but I prefer travelling by boat.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-060",
+      "front": "Ella prefiere viajar en ferry porque es más cómodo.",
+      "back": "She prefers travelling by ferry because it's more comfortable.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-061",
+      "front": "Ahora mismo, Claire está en el extranjero.",
+      "back": "Claire's abroad at the moment.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-062",
+      "front": "Estaré en el extranjero la semana que viene.",
+      "back": "I'll be abroad next week.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-063",
+      "front": "Ahora mismo, él está en el extranjero.",
+      "back": "He's abroad at the moment.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-064",
+      "front": "Quiero ir al extranjero.",
+      "back": "I want to go abroad.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-065",
+      "front": "(Él) No quiere ir al extranjero.",
+      "back": "He doesn't want to go abroad.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-066",
+      "front": "La verdad es que (ella) no quiere ir al extranjero.",
+      "back": "She doesn't really want to go abroad.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-067",
+      "front": "Yo nunca viajo en Primera clase.",
+      "back": "I never travel in First class.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-068",
+      "front": "Es muy caro viajar en Primera clase.",
+      "back": "It's very expensive to travel in First class.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-069",
+      "front": "Yo nunca viajo en Primera clase porque es muy caro.",
+      "back": "I never travel in First class because it's very expensive.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-070",
+      "front": "Yo prefiero viajar en clase de Negocios.",
+      "back": "I prefer travelling in Business class.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-071",
+      "front": "Es más cómodo viajar en clase de Negocios.",
+      "back": "It's more comfortable to travel in Business class.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-072",
+      "front": "Yo prefiero viajar en clase de Negocios porque es más cómodo.",
+      "back": "I prefer travelling in Business class because it's more comfortable.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-073",
+      "front": "Yo siempre viajo en clase Turista.",
+      "back": "I always travel in Economy class.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-074",
+      "front": "Yo siempre viajo en clase Turista porque es más barato.",
+      "back": "I always travel in Economy class because it's cheaper.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-075",
+      "front": "Es más barato viajar en clase Turista.",
+      "back": "It's cheaper to travel in Economy class.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-076",
+      "front": "¿Está viajando en Primera o en clase Turista, señor?",
+      "back": "Are you travelling in First class or Coach, Sir?",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-077",
+      "front": "Estoy viajando en clase Turista.",
+      "back": "I'm travelling in Coach.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-078",
+      "front": "James siempre viaja en clase Turista.",
+      "back": "James always travels in Coach.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-079",
+      "front": "María siempre viaja en Primera y Daniel siempre viaja en clase Turista.",
+      "back": "María always travels in First class and Daniel always travels in Economy class.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-080",
+      "front": "Jaime siempre viaja en clase de Negocios y Pedro siempre viaja en clase Turista.",
+      "back": "Jaime always travels in Business class and Pedro always travels in Economy class.",
+      "sourcePage": 18
+    },
+    {
+      "id": "s1-081",
+      "front": "Almudena siempre viaja en Primera clase y Hugo siempre viaja en clase Turista.",
+      "back": "Almudena always travels in First class and Hugo always travels in Coach.",
+      "sourcePage": 18
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-97",
+  "bookTitle": "Libro 97",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "¿Sueles viajar en verano?",
+      "back": "Do you normally travel in the summer?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-002",
+      "front": "¿Suele Norma viajar en verano o en invierno?",
+      "back": "Does Norma normally travel in the summer or in the winter?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-003",
+      "front": "Viaja en verano, pero preferiría ir de viaje en invierno.",
+      "back": "She travels in the summer but she'd rather go travelling in the winter.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-004",
+      "front": "¿Has viajado en barco alguna vez?",
+      "back": "Have you ever travelled by boat?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-005",
+      "front": "Nunca he viajado en barco (grande).",
+      "back": "I've never travelled by ship.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-006",
+      "front": "(Ella) Nunca antes ha viajado en autocar.",
+      "back": "She's never travelled by coach before.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-007",
+      "front": "Me acuerdo de la primera vez que viajé por Italia.",
+      "back": "I remember the first time I travelled through Italy.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-008",
+      "front": "Nunca se me olvidará la primera vez que viajé por la India.",
+      "back": "I'll never forget the first time I travelled through India.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-009",
+      "front": "Me acuerdo de cuando viajé por Italia por primera vez.",
+      "back": "I remember travelling through Italy for the first time.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-010",
+      "front": "Podemos quedarnos por aquí o podemos viajar por varios sitios.",
+      "back": "We can stick around here or we can travel around.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-011",
+      "front": "Podemos quedarnos por aquí o bien viajar por varios sitios.",
+      "back": "We can either stick around here or travel around.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-012",
+      "front": "Podemos quedarnos por aquí o bien viajar por varios sitios un tiempo. ¿Qué te parece?",
+      "back": "We can either stick around here or travel around for a bit. What do you think?",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-013",
+      "front": "¡Me encantaría viajar por Europa, pero es que no me da tiempo!",
+      "back": "I'd love to travel around Europe but I just don't have the time!",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-014",
+      "front": "Me encantaría viajar por Asia, pero es enorme. De verdad, ¿lo has visto en un mapa?",
+      "back": "I'd love to travel around Asia but it's huge. I mean, have you seen it on a map?",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-015",
+      "front": "¿Por qué no viajas por Asia, pero te dejas a Rusia fuera?",
+      "back": "Why don't you just travel around Asia but leave Russia out?",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-016",
+      "front": "¡Llevo mucho tiempo planeando este viaje!",
+      "back": "I've been planning this trip for ages!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-017",
+      "front": "¿Sabes cuánto tiempo llevo planificando este viaje? ¡Un montón!",
+      "back": "Do you know how long I've been planning this trip? For ages!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-018",
+      "front": "Siento que perdieras el vuelo. Sé que estuviste siglos planificando ese viaje.",
+      "back": "I'm sorry you missed your flight. I know you were planning that trip for ages.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-019",
+      "front": "Llevo siglos planeando hacer este viaje.",
+      "back": "I've been planning to take this trip for ages.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-020",
+      "front": "Tienes que estar muy emocionado/a. Hace mucho que llevas planeando hacer este viaje.",
+      "back": "You must be very excited. You've been planning to take this trip for ages.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-021",
+      "front": "Siento que perdieras tu pasaporte. Hace siglos que querías hacer ese viaje.",
+      "back": "I'm sorry you lost your passport. You've wanted to take that trip for ages.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-022",
+      "front": "¿Fue bien tu viaje de vuelta?",
+      "back": "Did you have a good trip back?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-023",
+      "front": "El viaje de ida fue horroroso, pero el viaje a casa fue mejor.",
+      "back": "The trip there was awful but the trip home was better.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-024",
+      "front": "El viaje de ida fue muy bien, pero el viaje de vuelta fue horrible.",
+      "back": "The trip there was great but the trip back was horrible.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-025",
+      "front": "-¿Dónde está el Sr. Jenkins? -Está en un viaje de negocios.",
+      "back": "-Where's Mr Jenkins? -He's on a business trip.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-026",
+      "front": "Me temo que no puedo asistir a clase el próximo fin de semana. Voy a estar en un viaje de negocios.",
+      "back": "I'm afraid I can't attend class next weekend. I'm going to be on a business trip.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-027",
+      "front": "Este va a ser mi tercer viaje de negocios este año. ¡Estoy cansado de tantos viajes de negocios!",
+      "back": "This is going to be my third business trip this year. I'm tired of so many business trips!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-028",
+      "front": "Hice un viaje largo por trabajo el mes pasado y hago uno corto este mes.",
+      "back": "I went on a long business trip last month and I'm going on a short business trip this month.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-029",
+      "front": "(Ella) Estuvo en un viaje por trabajo corto el mes pasado y se va a hacer uno largo hoy.",
+      "back": "She went on a short business trip last month and she's going on a long business trip today.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-030",
+      "front": "Hice un viaje por trabajo largo la semana pasada y hago uno corto la semana que viene.",
+      "back": "I went on a long business trip last week and I'm going on a short business trip next week.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-031",
+      "front": "Él hizo las maletas y se fue.",
+      "back": "He packed his bags and left.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-032",
+      "front": "¿Sabes por qué hizo las maletas y se fue?",
+      "back": "Do you know why he packed his bags and left?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-033",
+      "front": "Hizo las maletas y se fue porque quería un cambio.",
+      "back": "He packed his bags and left because he wanted a change.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-034",
+      "front": "Hice las maletas la noche antes de irme.",
+      "back": "I packed my bags the night before leaving.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-035",
+      "front": "Hice las maletas la noche anterior al viaje.",
+      "back": "I packed my bags the night before the trip.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-036",
+      "front": "No quería andar con prisas, por lo que hice las maletas la noche antes del viaje.",
+      "back": "I didn't want to be in a rush so I packed my bags the night before the trip.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-037",
+      "front": "¿Has hecho ya tus maletas?",
+      "back": "Have you packed your bags yet?",
+      "sourcePage": 36
+    },
+    {
+      "id": "s2-038",
+      "front": "No, no he hecho mis maletas aún.",
+      "back": "No I haven't packed my bags yet.",
+      "sourcePage": 36
+    },
+    {
+      "id": "s2-039",
+      "front": "¿Por qué no has hecho tus maletas aún?",
+      "back": "Why haven't you packed your bags yet?",
+      "sourcePage": 36
+    },
+    {
+      "id": "s2-040",
+      "front": "¿Has guardado ya tus cosas en la maleta?",
+      "back": "Have you packed your things yet?",
+      "sourcePage": 36
+    },
+    {
+      "id": "s2-041",
+      "front": "Guardé todas mis cosas ayer.",
+      "back": "I packed all my things yesterday.",
+      "sourcePage": 36
+    },
+    {
+      "id": "s2-042",
+      "front": "Guardé todas mis cosas antes de llamar al taxi.",
+      "back": "I packed all my things before calling the cab.",
+      "sourcePage": 36
+    },
+    {
+      "id": "s2-043",
+      "front": "He guardado todo en la maleta.",
+      "back": "I've packed everything.",
+      "sourcePage": 36
+    },
+    {
+      "id": "s2-044",
+      "front": "Ella ha guardado todo lo que puede.",
+      "back": "She's packed everything she can.",
+      "sourcePage": 36
+    },
+    {
+      "id": "s2-045",
+      "front": "He guardado todo lo que puedo. Ya no me queda espacio en la maleta.",
+      "back": "I've packed everything I can. I have no space left in my luggage.",
+      "sourcePage": 36
+    },
+    {
+      "id": "s2-046",
+      "front": "Ella solía ir al extranjero mucho por su trabajo.",
+      "back": "She used to go abroad a lot with work.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-047",
+      "front": "Él iba mucho al extranjero, pero hoy en día ya no viaja al extranjero tan a menudo.",
+      "back": "He used to go abroad a lot but these days he doesn't go abroad so often.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-048",
+      "front": "Tomás nunca iba al extranjero, pero hoy en día va mucho.",
+      "back": "Tomás never used to go abroad but these days he goes abroad a lot.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-049",
+      "front": "Shirley nunca ha estado en el extranjero.",
+      "back": "Shirley has never been abroad.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-050",
+      "front": "Estuve en el extranjero durante 6 meses ese año.",
+      "back": "I was abroad for 6 months that year.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-051",
+      "front": "Tomás sólo ha estado en el extranjero un par de veces.",
+      "back": "Tomás has only been abroad a couple of times.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-052",
+      "front": "¿Has vivido alguna vez en el extranjero?",
+      "back": "Have you ever lived abroad?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-053",
+      "front": "Aceptar este trabajo requiere vivir en el extranjero durante 6 meses. ¿Estás dispuesto a vivir en el extranjero?",
+      "back": "Accepting this job requires living abroad for six months. Are you willing to live abroad?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-054",
+      "front": "Tomás lleva dos meses viviendo en el extranjero y está teniendo una experiencia inolvidable.",
+      "back": "Tomás has been living abroad for two months and he's having an unforgettable experience.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-055",
+      "front": "Trabajar en el extranjero involucra acostumbrarse a una cultura laboral diferente.",
+      "back": "Working abroad involves getting used to a different working culture.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-056",
+      "front": "Quieren que trabaje en el extranjero durante un año, pero estoy bastante instalado aquí.",
+      "back": "They want me to work abroad for a year but I'm so settled here.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-057",
+      "front": "Tomás está viviendo y trabajando en el extranjero y Ana está pensando en hacerlo también.",
+      "back": "Tomás is living and working abroad and Ana is thinking about it too.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-058",
+      "front": "Ella está llamando desde el extranjero.",
+      "back": "She's calling from abroad.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-059",
+      "front": "Debe de estar llamando desde el extranjero. Hay muchas interferencias en la línea.",
+      "back": "She must be calling from abroad. There's a lot of interference on the line.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-060",
+      "front": "Él debe de estar llamando desde el extranjero. Apenas le oigo.",
+      "back": "He must be calling from abroad. I can barely hear him.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-061",
+      "front": "¡Los viajes en avión están cada vez más caros!",
+      "back": "Air travel just gets more and more expensive!",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-062",
+      "front": "No estoy de acuerdo. Creo que con todas estas compañías aéreas económicas, viajar en avión se está haciendo cada vez más barato.",
+      "back": "I disagree. I think with all these budget airlines, air travel is becoming cheaper and cheaper.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-063",
+      "front": "Con todas estas compañías aéreas económicas, viajar en avión se está haciendo asequible prácticamente para cualquiera.",
+      "back": "With all these budget airlines, air travel is becoming affordable for practically anyone.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-064",
+      "front": "He leído que la navegación espacial se va a hacer más común en el futuro.",
+      "back": "I've read that space travel is going to become more common in the future.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-065",
+      "front": "La navegación espacial es algo del futuro. He estado leyendo sobre el tema.",
+      "back": "Space travel is a thing of the future. I've been reading about it.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-066",
+      "front": "La navegación espacial es el futuro. He estado leyendo sobre ella en los periódicos.",
+      "back": "Space travel is the future. I've been reading about it in the papers.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-067",
+      "front": "¿Crees que viajar en el tiempo es realmente posible?",
+      "back": "Do you reckon that time travel is actually possible?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-068",
+      "front": "Algunos científicos creen que viajar en el tiempo es realmente posible.",
+      "back": "Some scientists reckon that time travel could actually be possible.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-069",
+      "front": "¿Cómo podría ser realmente posible viajar en el tiempo?",
+      "back": "How could time travel really be possible?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-070",
+      "front": "(Ella) Conoció a mucha gente interesante durante sus viajes.",
+      "back": "She met a lot of interesting people during her travels.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-071",
+      "front": "¿Escribías un diario durante tus viajes?",
+      "back": "Did you keep a travel diary during your travels?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-072",
+      "front": "Tengo un álbum de fotos de mis viajes, pero no tengo un diario de viajes.",
+      "back": "I have a photo album of my travels but not a travel diary.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-073",
+      "front": "Conocí a mucha gente interesante durante mis viajes.",
+      "back": "I met a lot of very interesting people on my travels.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-074",
+      "front": "Vi muchas cosas muy interesantes en mis viajes.",
+      "back": "I saw a lot of very interesting things on my travels.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-075",
+      "front": "Vi muchas cosas interesantes y conocí a mucha gente interesante durante mis viajes.",
+      "back": "I saw a lot of interesting things and met a lot of interesting people on my travels.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-076",
+      "front": "Algunos científicos dicen que algún día seremos capaces de viajar hacia atrás en el tiempo.",
+      "back": "Some scientists say that one day we'll be able to travel back in time.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-077",
+      "front": "La película es sobre un científico que inventa una máquina del tiempo y luego viaja hacia atrás en el tiempo.",
+      "back": "The film is about a scientist who invents a time machine and then travels back in time.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-078",
+      "front": "Pensé que había viajado hacia atrás en el tiempo cuando los vi a todos vestidos de vikingos.",
+      "back": "I thought I'd travelled back in time when I saw everyone dressed as vikings.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-079",
+      "front": "La verdad es que muy pocas personas han viajado al espacio.",
+      "back": "Very few people have actually travelled in space.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-080",
+      "front": "Viajar al espacio debe dar mucho miedo.",
+      "back": "Travelling in space must be very scary.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-081",
+      "front": "Los astronautas deben estar muy preparados antes de viajar al espacio.",
+      "back": "Astronauts have to be very prepared before travelling in space.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-082",
+      "front": "Normalmente viajo durante el verano, porque es el único periodo en el que puedo.",
+      "back": "I normally travel in the summer because it's the only time I can.",
+      "sourcePage": 46
+    },
+    {
+      "id": "s2-083",
+      "front": "Me gusta viajar en verano, porque el tiempo siempre es mejor.",
+      "back": "I like travelling in the summer because the weather's always better.",
+      "sourcePage": 46
+    },
+    {
+      "id": "s2-084",
+      "front": "Normalmente viajo en verano, porque no tengo la opción de viajar durante el invierno.",
+      "back": "I usually travel in the summer because I don't have the chance to travel in the winter.",
+      "sourcePage": 46
+    },
+    {
+      "id": "s2-085",
+      "front": "Irene se graduó en junio y luego se fue de viaje.",
+      "back": "Irene graduated in June and then went travelling.",
+      "sourcePage": 46
+    },
+    {
+      "id": "s2-086",
+      "front": "Tony se graduó en julio y luego se fue de viaje por tres meses.",
+      "back": "Tony graduated in July and then went travelling for three months.",
+      "sourcePage": 46
+    },
+    {
+      "id": "s2-087",
+      "front": "Me fui de viaje por Asia y ella por Sudamérica.",
+      "back": "I went travelling around Asia and she went travelling around South America.",
+      "sourcePage": 46
+    },
+    {
+      "id": "s2-088",
+      "front": "Ella siempre viaja en Primera clase porque prefiere viajar con estilo.",
+      "back": "She always travels in First class because she prefers to travel in style.",
+      "sourcePage": 46
+    },
+    {
+      "id": "s2-089",
+      "front": "Compremos billetes en Primera clase para viajar con estilo por una vez.",
+      "back": "Let's book First class tickets and travel in style for once.",
+      "sourcePage": 46
+    },
+    {
+      "id": "s2-090",
+      "front": "Nos pasaron a Primera clase, así que viajamos todo el camino con estilo.",
+      "back": "They gave us an upgrade to First class so we travelled all the way there in style.",
+      "sourcePage": 46
+    }
+  ]
+}
