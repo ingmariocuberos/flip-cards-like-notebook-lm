@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-116",
+  "bookTitle": "Libro 116",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Parece que nuestras cifras no se corresponden. Vamos a comprobarlas de nuevo.",
+      "back": "Our figures seem to disagree. Let's check them again.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "No estoy de acuerdo. Creo que deberíamos dejarlo para mañana.",
+      "back": "I disagree. I think we should leave it for tomorrow.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "Sid cree que la reunión debería tener lugar hoy, pero los demás no están de acuerdo.",
+      "back": "Sid thinks we should hold the meeting today, but everyone else disagrees.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Diga lo que diga, Miguel nunca se pone de acuerdo con ella.",
+      "back": "Whatever she says, Michael always disagrees with her.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "Mi madre y yo nunca nos ponemos de acuerdo.",
+      "back": "My mother and I are always disagreeing with each other.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "¡El café no me sienta bien!",
+      "back": "Coffee disagrees with me!",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "Lo siento, pero no estoy de acuerdo en absoluto con la caza del zorro.",
+      "back": "I'm sorry, but I totally disagree with fox hunting.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "Ella está firmemente en contra del toreo, pero a su novio le encanta.",
+      "back": "She strongly disagrees with bull fighting, but her boyfriend loves it.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "Harry está en contra de las pruebas con animales porque cree que es cruel.",
+      "back": "Harry disagrees with animal testing as he thinks it's cruel.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Alice no está de acuerdo con poner fotos de su bebé en las redes sociales.",
+      "back": "Alice disagrees with posting her baby's photos on social networking sites.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Tom no está de acuerdo con ir al teatro con ropa informal.",
+      "back": "Tom disagrees with going to the theatre in casual clothes.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Wendy no está de acuerdo con vacunar a sus niños antes de los dos años.",
+      "back": "Wendy disagrees with vaccinating her children before they are two years old.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "No nos ponemos de acuerdo en nada. Lo digo en serio... ¡en nada!",
+      "back": "We disagree about everything. I'm not joking... everything!",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "No se ponen de acuerdo en tener hijos. Ella quiere hijos, pero él no.",
+      "back": "They disagree about having children. She wants children but he doesn't.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "Los dos jefes de departamento no se ponen de acuerdo sobre qué hacer después.",
+      "back": "The two heads of department disagree about what to do next.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "No me decepciones. Quiero que tus deberes estén hechos perfectamente.",
+      "back": "Don't disappoint me. I want your homework done perfectly.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "No quiero que nos vuelvas a decepcionar así.",
+      "back": "I don't want you to disappoint us like that again.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Por favor, no decepciones al señor Mizake llegando tarde.",
+      "back": "Please don't disappoint Mr Mizake by arriving late.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "¿Por qué crees que los resultados son tan decepcionantes?",
+      "back": "Why do you think the results are so disappointing?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "¿Crees que la segunda temporada es más decepcionante que la primera?",
+      "back": "Do you think the second season is more disappointing than the first?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "¿Estás decepcionado porque no te hayan seleccionado para jugar en el partido?",
+      "back": "Are you disappointed not to be chosen to play in the match?",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "Él está decepcionado por no poder ir a la playa con sus amigos.",
+      "back": "He is disappointed that he's not going to the beach with his friends.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "Ella está muy decepcionada por no haber conseguido el papel en la obra.",
+      "back": "She is very disappointed not to get the part in the play.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "Ellos están decepcionados por no haber sido invitados a la fiesta de la empresa.",
+      "back": "They are disappointed not to be invited to the staff party.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Él no está contento con el resultado. Se le nota en la cara que está decepcionado.",
+      "back": "He's not happy about the result. The disappointment on his face is clear.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "Se le nota que está decepcionada.",
+      "back": "You can sense her disappointment.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "Existe un descontento entre los empleados por la decisión.",
+      "back": "There is disappointment among the staff about the decision.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "No estás demasiado decepcionado por el resultado, ¿verdad?",
+      "back": "You're not too disappointed by the result, are you?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "No me decepcionarás olvidándote de comprar un regalo, ¿no?",
+      "back": "You won't disappoint me by forgetting to buy a present, will you?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "Él está decepcionado por no haber sido seleccionado para el nuevo proyecto, ¿verdad?",
+      "back": "He's disappointed not to be chosen for the new project, isn't he?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "Tenemos que hablar de los nuevos horarios.",
+      "back": "We need to discuss the new schedules.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "¿Podemos hablar de los cambios que se tienen que hacer en el programa?",
+      "back": "Can we discuss the changes that need to be made to the schedule?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "¿Hablamos del programa nuevo luego?",
+      "back": "Shall we discuss the new schedule later?",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "Están hablando de los candidatos en la otra sala.",
+      "back": "They are discussing the candidates in the other room.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "¡No me digas que estáis hablando de política de nuevo!",
+      "back": "Don't tell me you're discussing politics again!",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "Él está hablando de su futuro a largo plazo en la empresa con su jefe.",
+      "back": "He is discussing his long-term future with the company with his boss.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "Estaremos hablando de las nuevas propuestas el miércoles.",
+      "back": "We will be discussing the new proposals on Wednesday.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "Estarán hablando de los planes de negocio juntos hoy a lo largo del día.",
+      "back": "They will be discussing the business plans together later today.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "¿Cuándo hablaremos del nuevo plan de aparcamiento?",
+      "back": "When will we be discussing the new parking scheme?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "Vamos a hablar de los cambios en la reunión.",
+      "back": "We're going to discuss the changes at the meeting.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "¿Crees que van a hablar de los detalles con nosotros?",
+      "back": "Are they going to discuss the details with us do you think?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Él va a hablarlo con ella cuando se reúnan hoy.",
+      "back": "He's going to discuss it with her when they meet later today.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "¿Cuál es la diferencia entre una charla y una discusión acalorada?",
+      "back": "What's the difference between a discussion and an argument?",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "¡En una discusión acalorada, las personas quizá acaben enfadándose, pero un debate consiste sólo en hablar!",
+      "back": "In an argument, people can get angry with each other, but a discussion is just a talk!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "¡Me gusta charlar con la gente, pero no me gusta discutir!",
+      "back": "I like having discussions with people, but I don't like having arguments!",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "A Michelle no le gustan las anchoas en la pizza.",
+      "back": "Michelle dislikes anchovies on her pizza.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "A mi abuelo no le gusta que la gente silbe.",
+      "back": "My grandfather dislikes people whistling.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "Tampoco le gusta nada que los niños hagan mucho ruido.",
+      "back": "He also really dislikes children making a lot of noise.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "A Sandra no le cae bien su suegra, ¡lo cual hace que las reuniones familiares sean difíciles!",
+      "back": "Sandra dislikes her mother-in-law which makes family reunions difficult!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "A Irene no le cae bien su profesora de Ciencias, así que nunca hace los deberes.",
+      "back": "Irene dislikes her science teacher and so never does her homework.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "¿Por qué te cae tan mal? ¡Parece un chico majo!",
+      "back": "Why do you dislike him so much? He seems like a nice guy!",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "A ella no le gusta ir de paseo cuando hace mucho frío fuera.",
+      "back": "She dislikes going for walks when it's freezing cold outside.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "A Freddy no le gusta nada cortarse el pelo.",
+      "back": "Freddy really dislikes getting his hair cut.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "A ella le desagrada tanto comer verduras que se las esconde en los bolsillos.",
+      "back": "She dislikes eating vegetables so much, that she hides them in her pockets.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "Tengo la sensación de que no me va a gustar.",
+      "back": "I have a feeling I'm going to dislike it.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Ella tiene la sensación de que no le va a gustar su regalo (de él).",
+      "back": "She has a feeling that she is going to dislike his present.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "Él tiene la sensación de que no le gustarán las propuestas nuevas.",
+      "back": "He has a feeling he will dislike the new proposals.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "Estoy casi seguro de que no me gustará lo que me diga él.",
+      "back": "I'm almost certain I'll dislike what he tells me.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "Ella está casi segura de que no le gustará lo que él tiene que decir.",
+      "back": "She's almost certain that she'll dislike what he has to say.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "Estamos casi seguros de que no nos gustará lo que nos digan luego en la reunión.",
+      "back": "We're almost certain we'll dislike what they tell us in the meeting later.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Cuando tenemos chocolate en casa, desaparece rápidamente.",
+      "back": "When we have chocolate in the house, it disappears quickly.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "¡Si llevo galletas al trabajo, desaparecen rápidamente!",
+      "back": "If I take biscuits to work, they quickly disappear!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Cuando mi gato sale al jardín, los pájaros desaparecen rápidamente.",
+      "back": "When my cat goes out in the garden, the birds quickly disappear.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "Es interesante cómo los niños desaparecen repentinamente cuando hay que limpiar.",
+      "back": "It's funny how children suddenly disappear when there is cleaning to be done.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "Las ardillas del jardín desaparecen repentinamente si ven venir a un gato.",
+      "back": "The squirrels in the garden suddenly disappear if they see a cat coming.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "¡A veces los correos desaparecen repentinamente de mi ordenador y no sé adónde van!",
+      "back": "Sometimes emails on my computer suddenly disappear and I don't know where they go!",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "¡Él desaparece inesperadamente y luego vuelve a reaparecer más tarde!",
+      "back": "He unexpectedly disappears and then reappears again later!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "¿A qué te refieres con que ella desaparece inesperadamente a veces?",
+      "back": "What do you mean she unexpectedly disappears sometimes?",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "¡Dicen que los aviones que sobrevuelan el Triángulo de las Bermudas a veces desaparecen inesperadamente!",
+      "back": "They say airplanes flying over the Bermuda Triangle sometimes unexpectedly disappear!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "(Él) Desaparece sin avisar para ir a juntarse con sus amigos.",
+      "back": "He disappears without warning to go and meet his friends.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "Mis empleados desaparecen sin avisar a veces. Es muy frustrante.",
+      "back": "My employees disappear without warning sometimes. It's so frustrating.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "¿Por qué siempre desapareces sin avisar? ¡Dime adónde vas a ir la próxima vez!",
+      "back": "Why do you always disappear without warning? Tell me where you're going next time!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "Los caramelos del cajón de mi mesa en el trabajo desaparecen rápidamente.",
+      "back": "The sweets in my desk drawer at work quickly disappear.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "Ella a menudo desaparece sin avisar y no sé adónde va.",
+      "back": "She often disappears without warning and I don't know where she goes.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "¡Él desaparece inesperadamente y luego reaparece sin avisar!",
+      "back": "He unexpectedly disappears and then reappears without warning!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "Él habla tan de prisa que es fácil entender mal lo que dice.",
+      "back": "He speaks so fast that it's easy to misunderstand what he's saying.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "Se me da tan mal el chino que siempre entiendo mal los deberes.",
+      "back": "I'm so bad at Chinese that I always misunderstand the homework.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "Muchas veces entiendo mal lo que me dice mi vecino alemán.",
+      "back": "I often misunderstand what my German neighbour is saying to me.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "Siempre entiendo mal a mi profesor de francés. ¡Habla tan deprisa!",
+      "back": "I always misunderstand my French teacher. He speaks so fast!",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "Mi profesor de ruso tiene el acento tan cerrado que muchas veces le entiendo mal.",
+      "back": "My Russian teacher has such a strong accent that I often misunderstand him.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "Su abuela (de ella) me entiende mal casi siempre.",
+      "back": "Her grandmother nearly always misunderstands me.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "Probablemente es un simple malentendido.",
+      "back": "It's probably just a simple misunderstanding.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "No puede ser un error deliberado. Es un malentendido.",
+      "back": "It can't be a deliberate mistake. It's a misunderstanding.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "Cada vez que hablo con mi jefe, hay algún malentendido.",
+      "back": "Every time I speak to my boss there's a misunderstanding of some sort.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "No entiendo lo que dices. ¡Habla más alto!",
+      "back": "I don't understand what you are saying. Speak louder!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "¡No entiendo qué intentas decir! Habla más claro.",
+      "back": "I don't understand what you're trying to say! Speak more clearly.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "No entiendo por qué ella quiere que hagamos eso.",
+      "back": "I don't understand why she wants us to do that.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Su acento (de él) es tan cerrado que le entiendo mal.",
+      "back": "His accent is so strong that I misunderstand him.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "Tenemos tantos malentendidos. ¡Estoy harto de ello!",
+      "back": "We have so many misunderstandings. I'm sick of it!",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "No se me da bien el japonés y muchas veces entiendo mal a mi profesor de japonés.",
+      "back": "I'm not good at Japanese and I often misunderstand my Japanese teacher.",
+      "sourcePage": 17
+    }
+  ]
+}

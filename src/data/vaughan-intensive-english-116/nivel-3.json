@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-116",
+  "bookTitle": "Libro 116",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "Por favor, no te comportes mal delante de la tía Sue.",
+      "back": "Please, don't misbehave in front of auntie Sue.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-002",
+      "front": "¡Basta ya! ¡Ya te he dicho dos veces que dejes de comportarte mal!",
+      "back": "That's it! I've asked you to stop misbehaving twice now!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-003",
+      "front": "Ya sabes lo estricto que es el tío Gilbert y cuánto odia cuando te comportas mal.",
+      "back": "You know how strict uncle Gilbert is and how much he hates it when you misbehave.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-004",
+      "front": "Te dije que no me desobedecieras, pero tú decidiste hacerlo de todos modos. Estás castigado.",
+      "back": "I told you not to disobey me but you chose to anyway. You're grounded.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-005",
+      "front": "Él siempre está desobedeciendo las órdenes que le dan sus superiores.",
+      "back": "He is constantly disobeying the orders his seniors give him.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-006",
+      "front": "¡Ya está bien! Él me ha desobedecido ya demasiadas veces. ¡Está castigado!",
+      "back": "That's it. He's disobeyed me once too many times. He's grounded!",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-007",
+      "front": "¡Ya está bien! Si te portas mal una vez más, estarás castigado.",
+      "back": "That's it! If you misbehave one more time, you'll be grounded.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-008",
+      "front": "Si desobedeces a tu madre una vez más, te va a castigar.",
+      "back": "If you disobey your mother once again, she's going to ground you.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-009",
+      "front": "Si él vuelve a desobedecer a sus profesores, se meterá en un buen lío.",
+      "back": "If he disobeys his teachers again, he'll be in big trouble.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-010",
+      "front": "Si Tristan se comportara mal en clase, el profesor le regañaría.",
+      "back": "If Tristan misbehaved in class, the teacher would tell him off.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-011",
+      "front": "Si siguiera portándose mal, el profesor lo enviaría a hablar con el director.",
+      "back": "If he kept misbehaving, the teacher would send him to the headmaster.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-012",
+      "front": "Si desobedeciera al director, hablarían con sus padres.",
+      "back": "If he disobeyed the headmaster, they would speak to his parents.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-013",
+      "front": "Si no hubiera estado portándose tan mal, no habría tenido que regañarle.",
+      "back": "If he hadn't been misbehaving so much, I wouldn't have had to tell him off.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-014",
+      "front": "Si ella no hubiera desobedecido a sus padres, no la habrían castigado.",
+      "back": "If she hadn't disobeyed her parents, they wouldn't have grounded her.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-015",
+      "front": "Si hubieran sido más estrictos, Laura no se habría comportado mal tan a menudo.",
+      "back": "If they had been stricter, Laura wouldn't have misbehaved so often.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-016",
+      "front": "Clara entró furiosa en la habitación e interrumpió la reunión.",
+      "back": "Clara stormed into the room and disrupted the meeting.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-017",
+      "front": "El objetante estuvo interrumpiendo constantemente el discurso hasta que el político por fin salió furioso de la habitación.",
+      "back": "The heckler kept disrupting the speech until the politician eventually stormed out of the room.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-018",
+      "front": "Simon es una persona meticulosa y cualquier cambio en su horario le altera el día entero.",
+      "back": "Simon is a meticulous person and any change to his schedule disrupts his day entirely.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-019",
+      "front": "La rutina diaria de los niños se vio un poco interrumpida debido al jetlag.",
+      "back": "The children's daily routine was slightly disrupted due to their jetlag.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-020",
+      "front": "El sonido de los perros aullando fuera le afectó el sueño.",
+      "back": "The sounds of the dogs howling outside disrupted his sleep.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-021",
+      "front": "El servicio telefónico se vio afectado durante unas horas debido a problemas técnicos.",
+      "back": "The telephone service was disrupted for a few hours due to technical difficulties.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-022",
+      "front": "No quiero encasillar a nadie, ¡pero ese niño es bastante perturbador!",
+      "back": "I don't want to pigeonhole anyone, but that boy is quite disruptive!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-023",
+      "front": "Las interrupciones constantes mientras hacía su actuación le parecieron muy perturbadoras al cómico.",
+      "back": "The comedian found the constant heckles whilst he was doing his set very disruptive.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-024",
+      "front": "Las huelgas que retrasaban el sistema de transporte público en hora punta eran muy perturbadoras.",
+      "back": "The strikes that delayed the public transport system at rush hour were very disruptive.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-025",
+      "front": "¡Dijo que no soportaría una interrupción así otra vez y salió furioso!",
+      "back": "He said he wouldn't tolerate a disruption like that again and stormed out!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-026",
+      "front": "Las inundaciones van a causar mucho trastorno en el Reino Unido más tarde esta semana.",
+      "back": "Floods are set to cause disruption in the UK later this week.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-027",
+      "front": "Mark es una persona meticulosa y odia cualquier trastorno en su rutina diaria.",
+      "back": "Mark is a meticulous person and hates any disruption to his daily routine.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-028",
+      "front": "Entró furioso y molestó a todos mientras estaban trabajando.",
+      "back": "He stormed in and disrupted everyone as they were working.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-029",
+      "front": "¡El objetivo del objetante era ser perturbador y funcionó!",
+      "back": "The heckler's aim was to be disruptive, and it worked!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-030",
+      "front": "Debido a problemas técnicos, estamos experimentando algunas interrupciones en las líneas telefónicas.",
+      "back": "Due to technical difficulties we are experiencing some disruption to our phone lines.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-031",
+      "front": "No dejes que lo que él diga te disuada de intentar dar lo mejor de ti.",
+      "back": "Don't let what he says dissuade you from trying your best.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-032",
+      "front": "A pesar de estar decidido a irse, al final consiguieron disuadirle.",
+      "back": "Despite being set on going, eventually they managed to dissuade him.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-033",
+      "front": "¿Por qué estás intentando disuadirme?",
+      "back": "Why are you trying to dissuade me?",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-034",
+      "front": "A Greg por fin le disuadieron.",
+      "back": "Greg was at last dissuaded.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-035",
+      "front": "Fui disuadido de viajar allí después de ver lo peligroso que era el país.",
+      "back": "I was dissuaded from travelling there having seen how dangerous the country was.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-036",
+      "front": "Originalmente iban a casarse en Las Vegas, pero fueron disuadidos por sus padres.",
+      "back": "Originally they were going to get married in Las Vegas but they were dissuaded by their parents.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-037",
+      "front": "Por mucho que intentes disuadirme, aun así lo voy a hacer.",
+      "back": "No matter how much you try to discourage me, I'm still doing it.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-038",
+      "front": "¡Disuádeme todo lo que quieras, no hay manera de que vaya a cambiar de opinión!",
+      "back": "Discourage me all you want, there's no way I'm changing my mind!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-039",
+      "front": "Los padres deberían intentar desalentar ese tipo de comportamiento desde una edad temprana.",
+      "back": "Parents should try and discourage such behaviour from an early age.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-040",
+      "front": "Intenté no desanimarme a pesar del frío y de los vientos bruscos.",
+      "back": "I tried not to get too discouraged in spite of the cold and harsh winds.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-041",
+      "front": "El equipo se desanimó cuando se dieron cuenta de que los resultados desmentían su teoría.",
+      "back": "The team were discouraged when they realised the results disproved their theory.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-042",
+      "front": "Después de una discusión larga, Nick por fin renunció a tomar una decisión tan drástica.",
+      "back": "After a long discussion, Nick was finally discouraged from making such a drastic decision.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-043",
+      "front": "Le intenté disuadir insistiendo en que era mala idea, pero no escuchaba.",
+      "back": "I tried to dissuade him by insisting that it was a bad idea, but he wouldn't listen.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-044",
+      "front": "Siempre intentamos desalentar el exceso de discusiones sobre política en nuestras clases.",
+      "back": "We always try to discourage too much discussion about politics in our classes.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-045",
+      "front": "Ned se desanimó cuando se enteró de que habían disuadido al resto del equipo de participar.",
+      "back": "Ned felt discouraged when he learnt that they had dissuaded the rest of the team from taking part.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-046",
+      "front": "Es preocupante lo fácil que puede ser juzgar mal el carácter de una persona.",
+      "back": "It's worrying how easy it can be to misjudge a person's character.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-047",
+      "front": "Calculamos mal cuánto tardaríamos y ahora la entrega va con retraso.",
+      "back": "We misjudged how long it would take, and we're now very behind on the delivery.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-048",
+      "front": "Tengo que reconocer que te juzgamos mal al principio, pero realmente has demostrado lo que vales ahora.",
+      "back": "I have to admit we misjudged you at the start, but you've really proved yourself now.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-049",
+      "front": "Desde que descubrieron los antecedentes penales de Julia, ella se siente juzgada negativamente por sus compañeros de trabajo.",
+      "back": "Since they found out about her criminal record, Julia has felt misjudged by her colleagues.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-050",
+      "front": "Han juzgado mal a Sean desde que empezó en ese colegio. Es un buen chico en realidad.",
+      "back": "Sean has been misjudged since he started at that school. He's a good kid really.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-051",
+      "front": "La estimación de costes fue equívoca y ahora vamos a salirnos del presupuesto.",
+      "back": "The estimated amount it would cost was misjudged and now we're going over-budget.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-052",
+      "front": "Informan mal a sus clientes sobre el precio a propósito. ¡Es terrible!",
+      "back": "They purposely misinform their customers about the price. It's terrible!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-053",
+      "front": "No sabía que había informado mal a nuestro cliente, pero si es así, lo siento de verdad.",
+      "back": "I wasn't aware I had misinformed our client, but if I have I am truly sorry.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-054",
+      "front": "Que no te informen mal. Verifica dos veces todo lo que te digan.",
+      "back": "Don't let them misinform you. Double check everything they tell you.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-055",
+      "front": "Cariño, creo que te han informado mal.",
+      "back": "My dear, I believe you have been misinformed.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-056",
+      "front": "Les informaron mal en cuanto a la terminal desde donde salía su vuelo, así que acabaron perdiéndolo.",
+      "back": "They were misinformed as to what terminal their flight left from so they ended up missing it.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-057",
+      "front": "No es excusa decir que te informaron mal. ¡Deberías haberlo verificado dos veces tú mismo!",
+      "back": "It's no excuse to say you were misinformed. You should have double-checked it yourself!",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-058",
+      "front": "Es fácil juzgar mal a las personas nada más conocerlas.",
+      "back": "It's easy to misjudge people when you first meet them.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-059",
+      "front": "Verifica dos veces la ruta que estás tomando para no juzgar mal el tráfico.",
+      "back": "Double check the route you are taking so you don't misjudge the traffic.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-060",
+      "front": "No quiero que digas que te han informado mal de ninguna manera, así que presta mucha atención.",
+      "back": "I don't want you to say you were misinformed in any way, so pay close attention.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-061",
+      "front": "Limpia el pulpo y desecha la parte dura antes de cocinarlo.",
+      "back": "Clean the squid and discard the hard beak before cooking it.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-062",
+      "front": "Le pasé algunas ideas a mi jefe, pero las desechó enseguida.",
+      "back": "I ran some potential ideas by my boss but he discarded all of them immediately.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-063",
+      "front": "Él tiró el nueve de tréboles, ya que no necesitaba esa carta.",
+      "back": "He discarded the nine of clubs, as he didn't need that card.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-064",
+      "front": "¿Cuál es la mejor forma de deshacerse de pilas y otros productos electrónicos?",
+      "back": "What is the best way to dispose of batteries and other electrical goods?",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-065",
+      "front": "La mejor forma de deshacerse del aceite de cocina es llevarlo a un punto limpio.",
+      "back": "The best way to dispose of cooking oil is to take it to a special disposal point.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-066",
+      "front": "Es importante que nos deshagamos de estos documentos de forma segura inmediatamente.",
+      "back": "It's important that we securely dispose of these documents immediately.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-067",
+      "front": "Él deja sus papeles para tirar por todas partes y nunca se deshace de ellos.",
+      "back": "He leaves his discarded papers all over the place and never gets rid of them.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-068",
+      "front": "Tenemos que deshacernos de todos estos trastos desechados por el otro equipo.",
+      "back": "We need to get rid of all this junk that's just been discarded by the other team.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-069",
+      "front": "—¿Sabes cuál es la mejor forma de deshacerse de los productos electrónicos? —Sí, los puedes llevar a un punto limpio.",
+      "back": "—Do you know the best way to get rid of electrical items? —Yes, you can take them to a special disposal point.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-070",
+      "front": "No tires directamente a la basura las bombillas usadas. ¡Deshazte de ellas correctamente!",
+      "back": "Don't just throw away old light bulbs! Dispose of them properly!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-071",
+      "front": "Es increíble cómo la gente se deshace de sus móviles viejos tirándolos directamente a la basura.",
+      "back": "It's unbelievable how people just discard their old mobiles by throwing them away in the general rubbish.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-072",
+      "front": "Tirar cosas a la basura y no desecharlas correctamente puede dañar el medioambiente.",
+      "back": "Throwing things away in the rubbish and not disposing of them properly can harm the environment.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-073",
+      "front": "Él no sabía la mejor forma de desechar sus CD, así que los tiró todos a la basura.",
+      "back": "He didn't know the best way to dispose of his CDs so he chucked them all in the bin.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-074",
+      "front": "Ann no sabía cómo deshacerse de las pilas, así que las tiró directamente a la basura.",
+      "back": "Ann didn't know how to dispose of batteries so she just chucked them in the bin.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-075",
+      "front": "¿Hay que desechar las radiografías por separado o se pueden tirar a la basura?",
+      "back": "Do you have to dispose of x-rays separately or can they be chucked in the bin?",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-076",
+      "front": "En el Reino Unido, los cajeros automáticos ya dispensan billetes de 5£.",
+      "back": "In the UK some cash machines are now dispensing £5 notes.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-077",
+      "front": "Me encantaría tener un robot que me preparase la comida y que me diese consejos útiles.",
+      "back": "I would love to have a robot that cooked me meals and dispensed useful advice.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-078",
+      "front": "Un farmacéutico es una persona que dispensa medicamentos a la gente.",
+      "back": "A pharmacist is someone that dispenses medicine to people.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-079",
+      "front": "Creo que como ya nos conocemos todos, podemos prescindir de las formalidades.",
+      "back": "I think as we all know each other we can dispense with the formalities.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-080",
+      "front": "La nueva máquina evitaba la necesidad de tener a una persona cosiendo cada botón.",
+      "back": "The new machine dispensed with the need to have someone individually sewing on the buttons.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-081",
+      "front": "Sé que quieres que nos deshagamos de algunas cosas, pero me temo que no podemos prescindir de nada de eso.",
+      "back": "I know you want us to get rid of a few things but I'm afraid none of it can be dispensed with.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-082",
+      "front": "La muchedumbre se dispersó después de que acabara el espectáculo de fuegos artificiales.",
+      "back": "The crowd dispersed after the fireworks display came to an end.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-083",
+      "front": "Esta especie de ave en particular es crucial para la supervivencia de esta planta, ya que dispersa sus semillas.",
+      "back": "This particular species of bird is crucial to the survival of this plant as they disperse their seeds.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-084",
+      "front": "Después de una mañana peligrosa por las carreteras, el sol acabó disipando la niebla espesa.",
+      "back": "After a dangerous morning on the roads, the sun eventually dispersed the heavy fog.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-085",
+      "front": "Permíteme que disipe cualquier duda que puedas tener y que te recuerde que eres un recurso importante en este equipo.",
+      "back": "Let me dispel any doubts you might have and remind you that you are a key player in this team.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-086",
+      "front": "Como empresa, tenemos que esforzarnos más por disipar la percepción que la gente tiene de nosotros.",
+      "back": "We have to try harder as a company to dispel the perception people have of us.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-087",
+      "front": "Finalmente, fue la tecnología la que pudo disipar el mito detrás de la foto.",
+      "back": "Technology was eventually able to dispel the myth behind the photograph.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-088",
+      "front": "La gelatina en polvo tiene que disolverse del todo en el agua y luego hay que dejar que cuaje en el frigo.",
+      "back": "The jelly powder needs to dissolve fully in the water and then be left to set in the fridge.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-089",
+      "front": "Disuelve el contenido del sobre en un vaso de agua caliente tres veces al día.",
+      "back": "Dissolve the contents of the sachet in a glass of warm water three times a day.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-090",
+      "front": "Los científicos buscan una forma de inventar un plástico que se disuelva en el agua marina.",
+      "back": "Scientists are looking into inventing a plastic that dissolves in seawater.",
+      "sourcePage": 73
+    }
+  ]
+}

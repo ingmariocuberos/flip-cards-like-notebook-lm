@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-116",
+  "bookTitle": "Libro 116",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "Él no oyó bien lo que el profesor le había dicho e hizo los deberes equivocados.",
+      "back": "He misheard what the teacher had told him and did the wrong homework.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "¡Deja de usar la excusa de que no me oyes bien todo el rato!",
+      "back": "Stop using the excuse that you misheard me all the time!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "Se está quedando sordo, así que no oye bien mucho de lo que se está diciendo.",
+      "back": "He's going deaf so he mishears a lot of what's being said.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "¡Si has leído mal lo que yo escribí, no es culpa mía!",
+      "back": "If you misread what I wrote, it's not my fault!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "Él leyó mal lo que estaba escrito en el correo y fue al aula 13 en lugar de al aula 31.",
+      "back": "He misread what was written in the email and went to room 13 instead of room 31.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "¡Leí mal la pregunta del examen y escribí algo totalmente equivocado!",
+      "back": "I misread the exam question and wrote something totally wrong!",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "¡Todo el mundo escribe mal mi nombre siempre!",
+      "back": "Everyone always misspells my name!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "Lo deletreé lentamente, pero aun así él lo escribió mal.",
+      "back": "I spelt out the letters slowly but he still misspelt it.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "Es muy fácil escribir mal Misisipi, ¿no crees?",
+      "back": "It's very easy to misspell Mississippi, don't you think?",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "Él confundió a la señora del mostrador con su amiga Tara.",
+      "back": "He mistook the lady at the desk for his friend Tara.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "¡Ten cuidado! ¡Es fácil confundirlo con su hermano gemelo!",
+      "back": "Be careful! It's easy to mistake him for his twin brother!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "Ella malinterpretó la señal con la mano como una indicación para empezar a hablar.",
+      "back": "She mistook the hand signal as a cue to start talking.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "Él oyó mal el número de la casa y llamó a la puerta equivocada.",
+      "back": "He misheard the house number and knocked on the wrong door.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "Ella confundió la «l» con una «i» y escribió mal la palabra.",
+      "back": "She mistook the \"l\" for an \"i\" and misspelled the word.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "Carly leyó mal las instrucciones y por eso no pudo encender la secadora.",
+      "back": "Carly misread the instructions and so couldn't turn the tumble dryer on.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Él desconfiaba de ella desde el principio.",
+      "back": "He mistrusted her from the start.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "Ella empezó a dudar de su propio juicio.",
+      "back": "She began to mistrust her own judgment.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "Emilia no sabía por qué, pero desconfiaba de una de sus compañeras.",
+      "back": "Emily wasn't sure why, but she mistrusted one of her colleagues.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "Patricio desconfiaba de lo que el vendedor de coches le decía después del cacharro que le había vendido la última vez.",
+      "back": "Patrick distrusted what the car salesman was saying to him after the old banger he'd sold him the last time.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "Yo no me fiaba de las cifras que nos dieron, ya que siempre exageraban.",
+      "back": "I distrusted the figures that they gave us as they were always exaggerating.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "Mi padre desconfía de los médicos en general por lo que pasó la última vez.",
+      "back": "My father distrusts all doctors in general after what happened last time.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "Elena sospecha de cualquier persona que intente venderle cosas por la calle.",
+      "back": "Elena is very suspicious of anyone trying to sell her things on the street.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "Yo siempre sospecho de los vendedores puerta a puerta.",
+      "back": "I am always suspicious of door-to-door salesmen.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "¿Por qué siempre sospechas tanto de todo el mundo?",
+      "back": "Why are you so suspicious of everyone all the time?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Su primer instinto (de él) fue dudar de lo que se decía.",
+      "back": "His first instinct was to disbelieve what was being said.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "Los miembros del jurado no creyeron la declaración del testigo.",
+      "back": "The jurors disbelieved the witness's statement.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "Ella no cree en la existencia de fantasmas, ¡pero cree en unicornios!",
+      "back": "She disbelieves in the existence of ghosts, but believes in unicorns!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "Él parecía muy sospechoso y dudé de si lo que me contaba era cierto.",
+      "back": "He looked very suspicious and I doubted what he was telling me was true.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "No quiero dudar de ti... ¡pero si no lo veo, no lo creo!",
+      "back": "I don't want to doubt you... but I'll believe it when I see it!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Él nunca dudó de mí ni un segundo, y por eso lo quiero.",
+      "back": "He never doubted me for a second, which is why I love him.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "No quisimos molestar al jefe en su día libre, así que decidimos enviarle un correo electrónico.",
+      "back": "We didn't want to disturb the boss on his day off, so we decided to send him an email.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "Perdón, no quiero molestarte, pero, ¿puedo hacerte una pregunta?",
+      "back": "Sorry, I don't mean to disturb you, but can I ask you a question?",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "¡Está repasando! ¡Por favor, no lo molestéis haciendo tanto ruido!",
+      "back": "He's revising! Please don't disturb him by making so much noise!",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "Por favor, no alteren la escena del crimen en ningún aspecto cuando su equipo llegue ahí.",
+      "back": "Please don't disturb the crime scene in any way when your team gets there.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "Hicieron tanto ruido a las 5 de la mañana que alteraron a todo el barrio.",
+      "back": "They made so much noise at 5 in the morning that they disturbed the whole neighbourhood.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "No alteren a los animales golpeando el cristal.",
+      "back": "Do not disturb the animals by tapping on the glass.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "Lorna estaba muy alterada ante la noticia de que habían despedido a Charles.",
+      "back": "Lorna was very disturbed at the news that Charles had been fired.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "Yo estaba muy intranquila con la cantidad de televisión que estaban viendo los niños.",
+      "back": "I was disturbed by how much television the children were watching.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "Él estaba intranquilo por el hecho de que a nadie parecía importarle.",
+      "back": "He was disturbed by the fact that no one seemed to care.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "Está durmiendo la siesta, así que preferiría no interrumpirlo ahora mismo.",
+      "back": "He's napping so I would rather not disturb him right now.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "El ruido de fuera alteró su sueño, pero no lo despertó.",
+      "back": "The noise outside disturbed his sleep but didn't wake him up.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "Ella le pidió que hablasen bajo para así no despertar al bebé.",
+      "back": "She asked them to keep their voices down, so as not to disturb the sleeping baby.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "Cuando pones el cartel de 'No molestar' en la puerta del hotel, el personal de limpieza no entra a la habitación.",
+      "back": "When you put the \"Do not disturb\" sign on the door in a hotel, room service don't come in.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "¡Te dije que no me interrumpieras a menos que fuese urgente!",
+      "back": "I told you not to disturb me unless it was urgent!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "Cuando mi hijo adolescente está ocupado, pone un cartel en su puerta que dice: 'No molestar'.",
+      "back": "Whenever my teenage son is busy, he puts a sign on his door that says \"Do not disturb\".",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "Pone que necesito inutilizar la conexión de red para que funcione bien.",
+      "back": "It says I need to disable the network connection for it to work properly.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "Van a inutilizar la alarma durante un rato mientras llevan a cabo unos arreglos.",
+      "back": "They are going to disable the alarm for a while, while they carry out repairs.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "Inutilizaron el sistema para que pudieran intentar arreglarlo.",
+      "back": "They disabled the system so that they could try and fix it.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "Se quedó discapacitado en un accidente de moto.",
+      "back": "He was disabled in a motorbike accident.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "Si eres discapacitado puedes sentarte aquí, pero si no, me temo que no puedes.",
+      "back": "If you are disabled you can sit here, but if not you can't, I'm afraid.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "Carly es discapacitada y va a un colegio para ciegos.",
+      "back": "Carly is disabled and goes to a school for the blind.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "Desenchúfalo antes de empezar a trabajar con cables.",
+      "back": "Disconnect it before you start working on wires.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "Es importante escaparte y desconectar un rato.",
+      "back": "It's important to get away and disconnect for a while.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Mi teléfono ha estado desconectado y no sé por qué.",
+      "back": "My phone has been disconnected and I don't know why.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "Me siento desconectado de la vida real aquí en la isla.",
+      "back": "I feel disconnected from real life out here on this island.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "Se sintió muy desconectada de todo después de una semana fuera.",
+      "back": "She felt very disconnected from everything after a week away.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "Mi marido se siente desconectado del mundo en general en la torre petrolera.",
+      "back": "My husband feels disconnected from the world out on the oil rig.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "Su discapacidad (de ella) reside en que tiene que usar una silla de ruedas.",
+      "back": "Her disability means that she has to use a wheelchair.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "Debe de haber una desconexión en uno de los cables.",
+      "back": "There must be a disconnection in one of the wires.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "Él tiene una discapacidad, lo que quiere decir que no puede andar bien.",
+      "back": "He has a disability, which means he can't walk properly.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "Van a rebajar el precio marcado más tarde.",
+      "back": "They are going to discount the marked price later.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "Esa tienda de música va a rebajar el precio de todos sus DVD.",
+      "back": "That music store is going to discount the price of all their DVDs.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "¡He oído que van a rebajar el precio de todos sus vuelos!",
+      "back": "I heard they are going to discount the price of all their flights!",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "Voy a pedir un descuento en mi factura telefónica.",
+      "back": "I am going to ask for a discount on my phone bill.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "Él me dijo que quiere pedir un descuento.",
+      "back": "He told me he wants to ask for a discount.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "¿Gary va a pedir un descuento en el precio?",
+      "back": "Is Gary going to ask for a discount on the price?",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "Le dieron un descuento sobre el precio de su coche nuevo.",
+      "back": "He got a discount on the price of his new car.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "A ella le dan un descuento en todos sus vuelos porque su padre es piloto.",
+      "back": "She gets a discount on all her flights as her father is a pilot.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "¿Te hacen descuento en todas las cosas rebajadas también?",
+      "back": "Do you get a discount on all the sale items as well?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "Hacienda descuenta tus pagos de seguridad social.",
+      "back": "The tax office discounts your social security payments.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "Puedes descontar la mitad de lo que dicen, porque no será verdad.",
+      "back": "You can discount half of what they're saying, as it won't be true.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "Descontaremos la diferencia del precio total.",
+      "back": "We will discount the difference from the total price.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "Él menosprecia todo lo que ella dice, porque no tiene respeto por ella.",
+      "back": "He discounts everything she says as he has no respect for her.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "¿Por qué siempre menosprecias todo lo que digo?",
+      "back": "Why do you always discount everything I say?",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "No hace falta menospreciar mi sugerencia tan rápido.",
+      "back": "There's no need to discount my suggestion so quickly.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "Mi madre desaprueba que la gente diga palabrotas.",
+      "back": "My mother disapproves of people swearing.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Mi padre desaprueba que yo lleve ropa informal a misa.",
+      "back": "My father disapproves of me wearing casual clothes to Mass.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "¿Por qué siempre desaprueban todo lo que hago?",
+      "back": "Why do they always disapprove of everything I do?",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Mis padres estaban en contra de los cambios realizados en su contrato.",
+      "back": "My parents disapproved of the changes made to their contract.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "Sus padres estaban muy en contra de la esposa que eligió, pero él no les hizo caso.",
+      "back": "His parents strongly disapproved of his choice of wife, but he didn't listen.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "El padre de Julie estaba totalmente en contra de que la gente fumara en su casa.",
+      "back": "Julie's father totally disapproved of people smoking in his house.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Tu padre no estaría tan en contra de tu trabajo si hicieras un esfuerzo mayor.",
+      "back": "Your father wouldn't disapprove of your work so much if you made a bigger effort.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "Mis padres no estarían en contra de mi novio si le conocieran en persona.",
+      "back": "My parents wouldn't disapprove of my boyfriend if they actually met him.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "Mi madre estaría en contra si se enterara de lo que decías.",
+      "back": "My mother would disapprove if she heard what you were saying.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Su padre no habría estado tan en contra si ella se lo hubiera dicho antes.",
+      "back": "Her father wouldn't have disapproved so much if she had just told him first.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Sus padres habrían estado en contra si él se hubiera tomado el viernes como día libre.",
+      "back": "His parents would have disapproved if he had taken Friday off work.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "Tu madre habría estado en contra si pudiera verte ahora.",
+      "back": "Your mother would have disapproved if she was able to see you now.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Votaron y rechazaron la propuesta.",
+      "back": "They voted and disapproved the proposal.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "El parlamento rechazó el proyecto de ley.",
+      "back": "Parliament disapproved the bill.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "Los dibujos fueron rechazados por el arquitecto.",
+      "back": "The designs were disapproved by the architect.",
+      "sourcePage": 45
+    }
+  ]
+}
