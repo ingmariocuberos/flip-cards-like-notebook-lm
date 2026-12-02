@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-120",
+  "bookTitle": "Libro 120",
+  "language": "en",
+  "sektionId": "nivel-avanzado",
+  "sektionTitle": "Nivel avanzado",
+  "order": 3,
+  "cards": [
+    {
+      "id": "s3-001",
+      "front": "La lista de efectos secundarios en el bote echa a mucha gente para atrás a la hora de tomar este medicamento.",
+      "back": "The list of side effects on the bottle deters a lot of people from taking this medication.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-002",
+      "front": "Las complicaciones de la cirugía echan a mucha gente para atrás a la hora de someterse a ella.",
+      "back": "The complications from the surgery deter a good part of potential patients from going under the knife.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-003",
+      "front": "Los policías delante del parlamento echaron a los manifestantes para atrás a la hora de protestar.",
+      "back": "The cops in front of the parliament deterred the crowd from protesting.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-004",
+      "front": "Su voz amenazante y su sonrisa desdeñosa me echaron para atrás.",
+      "back": "I was deterred by his menacing voice and sneering smile.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-005",
+      "front": "¿Te echaron para atrás sus miradas inquietantes y sus comentarios condescendientes?",
+      "back": "Were you deterred by his ominous looks and condescending remarks?",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-006",
+      "front": "No dejes que su apariencia fría te eche para atrás. Es todo fachada, en realidad es un blandengue.",
+      "back": "Don't be deterred by his cold manner. It's all for show, he's really a big softie.",
+      "sourcePage": 58
+    },
+    {
+      "id": "s3-007",
+      "front": "He intentado decirles que vuelvan más tarde, pero no se dejan persuadir.",
+      "back": "I've tried to tell them to come back later but they won't be deterred.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-008",
+      "front": "Hemos intentado convencerle para que espere antes de tatuarse, pero no se deja persuadir.",
+      "back": "We've tried to convince him to wait to get the tattoo but he won't be deterred.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-009",
+      "front": "He intentado convencerla para que no prosiga con ello, pero no se deja convencer.",
+      "back": "I've tried to talk her out of going through with it but she won't be deterred.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-010",
+      "front": "Después de horas al teléfono con la línea de socorro, por fin consiguieron disuadirle para que no prosiguiera con ello.",
+      "back": "After hours on the phone with the hotline they finally dissuaded him from going through with it.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-011",
+      "front": "Déjame disuadirte de ir a Afganistán de vacaciones. Lo cierto es que no es muy agradable.",
+      "back": "Let me dissuade you from going to Afghanistan on holiday. It's really not very nice.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-012",
+      "front": "Hablar con ella siempre me desanima. No sé si puedo aguantarlo mucho más.",
+      "back": "Talking to her is always so discouraging. I don't know if I can handle it much longer.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-013",
+      "front": "Si lo piensas, los efectos secundarios son un elemento disuasorio muy fuerte a la hora de tomar este medicamento.",
+      "back": "If you think about it, the side effects are a really strong deterrent to taking this drug.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-014",
+      "front": "Pensándolo bien, las complicaciones de la cirugía son un elemento disuasorio muy importante a la hora de proseguir con ello.",
+      "back": "On second thoughts, the complications from the surgery were a powerful deterrent to going through with it.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-015",
+      "front": "Después de pensarlo mucho, su personalidad me pareció un elemento disuasorio muy fuerte a la hora de casarme con él.",
+      "back": "After I thought long and hard about it, I found his personality a strong deterrent to marrying him.",
+      "sourcePage": 59
+    },
+    {
+      "id": "s3-016",
+      "front": "Sentimos comunicarle que su solicitud ha sido rechazada.",
+      "back": "We're sorry to let you know that your request has been declined.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-017",
+      "front": "Aunque lo lamentamos, su solicitud ha sido rechazada formalmente.",
+      "back": "Although we regret it, your request is being formally declined.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-018",
+      "front": "Por la presente lamentamos comunicarle que su solicitud para el asilo ha sido rechazada.",
+      "back": "With much regret, you are hereby informed that your request for asylum has been declined.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-019",
+      "front": "El secretario de prensa parecía avergonzado cuando se negó a hacer comentarios sobre el escándalo presidencial.",
+      "back": "The press secretary looked ashamed as he declined to comment about the current presidential scandal.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-020",
+      "front": "Cuando el ministro rechazó hacer comentarios, el periodista supo que era el momento de darle el golpe final.",
+      "back": "When the minister declined to comment, the reporter knew it was the moment to go in for the kill.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-021",
+      "front": "Preguntamos a Bill dónde había ido la noche anterior, pero no quiso hacer comentarios.",
+      "back": "We asked Bill where he'd gotten to the night before but he declined to comment.",
+      "sourcePage": 60
+    },
+    {
+      "id": "s3-022",
+      "front": "Si me preguntas, deberíamos rechazar explícitamente todo tipo de asociación con ellos.",
+      "back": "If you ask me, we should explicitly reject all notions of association with them.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-023",
+      "front": "Esa teoría ha sido plenamente rechazada por todos los miembros respetables de la comunidad académica. ¿Realmente quieres respaldarla?",
+      "back": "That theory has been flatly rejected by all of the reputable members of the academic community. Do you really want to stand behind it?",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-024",
+      "front": "Aunque esa política parecía tener bastante tirón hace poco, finalmente ha sido rechazada.",
+      "back": "Although that policy seemed to have a good deal of traction a while ago, it's ultimately been rejected.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-025",
+      "front": "Me niego a rendirme. Soy demasiado cabezota.",
+      "back": "I refuse to give in. I'm too stubborn.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-026",
+      "front": "Me niego a rendirme sin luchar.",
+      "back": "I refuse to give up without a fight.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-027",
+      "front": "Me niego a regalarlo. Vale demasiado.",
+      "back": "I refuse to give it away for free. It's way too valuable.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-028",
+      "front": "Devuelve ése al montón. Es defectuoso.",
+      "back": "Throw that one back on the pile. It's a reject.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-029",
+      "front": "No recojas nada de este montón. Son todos defectuosos.",
+      "back": "Don't pick up anything from this pile. They're all rejects.",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-030",
+      "front": "Me siento como un rechazado. Me han devuelto al montón.",
+      "back": "I feel like a total reject. I've been thrown back onto the pile!",
+      "sourcePage": 61
+    },
+    {
+      "id": "s3-031",
+      "front": "Creo que ya va siendo hora de que denuncies su comportamiento (de él) en público.",
+      "back": "I think it's high time you publicly denounced his behavior.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-032",
+      "front": "Estamos denunciando públicamente esta política porque creemos que ya va siendo hora de que alguien lo haga.",
+      "back": "We're publicly denouncing this policy because we think it's high time someone did.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-033",
+      "front": "Él denunció vigorosamente la nueva película por salir en el momento equivocado. Era demasiado pronto después de los trágicos acontecimientos.",
+      "back": "He vigorously denounced the new film for coming out at the wrong time. It was too soon after the tragic events.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-034",
+      "front": "Denunciar lo que piensas que está mal es parte de alzarte en defensa de lo que piensas que está bien.",
+      "back": "Speaking out against what you think is wrong is part of standing up for what you think is right.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-035",
+      "front": "Si no denuncias lo que ves mal en el mundo, nunca podrás defenderte.",
+      "back": "If you don't speak out against what you see is wrong in the world, you'll never be able to stand up for yourself.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-036",
+      "front": "Denuncia las injusticias que sufren los demás si quieres que ellos denuncien la injusticia que te han hecho a ti.",
+      "back": "Speak out against injustice done to others if you want others to speak out against injustice done to you.",
+      "sourcePage": 62
+    },
+    {
+      "id": "s3-037",
+      "front": "El congresista salió condenando la decisión del tribunal.",
+      "back": "The congressman came out condemning the court's decision.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-038",
+      "front": "El periódico condena las acciones del gobierno inequívocamente.",
+      "back": "This newspaper condemns the government's actions unequivocally.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-039",
+      "front": "Ha habido una condena global acerca de las nuevas tarifas.",
+      "back": "There's been a blanket of condemnation about the new tariffs.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-040",
+      "front": "Si sigues haciendo trampa en tus exámenes, ¡me voy a chivar de ti!",
+      "back": "If you keep cheating on your tests, I'm going to tell on you!",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-041",
+      "front": "¡No le traiciones! No quiso hacerlo.",
+      "back": "Don't give him away! He didn't mean it.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-042",
+      "front": "Si le pillan, nos va a delatar más rápido de lo que tardas en decir 'soplón'.",
+      "back": "If he's caught, he's going to rat us out faster than you can say \"snitch\".",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-043",
+      "front": "No te denunciaré si me pagas los daños y perjuicios.",
+      "back": "I won't file a report if you pay for the damages.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-044",
+      "front": "Si denuncias, habrá un registro de ello para siempre.",
+      "back": "If you file a report, there'll be a record of it forever.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-045",
+      "front": "No denuncies. Llega a un acuerdo en privado.",
+      "back": "Don't file a report. Just settle it privately.",
+      "sourcePage": 63
+    },
+    {
+      "id": "s3-046",
+      "front": "Deberíamos trazar un plan de contingencia, por si acaso todo va terriblemente mal.",
+      "back": "We should devise a backup plan, just in case things go terribly wrong.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-047",
+      "front": "Deberíamos idear una treta de distracción, por si acaso las cosas no van tal y como quisiéramos que fueran.",
+      "back": "We should devise a distractive ruse, just in case things don't go the way we had hoped.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-048",
+      "front": "Deberíamos trazar una estrategia de salida, por si acaso las cosas van fatal.",
+      "back": "We should devise an exit scheme, just in case things go pear-shaped.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-049",
+      "front": "Parece que todas las medidas inútiles se conciben en el Parlamento.",
+      "back": "All ineffectual measures seem to be devised by Congress.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-050",
+      "front": "Este método se concibió por un proceso de prueba y error.",
+      "back": "This method was devised by a process of trial and error.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-051",
+      "front": "Este modelo se concibió a través de la observación sagaz y de datos medibles.",
+      "back": "This model was devised by keen observation of measurable data.",
+      "sourcePage": 68
+    },
+    {
+      "id": "s3-052",
+      "front": "Se les ocurrió una idea fantástica para un guion de cine.",
+      "back": "They came up with an amazing idea for a screenplay.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-053",
+      "front": "Se nos ha ocurrido una buena razón para ir a la conferencia.",
+      "back": "We've come up with a good reason to go to the conference.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-054",
+      "front": "A ella se le habrá ocurrido una excusa para no hacerlo para entonces.",
+      "back": "She'll have come up with an excuse not to do it by then.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-055",
+      "front": "Este aparato minúsculo te ayudará a oír inconmensurablemente mejor.",
+      "back": "This tiny device will help you hear immeasurably better.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-056",
+      "front": "La industria de los aparatos portátiles está explotando últimamente.",
+      "back": "The hand-held device industry is really blowing up these days.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-057",
+      "front": "Este aparato vigila todo lo que haces, durante todo el día.",
+      "back": "This device monitors everything you do, all day long.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-058",
+      "front": "No puedo ver bien el cartel al final de la calle. ¿Puedes verlo?",
+      "back": "I can't make out the sign at the end of the road. Can you see it?",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-059",
+      "front": "No puedo ver bien quién está en el coche. ¿Puedes verlos?",
+      "back": "I can't make out who's in the car. Can you see them?",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-060",
+      "front": "¿Puedes ver bien qué pone en aquel cartel en la calle? Yo no lo puedo ver.",
+      "back": "Can you make out what it says on that street sign? I can't see it.",
+      "sourcePage": 69
+    },
+    {
+      "id": "s3-061",
+      "front": "El tribunal lo consideró una amenaza para la sociedad.",
+      "back": "The court deemed him a threat to society.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-062",
+      "front": "El arancel se consideró una amenaza contra nuestro sector de exportaciones.",
+      "back": "The tariff was deemed a threat to our export industry.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-063",
+      "front": "Si no tienes cuidado, vas a ser considerado un enemigo del Estado.",
+      "back": "If you're not careful, you're going to be deemed an enemy of the state.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-064",
+      "front": "No hemos considerado este tema apropiado como para tratarlo en una clase.",
+      "back": "We haven't deemed this subject appropriate to talk about in a classroom.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-065",
+      "front": "El gasto de flores en la oficina ha sido considerado como esencial.",
+      "back": "The expense of flowers in the office has been deemed essential.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-066",
+      "front": "Has sido considerado merecedor de ese puesto. No metas la pata.",
+      "back": "You've been deemed worthy of this position. Don't screw it up.",
+      "sourcePage": 70
+    },
+    {
+      "id": "s3-067",
+      "front": "Se os asignará el material que vuestro profesor considere apropiado.",
+      "back": "You'll be assigned the material that your professor deems to be appropriate.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-068",
+      "front": "Están permitiendo su testimonio porque ha sido considerado un testigo esencial.",
+      "back": "They're allowing his testimony because he's been deemed to be an essential witness.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-069",
+      "front": "Se ha considerado que tienes todos los talentos y habilidades de un digno candidato. Por favor, no malgastes esta oportunidad.",
+      "back": "You've been deemed to have all the talents and skills of a worthy candidate. Please, don't let this opportunity go to waste.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-070",
+      "front": "Se le considera el niño con más talento de su promoción.",
+      "back": "He's considered to be the most talented boy in his year.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-071",
+      "front": "Se nos considera como una de las empresas más prometedoras del país.",
+      "back": "We're considered to be one of the most promising firms in the country.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-072",
+      "front": "Se la consideraba como una pianista muy buena en su día.",
+      "back": "She was considered to be a very good pianist in her time.",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-073",
+      "front": "No creo que él sea una amenaza para la sociedad. ¡Esa es una opinión injusta!",
+      "back": "I don't think he's a threat to society. That's an unfair judgment!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-074",
+      "front": "¡¿Quién dice que ese tema sea inapropiado?! ¡Esa es una opinión injusta!",
+      "back": "Who says that subject isn't appropriate?! That's an unfair judgment!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-075",
+      "front": "¡No creo que él tenga los talentos y habilidades de un digno candidato! ¡Has hecho un juicio injusto!",
+      "back": "I don't think he has the talents and skills of a worthy candidate! You've made an unfair judgment!",
+      "sourcePage": 71
+    },
+    {
+      "id": "s3-076",
+      "front": "¡No te atrevas a desafiarme! ¡Exijo obediencia!",
+      "back": "Don't you dare defy me! I demand obedience!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-077",
+      "front": "¿Cómo puedes atreverte a desafiar a tu profesor? ¡Te he enseñado a ser obediente!",
+      "back": "How dare you defy your teacher?! I've taught you to be obedient!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-078",
+      "front": "Has desafiado a todos tus profesores. ¡Cómo te atreves a no obedecer!",
+      "back": "You've defied all your teachers. How dare you not be obedient!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-079",
+      "front": "Su razonamiento desafía la lógica. ¡No tiene sentido en absoluto!",
+      "back": "His reasoning defies logic. It makes no sense whatsoever!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-080",
+      "front": "Su pelo (de ella) desafía la gravedad. ¡Nunca está sin volumen!",
+      "back": "Her hair defies gravity. It's never flat!",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-081",
+      "front": "Nuestro equipo olímpico desafió las probabilidades para conseguir el oro.",
+      "back": "Our Olympic team defied the odds by getting the gold.",
+      "sourcePage": 72
+    },
+    {
+      "id": "s3-082",
+      "front": "Los artistas callejeros desafían las convenciones de su arte.",
+      "back": "Street artists defy conventions in their art.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-083",
+      "front": "Los amos de casa desafían los estereotipos en sus responsabilidades.",
+      "back": "Stay-at-home dads defy stereotypes in their responsibilities.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-084",
+      "front": "Los adolescentes desafían la autoridad todos los días en sus familias.",
+      "back": "Teenagers defy authority everyday in their families.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-085",
+      "front": "El perdedor esperado ganó al favorito por quince puntos.",
+      "back": "The underdog beat the favorite by fifteen points.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-086",
+      "front": "Alemania aplastó a Francia en el desempate.",
+      "back": "Germany creamed France in the playoff.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-087",
+      "front": "Les aplastamos con todo lo que teníamos.",
+      "back": "We thrashed them with all we had.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-088",
+      "front": "Me temo que ayer sufrimos una derrota aplastante.",
+      "back": "I'm afraid we suffered a crushing defeat yesterday.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-089",
+      "front": "La derrota fue indeseada, pero no inesperada.",
+      "back": "The defeat was unwanted but not unexpected.",
+      "sourcePage": 73
+    },
+    {
+      "id": "s3-090",
+      "front": "Nada te incentiva más que perder.",
+      "back": "Nothing ever motivates you more than defeat.",
+      "sourcePage": 73
+    }
+  ]
+}

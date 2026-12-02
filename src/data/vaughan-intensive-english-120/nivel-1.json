@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-120",
+  "bookTitle": "Libro 120",
+  "language": "en",
+  "sektionId": "nivel-basico",
+  "sektionTitle": "Nivel básico",
+  "order": 1,
+  "cards": [
+    {
+      "id": "s1-001",
+      "front": "Van a entregar el paquete mañana entre las 10 y las 11 de la mañana.",
+      "back": "They're delivering the package tomorrow between 10:00 AM and 11:00 AM.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-002",
+      "front": "Si no entregan el paquete antes de las 11, el embarque es gratis.",
+      "back": "If they don't deliver the package before 11:00 AM, the shipping is free.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-003",
+      "front": "¿Crees que entregarán el paquete para las 11 de la mañana?",
+      "back": "Do you think they'll deliver the package by 11:00 AM?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-004",
+      "front": "Transmite este mensaje al candidato.",
+      "back": "Deliver this message to the candidate.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-005",
+      "front": "¿Transmitirás un mensaje a tu madre por mí?",
+      "back": "Will you deliver a message to your mother for me?",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-006",
+      "front": "No transmiten nuestros mensajes.",
+      "back": "They don't deliver our messages.",
+      "sourcePage": 2
+    },
+    {
+      "id": "s1-007",
+      "front": "El doctor Jackson está asistiendo en el parto de nuestro bebé.",
+      "back": "Dr. Jackson is delivering our baby.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-008",
+      "front": "El doctor Jackson asiste en el parto de muchos bebés todos los días.",
+      "back": "Dr. Jackson delivers lots of babies every day.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-009",
+      "front": "El bebé va a nacer a las 2 de la mañana.",
+      "back": "The baby is going to be delivered at 2:00 AM.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-010",
+      "front": "Ella recita su papel a la perfección.",
+      "back": "She delivers her lines perfectly.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-011",
+      "front": "Él recita su discurso muy bien.",
+      "back": "He delivers his speech very well.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-012",
+      "front": "Recitamos nuestros papeles estupendamente.",
+      "back": "We deliver our lines wonderfully.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-013",
+      "front": "Voy a recibir una entrega mañana. ¿Puedes estar aquí para firmar?",
+      "back": "I'm getting a delivery tomorrow. Can you be here to sign for it?",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-014",
+      "front": "La entrega estará aquí mañana.",
+      "back": "The delivery will be here tomorrow.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-015",
+      "front": "La entrega debería estar aquí sobre las 9 de la mañana.",
+      "back": "The delivery should be here around 9 AM.",
+      "sourcePage": 3
+    },
+    {
+      "id": "s1-016",
+      "front": "Este artículo describe cómo fabricar un comedero de pájaros.",
+      "back": "This article describes how to make a birdfeeder.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-017",
+      "front": "Este gráfico describe cómo afectan las ventas a los ingresos.",
+      "back": "This chart describes how sales affect income.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-018",
+      "front": "Este libro describe cómo vivía la gente hace cien años.",
+      "back": "This book describes how people lived a hundred years ago.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-019",
+      "front": "Jack se describe como un artista, pero en realidad es contable.",
+      "back": "Jack describes himself as an artist but he's actually an accountant.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-020",
+      "front": "Sarah se describe como una inventora, pero en realidad es ingeniera.",
+      "back": "Sarah describes herself as an inventor but she's actually an engineer.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-021",
+      "front": "Nos describimos como empresarios, pero en realidad somos simplemente gente de negocios.",
+      "back": "We describe ourselves as entrepreneurs but we're actually just business people.",
+      "sourcePage": 4
+    },
+    {
+      "id": "s1-022",
+      "front": "¿Qué adjetivo te describe mejor?",
+      "back": "What adjective best describes you?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-023",
+      "front": "¿Qué palabra le describe mejor (a él)?",
+      "back": "What word best describes him?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-024",
+      "front": "¿Cuál de las siguientes opciones te describe mejor?",
+      "back": "Which of the following options best describes you?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-025",
+      "front": "Su descripción (de él) del vino era asombrosa.",
+      "back": "His description of the wine was amazing.",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-026",
+      "front": "¡Su descripción del viaje (de ella) era muy aburrida!",
+      "back": "Her description of the trip was so boring!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-027",
+      "front": "¡La descripción del crítico era demasiado abstracta!",
+      "back": "The critic's description was too abstract!",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-028",
+      "front": "El diccionario define 'riqueza' como 'fortunas acumuladas'.",
+      "back": "The dictionary defines \"wealth\" as \"accumulated riches\".",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-029",
+      "front": "Definimos 'puntual' como 'que llega a tiempo'.",
+      "back": "We define \"punctual\" as \"being on time\".",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-030",
+      "front": "¿Cómo defines una buena ética laboral?",
+      "back": "How do you define \"a good work ethic\"?",
+      "sourcePage": 5
+    },
+    {
+      "id": "s1-031",
+      "front": "El resultado del partido depende del clima.",
+      "back": "The game's outcome depends on the weather.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-032",
+      "front": "La fecha final depende de tu disponibilidad.",
+      "back": "The final date depends on your availability.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-033",
+      "front": "Mi decisión depende de lo que me digas sobre él.",
+      "back": "My decision depends on what you tell me about him.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-034",
+      "front": "Confío en que él me diga la verdad.",
+      "back": "I depend on him to tell me the truth.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-035",
+      "front": "Puedes confiar en que seré sincero.",
+      "back": "You can depend on me to be truthful.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-036",
+      "front": "Es verdad que puedes confiar en ella. Es extremadamente fiable.",
+      "back": "It's true that you can depend on her. She's extremely dependable.",
+      "sourcePage": 6
+    },
+    {
+      "id": "s1-037",
+      "front": "Dependemos mucho de ellos.",
+      "back": "We depend heavily on them.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-038",
+      "front": "Nuestros ingresos dependen en gran medida de ti.",
+      "back": "Our income depends largely on you.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-039",
+      "front": "Mi decisión depende totalmente de tu comportamiento.",
+      "back": "My decision depends entirely on your behavior.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-040",
+      "front": "El resultado del partido depende de si llueve o no.",
+      "back": "The game's outcome depends on it raining or not.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-041",
+      "front": "La fecha final depende de que tú estés disponible.",
+      "back": "The final date depends on you being available.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-042",
+      "front": "Mi decisión depende de que me hables de él.",
+      "back": "My decision depends on you telling me about him.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-043",
+      "front": "Tengo dos personas dependientes en casa: mis dos hijos.",
+      "back": "I have two dependents at home: my two sons.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-044",
+      "front": "Es un soltero sin personas dependientes.",
+      "back": "He's a single man with no dependents.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-045",
+      "front": "Declaro dos dependientes en mi declaración de la renta.",
+      "back": "I declare two dependents on my tax return.",
+      "sourcePage": 7
+    },
+    {
+      "id": "s1-046",
+      "front": "Pulsa la tecla de suprimir.",
+      "back": "Hit the delete key.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-047",
+      "front": "Después de seleccionar el texto, pulsa la tecla de suprimir.",
+      "back": "After you select the text, push the delete key.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-048",
+      "front": "Hagas lo que hagas, no pulses la tecla de suprimir.",
+      "back": "Whatever you do, don't hit the delete key.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-049",
+      "front": "Si borras este archivo, no tendrás los originales.",
+      "back": "If you delete this file, you won't have the originals.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-050",
+      "front": "Si borras este párrafo, tu texto no tendrá sentido.",
+      "back": "If you delete this paragraph, your text won't make sense.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-051",
+      "front": "Si borras estos archivos, nunca tendrás la información que te hace falta.",
+      "back": "If you delete these files, you'll never have the information you need.",
+      "sourcePage": 12
+    },
+    {
+      "id": "s1-052",
+      "front": "¡Oh! ¡Salgo fatal en esa foto! ¡Bórrala, por favor!",
+      "back": "Oh! I look awful in that picture! Delete it, please!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-053",
+      "front": "Deberías deshacerte de todas las pruebas y borrar las fotos.",
+      "back": "You'd better get rid of all the evidence and delete the pictures.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-054",
+      "front": "¡Si borras esas fotos, te olvidarás de mí!",
+      "back": "If you delete those pics, you'll forget all about me!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-055",
+      "front": "¡La memoria de este ordenador se ha borrado! ¡No tiene nada!",
+      "back": "The computer's memory is wiped clean! There's nothing on it!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-056",
+      "front": "Voy a borrar cualquier recuerdo que tenga de él.",
+      "back": "I'm going to wipe clean any memory I have of him.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-057",
+      "front": "Si borras el disco duro, borrarás cada detalle de información personal.",
+      "back": "If you wipe the hard drive clean, you'll delete every piece of personal information.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-058",
+      "front": "¡Por favor, no borres mis recuerdos! ¡Quiero guardarlos!",
+      "back": "Please don't erase my memories! I want to keep them!",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-059",
+      "front": "Pedir perdón no borra el pasado, sabes...",
+      "back": "Saying you're sorry doesn't erase the past, you know...",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-060",
+      "front": "Él borra sus mensajes en cuanto los escucha.",
+      "back": "He erases his messages as soon as he hears them.",
+      "sourcePage": 13
+    },
+    {
+      "id": "s1-061",
+      "front": "Intenta desarrollar una habilidad nueva mientras estás en el campamento.",
+      "back": "Try and develop a new skill while you're at camp.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-062",
+      "front": "Intenta desarrollar un hábito nuevo mientras estás de vacaciones.",
+      "back": "Try and develop a new habit while you're on vacation.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-063",
+      "front": "Intenta desarrollar una capacidad nueva mientras estás de baja.",
+      "back": "Try and develop a new ability while you're off work.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-064",
+      "front": "La situación se desarrolló rápidamente.",
+      "back": "The situation developed quickly.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-065",
+      "front": "El problema se desarrolló delante de sus narices.",
+      "back": "The problem developed under his nose.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-066",
+      "front": "La complicación se desarrolló mientras yo estaba al cargo.",
+      "back": "The complication developed on my watch.",
+      "sourcePage": 14
+    },
+    {
+      "id": "s1-067",
+      "front": "Estamos desarrollando una estrategia nueva.",
+      "back": "We're developing a new strategy.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-068",
+      "front": "Si desarrollas una solución al problema, serás su favorito (de él).",
+      "back": "If you develop a solution to the problem, you'll be his favorite.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-069",
+      "front": "Están desarrollando unas increíbles técnicas nuevas en esa industria.",
+      "back": "They're developing amazing new techniques in that industry.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-070",
+      "front": "De verdad quiero viajar a países en vías de desarrollo.",
+      "back": "I really want to travel to developing countries.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-071",
+      "front": "¡Los países en vías de desarrollo están produciendo ahora más que todo el mundo desarrollado en conjunto!",
+      "back": "Developing countries are now producing more than the developed world combined!",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-072",
+      "front": "Los países en vías de desarrollo necesitan tanta ayuda como sea posible.",
+      "back": "Developing countries need as much help as they can get.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-073",
+      "front": "El problema no es que su desarrollo sea tardío, sino que sea lento.",
+      "back": "Their late development isn't a problem. It's their slow development.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-074",
+      "front": "El desarrollo económico en el sureste de Asia está aumentando.",
+      "back": "Economic development in Southeast Asia is rising.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-075",
+      "front": "El desarrollo social de esa área es una gran preocupación.",
+      "back": "Social development of that area is a big concern.",
+      "sourcePage": 15
+    },
+    {
+      "id": "s1-076",
+      "front": "El vuelo CO69 sale de la puerta de embarque 53.",
+      "back": "Flight CO69 departs from gate 53.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-077",
+      "front": "El tren de las 5:30 sale del andén 3.",
+      "back": "The 5:30 train departs from platform 3.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-078",
+      "front": "El autobús a Bristol sale de la dársena 52.",
+      "back": "The Bristol bus departs from bay 52.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-079",
+      "front": "El autobús sale hacia Nashville en cinco minutos, caballero.",
+      "back": "The bus departs for Nashville in five minutes, sir.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-080",
+      "front": "El autocar sale hacia Barcelona en veinte minutos, señora.",
+      "back": "The coach departs for Barcelona in twenty minutes, ma'am.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-081",
+      "front": "Este tren sale hacia Chicago en dos horas y para en St. Louis de camino.",
+      "back": "This train departs for Chicago in two hours and stops in St. Louis along the way.",
+      "sourcePage": 16
+    },
+    {
+      "id": "s1-082",
+      "front": "Todos los autocares de salida salen del ala oeste de la estación de autobuses.",
+      "back": "All departing coaches leave from the west wing of the bus station.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-083",
+      "front": "Todos los trenes de salida van hacia el norte.",
+      "back": "All departing trains are northbound.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-084",
+      "front": "Todos los vuelos de salida salen de la terminal A.",
+      "back": "All departing flights leave from terminal A.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-085",
+      "front": "Tengo un vuelo mañana temprano a las 7.",
+      "back": "I have an early departure at 7 AM tomorrow.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-086",
+      "front": "Tengo que ir a la puerta de embarque si quiero coger el avión.",
+      "back": "I have to go to my departure gate if I want to catch my flight.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-087",
+      "front": "Embarquen en el avión y prepárense para despegar.",
+      "back": "Board the plane and get ready for departure.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-088",
+      "front": "Él sale de casa a las 6:45 de la mañana para coger el autobús de las 7:00.",
+      "back": "He leaves the house at 6:45 AM to catch the 7 o'clock bus.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-089",
+      "front": "Saldremos pronto mañana para coger el vuelo a Madrid.",
+      "back": "We'll leave early tomorrow to catch our flight for Madrid.",
+      "sourcePage": 17
+    },
+    {
+      "id": "s1-090",
+      "front": "Si salimos un poco temprano, podremos coger un vuelo anterior.",
+      "back": "If we leave a little early, we'll be able to catch an earlier flight.",
+      "sourcePage": 17
+    }
+  ]
+}

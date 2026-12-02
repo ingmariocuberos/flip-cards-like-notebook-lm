@@ -1,0 +1,550 @@
+{
+  "bookId": "vaughan-intensive-english-120",
+  "bookTitle": "Libro 120",
+  "language": "en",
+  "sektionId": "nivel-intermedio",
+  "sektionTitle": "Nivel intermedio",
+  "order": 2,
+  "cards": [
+    {
+      "id": "s2-001",
+      "front": "Mi jefe denegó mi solicitud de coger vacaciones a final de mes.",
+      "back": "My boss denied my request to take holidays at the end of the month.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-002",
+      "front": "Nuestra petición de estar entre bastidores fue denegada.",
+      "back": "Our request to go backstage was denied.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-003",
+      "front": "Denegué la solicitud de Jake de coger vacaciones este fin de semana.",
+      "back": "I denied Jake's request to take holidays this weekend.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-004",
+      "front": "Recuerda que tienes derecho a denegarles el servicio.",
+      "back": "Remember that you have the right to deny them service.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-005",
+      "front": "Si no quieres servir a esos clientes, recuerda que puedes denegarles el servicio.",
+      "back": "If you don't want to serve those customers, remember that you can deny them service.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-006",
+      "front": "Recuérdales que tienes derecho a denegarles el servicio cuando quieras.",
+      "back": "Remind them that you have the right to deny them service anytime you want.",
+      "sourcePage": 30
+    },
+    {
+      "id": "s2-007",
+      "front": "El acusado negó todos los cargos.",
+      "back": "The defendant denied all of the charges.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-008",
+      "front": "La defensa negó los cargos contra el preso.",
+      "back": "The defense denied the charges against the prisoner.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-009",
+      "front": "Su abogado (de él) rechazó todos los cargos contra él.",
+      "back": "His lawyer denied all the charges against him.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-010",
+      "front": "Él negó repetidamente haberlo hecho.",
+      "back": "He repeatedly denied having done it.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-011",
+      "front": "Ella negó vehementemente haberlo dicho.",
+      "back": "She vehemently denied having said it.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-012",
+      "front": "Negaron categóricamente haber ido allí.",
+      "back": "They categorically denied having gone there.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-013",
+      "front": "Después del accidente ella pasó un largo rato en estado de negación.",
+      "back": "After the accident she spent a long time in a state of denial.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-014",
+      "front": "¡No te puedo hablar! ¡Estás en estado de negación!",
+      "back": "I can't talk to you! You're in a state of denial!",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-015",
+      "front": "Su negación (de él) de la verdad cansa.",
+      "back": "His denial of the truth is exhausting.",
+      "sourcePage": 31
+    },
+    {
+      "id": "s2-016",
+      "front": "Él abandonó a su mujer en un abrir y cerrar de ojos.",
+      "back": "He deserted his wife in the blink of an eye.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-017",
+      "front": "Él abandonó a su familia en un acto de cobardía.",
+      "back": "He deserted his family in an act of cowardice.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-018",
+      "front": "Él abandonó a sus amigos en un momento de necesidad.",
+      "back": "He deserted his friends in a time of need.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-019",
+      "front": "Un ciudadano que abandona su país es un desertor.",
+      "back": "A citizen who deserts their country is a deserter.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-020",
+      "front": "Los soldados que abandonan su puesto son desertores.",
+      "back": "Soldiers who desert their posts are deserters.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-021",
+      "front": "Un militante que abandona su partido es un chaquetero.",
+      "back": "A militant who deserts their party is a turncoat.",
+      "sourcePage": 32
+    },
+    {
+      "id": "s2-022",
+      "front": "Le juzgaron como desertor después de que le cogieran.",
+      "back": "He was tried as a deserter after he was caught.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-023",
+      "front": "Los desertores fueron atrapados años después en el extranjero.",
+      "back": "The deserters were caught years later abroad.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-024",
+      "front": "Si te ausentas sin permiso, te tacharán de desertor.",
+      "back": "If you go AWOL, you'll be tagged a deserter.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-025",
+      "front": "Odiaría estar atrapado en el desierto, ¿y tú?",
+      "back": "I'd hate to be stranded in the desert, wouldn't you?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-026",
+      "front": "No me apetecería estar atrapado en el desierto, ¿y a ti?",
+      "back": "I wouldn't fancy being stranded in the desert, would you?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-027",
+      "front": "Estaban atrapados en mitad del desierto.",
+      "back": "They were stranded in the middle of the desert.",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-028",
+      "front": "¡Nunca digo no a un postre!",
+      "back": "I never say no to dessert!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-029",
+      "front": "¡Hice este postre especialmente para ti!",
+      "back": "I made this dessert just for you!",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-030",
+      "front": "Me encanta que llamen \"pudding\" al postre en el Reino Unido, ¿y a ti?",
+      "back": "I love how they call dessert \"pudding\" in the UK, don't you?",
+      "sourcePage": 33
+    },
+    {
+      "id": "s2-031",
+      "front": "Nuestra meta es destruir todas las armas biológicas.",
+      "back": "Our aim is to destroy all biological weapons.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-032",
+      "front": "Nuestro propósito es destruir todas las armas atómicas.",
+      "back": "Our goal is to destroy all nuclear weapons.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-033",
+      "front": "Nuestro objetivo es destruir todas las armas químicas.",
+      "back": "Our objective is to destroy all chemical weapons.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-034",
+      "front": "La casa se destruyó en la tormenta. Es una tragedia.",
+      "back": "The house was destroyed in the storm. It's a tragedy.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-035",
+      "front": "Todos los datos se destruyeron en el fuego. Es un golpe terrible.",
+      "back": "All the data was destroyed in the fire. It's a terrible blow.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-036",
+      "front": "El colegio se destruyó en el terremoto. Es una desgracia tremenda.",
+      "back": "The school was destroyed in the earthquake. It's an awful calamity.",
+      "sourcePage": 34
+    },
+    {
+      "id": "s2-037",
+      "front": "Trabajamos juntos en la reconstrucción.",
+      "back": "We're working together on the reconstruction.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-038",
+      "front": "No sabemos cuánto va a tardar la reconstrucción.",
+      "back": "We don't know how long the reconstruction is going to take.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-039",
+      "front": "La reconstrucción es lenta, pero va avanzando.",
+      "back": "Reconstruction is slow, but it's coming along.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-040",
+      "front": "Este edificio va a ser demolido la semana que viene. Más te vale abandonarlo.",
+      "back": "This building is going to be demolished next week. You'd better clear out.",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-041",
+      "front": "La fábrica va a ser demolida en cuanto nos vayamos. ¿La abandonamos?",
+      "back": "The factory is going to be demolished once we leave. Should we clear out?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-042",
+      "front": "La casa va a ser demolida el mes que viene. ¿Qué pasa si no la abandono?",
+      "back": "The house is going to be demolished next month. What happens if I don't clear out?",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-043",
+      "front": "¡Estoy agotado!",
+      "back": "I'm worn out!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-044",
+      "front": "¡Estoy hecho polvo!",
+      "back": "I'm beat!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-045",
+      "front": "¡Estoy machacado!",
+      "back": "I'm knackered!",
+      "sourcePage": 35
+    },
+    {
+      "id": "s2-046",
+      "front": "No le puedes privar (a él) de sus derechos.",
+      "back": "You can't deprive him of his rights.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-047",
+      "front": "No se puede privar a un prisionero de comida y sueño.",
+      "back": "You can't deprive a prisoner of food and sleep.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-048",
+      "front": "No se puede privar a los niños del acceso a la educación.",
+      "back": "You can't deprive children of access to education.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-049",
+      "front": "No te prives de un poco de diversión. Te vendrá bien.",
+      "back": "Don't deprive yourself of some fun. It'll be good for you.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-050",
+      "front": "No te prives de un buen rato. Lo disfrutarás.",
+      "back": "Don't deprive yourself of a good time. You'll enjoy it.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-051",
+      "front": "No te prives de un poco de ocio. Lo necesitas.",
+      "back": "Don't deprive yourself of a little leisure. You need it.",
+      "sourcePage": 40
+    },
+    {
+      "id": "s2-052",
+      "front": "Ella es mamá desde hace poco. ¡Debe de tener falta de sueño!",
+      "back": "She's a new mom. She must be really sleep deprived!",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-053",
+      "front": "Los candidatos con dificultades económicas deben tener acceso a la educación.",
+      "back": "Economically deprived applicants must have access to education.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-054",
+      "front": "Los niños que no han tenido acceso a la cultura deben tener la oportunidad de mezclarse con otros niños.",
+      "back": "Culturally deprived kids should have a chance to mix with other children.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-055",
+      "front": "Su comportamiento depravado (de él) es escandaloso.",
+      "back": "His depraved behaviour is shocking.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-056",
+      "front": "Estos actos depravados son escandalosos.",
+      "back": "These depraved acts are shocking.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-057",
+      "front": "Su naturaleza depravada (de ella) es escandalosa.",
+      "back": "Her depraved nature is shocking.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-058",
+      "front": "Tenemos que luchar contra la privación económica.",
+      "back": "We have to fight against economic deprivation.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-059",
+      "front": "La privación del sueño es muy grave.",
+      "back": "Sleep deprivation is very serious.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-060",
+      "front": "El aislamiento sensorial puede ser una forma de terapia.",
+      "back": "Sensory deprivation can be a form of therapy.",
+      "sourcePage": 41
+    },
+    {
+      "id": "s2-061",
+      "front": "Los sismólogos están detectando cambios leves en las vibraciones de la Tierra.",
+      "back": "Seismologists are detecting slight changes in the vibrations of the Earth.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-062",
+      "front": "Los geólogos están detectando una tendencia paulatina de calentamiento en todo el planeta.",
+      "back": "Geologists are detecting a gradual warming trend all over the planet.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-063",
+      "front": "Los epidemiólogos están detectando cambios pequeños en el virus de la gripe.",
+      "back": "Epidemiologists are detecting minor alterations in the flu virus.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-064",
+      "front": "Hemos retirado cincuenta dólares de tu cuenta.",
+      "back": "We've deducted fifty dollars from your account.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-065",
+      "front": "¡Han restado cinco puntos de mi carné de conducir!",
+      "back": "They've deducted five points from my driver's license!",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-066",
+      "front": "El gobierno ha deducido demasiados impuestos de mi salario.",
+      "back": "The government has deducted too much in tax from my pay.",
+      "sourcePage": 42
+    },
+    {
+      "id": "s2-067",
+      "front": "Averiguamos la verdad después de un largo proceso de deducción.",
+      "back": "We figured out the truth after a long process of deduction.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-068",
+      "front": "Los detectives finalmente averiguaron la verdad.",
+      "back": "The detectives eventually figured out the truth.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-069",
+      "front": "La buena labor de investigación y un poco de deducción nos llevó a averiguar la verdad.",
+      "back": "Good detective work and a little deduction led us to figure out the truth.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-070",
+      "front": "No saques conclusiones sobre la gente basadas en su apariencia.",
+      "back": "Don't make deductions about people based on their appearance.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-071",
+      "front": "Basado en su edad e historial socioeconómico, sacamos la conclusión de que era el principal sospechoso.",
+      "back": "Based on his age and socio-economic background, we deduced he was the prime suspect.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-072",
+      "front": "Después de oír su coartada (de él), saqué la conclusión de que era inocente.",
+      "back": "After I heard his alibi, I deduced he was innocent.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-073",
+      "front": "La detección precoz es nuestra arma más importante contra el cáncer de mama.",
+      "back": "Early detection is our strongest weapon against breast cancer.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-074",
+      "front": "Si tomamos en cuenta la detección precoz, tus probabilidades de supervivencia son muy buenas.",
+      "back": "If we factor in early detection, your chances of survival are very good.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-075",
+      "front": "Las revisiones frecuentes son la clave para la detección precoz.",
+      "back": "Frequent check-ups are the key to early detection.",
+      "sourcePage": 43
+    },
+    {
+      "id": "s2-076",
+      "front": "Intenta disminuir tus gastos y aumentar tus ingresos.",
+      "back": "Try to decrease your expenses and increase your income.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-077",
+      "front": "Deberíamos intentar aumentar los ingresos, pero aun así disminuir los impuestos.",
+      "back": "We should try to increase revenue but still decrease taxes.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-078",
+      "front": "Si intentas disminuir el desempleo mientras que disminuye la inflación, te volverás loco.",
+      "back": "If you try to decrease unemployment while decreasing inflation, you'll go crazy.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-079",
+      "front": "Cuando un país aumenta sus ahorros, lo que realmente hace es disminuir su riqueza.",
+      "back": "When a country increases its savings, it actually decreases its wealth.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-080",
+      "front": "Si aumentamos los gastos, realmente disminuirá nuestra deuda, aunque suene contraproducente.",
+      "back": "If we increase spending, it will actually decrease our debt even though it sounds counter-productive.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-081",
+      "front": "Si aumentas la velocidad cuando no te has puesto el cinturón, eso realmente disminuye tus posibilidades de llegar a casa sano y salvo.",
+      "back": "If you increase your speed when you're not wearing a seatbelt, it actually decreases your chances of arriving home safely.",
+      "sourcePage": 44
+    },
+    {
+      "id": "s2-082",
+      "front": "Esta noticia disminuye considerablemente nuestras posibilidades de sacar ventaja.",
+      "back": "This news significantly decreases our chances of getting ahead.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-083",
+      "front": "Esta noticia aumenta ligeramente nuestras perspectivas de marcar una diferencia aquí.",
+      "back": "This news slightly increases our prospects of making a difference here.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-084",
+      "front": "Esta noticia disminuye drásticamente la posibilidad de detección precoz.",
+      "back": "This news dramatically decreases the likelihood of early detection.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-085",
+      "front": "Si damos impulso a nuestras ventas, no tendremos que disminuir el personal.",
+      "back": "If we boost our sales, we won't have to lessen our head count.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-086",
+      "front": "Tenemos que dar impulso a nuestra moral y disminuir el impacto de los opositores.",
+      "back": "We need to boost our morale and lessen the impact of naysayers.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-087",
+      "front": "Si no das un impulso a tu sistema inmunológico, ¡no vas a reducir la posibilidad de contraer alguna enfermedad horrible!",
+      "back": "If you don't boost your immune system, you're never going to lessen the likelihood of getting some horrible disease!",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-088",
+      "front": "Ha habido un aumento significativo del gasto este año.",
+      "back": "There's been a significant increase in spending this year.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-089",
+      "front": "Ha habido una leve disminución de la moral este año.",
+      "back": "There's been a slight decrease in morale this year.",
+      "sourcePage": 45
+    },
+    {
+      "id": "s2-090",
+      "front": "Ha habido una disminución drástica de la inflación este año.",
+      "back": "There's been a dramatic decrease in inflation this year.",
+      "sourcePage": 45
+    }
+  ]
+}
