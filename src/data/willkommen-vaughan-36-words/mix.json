@@ -83,7 +83,7 @@
     {
       "id": "s4-016",
       "front": "aufbewahren",
-      "back": "tienda"
+      "back": "guardar"
     },
     {
       "id": "s4-017",
@@ -113,17 +113,17 @@
     {
       "id": "s4-022",
       "front": "aufstehen",
-      "back": "levántate"
+      "back": "levantarse"
     },
     {
       "id": "s4-023",
       "front": "aufwachen",
-      "back": "despierta"
+      "back": "despertarse"
     },
     {
       "id": "s4-024",
       "front": "aufwecken",
-      "back": "despierta (aufwecken)"
+      "back": "despertar (a alguien)"
     },
     {
       "id": "s4-025",
@@ -338,7 +338,7 @@
     {
       "id": "s4-067",
       "front": "eröffnen",
-      "back": "abierto"
+      "back": "inaugurar / abrir"
     },
     {
       "id": "s4-068",
@@ -542,7 +542,7 @@
     },
     {
       "id": "s4-108",
-      "front": "der Guter",
+      "front": "das Gute",
       "back": "el bueno (Guter)"
     },
     {
@@ -588,7 +588,7 @@
     {
       "id": "s4-117",
       "front": "helfen",
-      "back": "ayuda"
+      "back": "ayudar"
     },
     {
       "id": "s4-118",
@@ -688,7 +688,7 @@
     {
       "id": "s4-137",
       "front": "klingeln",
-      "back": "anillo"
+      "back": "sonar / llamar al timbre"
     },
     {
       "id": "s4-138",
@@ -743,7 +743,7 @@
     {
       "id": "s4-148",
       "front": "kosten",
-      "back": "costo"
+      "back": "costar"
     },
     {
       "id": "s4-149",
@@ -803,7 +803,7 @@
     {
       "id": "s4-160",
       "front": "lehnen",
-      "back": "magra"
+      "back": "apoyarse"
     },
     {
       "id": "s4-161",
@@ -948,17 +948,17 @@
     {
       "id": "s4-189",
       "front": "nachgucken",
-      "back": "echa un vistazo"
+      "back": "mirar / comprobar"
     },
     {
       "id": "s4-190",
       "front": "nachkommen",
-      "back": "sal"
+      "back": "venirse luego"
     },
     {
       "id": "s4-191",
       "front": "nachschauen",
-      "back": "mira"
+      "back": "consultar / mirar"
     },
     {
       "id": "s4-192",
@@ -968,7 +968,7 @@
     {
       "id": "s4-193",
       "front": "nachsehen",
-      "back": "mira (nachsehen)"
+      "back": "comprobar / ir a ver"
     },
     {
       "id": "s4-194",
@@ -1428,7 +1428,7 @@
     {
       "id": "s4-285",
       "front": "verpassen",
-      "back": "señorita"
+      "back": "perder (un transporte, una cita)"
     },
     {
       "id": "s4-286",
@@ -1448,7 +1448,7 @@
     {
       "id": "s4-289",
       "front": "vierteln",
-      "back": "cuarto"
+      "back": "dividir en cuartos"
     },
     {
       "id": "s4-290",
@@ -1523,7 +1523,7 @@
     {
       "id": "s4-304",
       "front": "wachen",
-      "back": "guardia"
+      "back": "vigilar"
     },
     {
       "id": "s4-305",
@@ -1558,7 +1558,7 @@
     {
       "id": "s4-311",
       "front": "wecken",
-      "back": "despierta (wecken)"
+      "back": "despertar (a alguien)"
     },
     {
       "id": "s4-312",

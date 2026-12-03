@@ -1,0 +1,54 @@
+- main [ref=f5e4]:
+  - generic [ref=f5e5]:
+    - link "← Vaughan Intensive English — Libro 3" [ref=f5e6] [cursor=pointer]:
+      - /url: /buch/vaughan-intensive-english-03
+    - heading "Nivel intermedio" [level=1] [ref=f5e7]
+    - generic [ref=f5e8]:
+      - generic [ref=f5e9]: 110 tarjetas
+      - generic [ref=f5e10]: ·
+      - generic [ref=f5e11]: 0 entendidas
+      - generic [ref=f5e12]: ·
+      - generic [ref=f5e13]: 0 no entendidas
+      - generic [ref=f5e14]: ·
+      - generic [ref=f5e15]: 110 pendientes
+  - generic [ref=f5e16]:
+    - tablist "Filtro" [ref=f5e17]:
+      - tab "Todas" [selected] [ref=f5e18] [cursor=pointer]
+      - tab "Solo no entendidas" [ref=f5e19] [cursor=pointer]
+    - generic [ref=f5e20]:
+      - button "Mezclar" [ref=f5e21] [cursor=pointer]
+      - button "Reiniciar" [ref=f5e22] [cursor=pointer]
+  - generic [ref=f5e23]: 1 / 110
+  - paragraph [ref=f5e24]: Página 32 del PDF
+  - button "Tarjeta — click para voltear" [ref=f5e25] [cursor=pointer]:
+    - generic [ref=f5e26]:
+      - generic [ref=f5e27]:
+        - generic [ref=f5e28]: Tengo algo interesante que decirte.
+        - generic [ref=f5e29]: Click para ver respuesta
+      - generic [ref=f5e30]:
+        - generic [ref=f5e31]: I've got something interesting to tell you.
+        - generic [ref=f5e32]: Click para volver
+  - generic [ref=f5e33]:
+    - button "No entendí 1" [ref=f5e34] [cursor=pointer]:
+      - text: No entendí
+      - generic [ref=f5e35]: "1"
+    - button "Anterior" [ref=f5e36] [cursor=pointer]:
+      - text: ←
+      - generic [ref=f5e37]: ←
+    - button "Siguiente" [ref=f5e38] [cursor=pointer]:
+      - generic [ref=f5e39]: →
+      - text: →
+    - button "Entendí 2" [ref=f5e40] [cursor=pointer]:
+      - text: Entendí
+      - generic [ref=f5e41]: "2"
+  - generic [ref=f5e42]:
+    - generic [ref=f5e43]: Espacio
+    - text: voltea ·
+    - generic [ref=f5e44]: ←
+    - text: /
+    - generic [ref=f5e45]: →
+    - text: navega ·
+    - generic [ref=f5e46]: "1"
+    - text: no entendí ·
+    - generic [ref=f5e47]: "2"
+    - text: entendí

@@ -22,7 +22,7 @@
     },
     {
       "id": "s2-004",
-      "front": "tienda",
+      "front": "guardar",
       "back": "aufbewahren"
     },
     {
@@ -37,17 +37,17 @@
     },
     {
       "id": "s2-007",
-      "front": "levántate",
+      "front": "levantarse",
       "back": "aufstehen"
     },
     {
       "id": "s2-008",
-      "front": "despierta",
+      "front": "despertarse",
       "back": "aufwachen"
     },
     {
       "id": "s2-009",
-      "front": "despierta (aufwecken)",
+      "front": "despertar (a alguien)",
       "back": "aufwecken"
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "id": "s2-013",
-      "front": "abierto",
+      "front": "inaugurar / abrir",
       "back": "eröffnen"
     },
     {
@@ -107,12 +107,12 @@
     },
     {
       "id": "s2-021",
-      "front": "ayuda",
+      "front": "ayudar",
       "back": "helfen"
     },
     {
       "id": "s2-022",
-      "front": "anillo",
+      "front": "sonar / llamar al timbre",
       "back": "klingeln"
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "id": "s2-025",
-      "front": "costo",
+      "front": "costar",
       "back": "kosten"
     },
     {
@@ -137,7 +137,7 @@
     },
     {
       "id": "s2-027",
-      "front": "magra",
+      "front": "apoyarse",
       "back": "lehnen"
     },
     {
@@ -167,17 +167,17 @@
     },
     {
       "id": "s2-033",
-      "front": "echa un vistazo",
+      "front": "mirar / comprobar",
       "back": "nachgucken"
     },
     {
       "id": "s2-034",
-      "front": "sal",
+      "front": "venirse luego",
       "back": "nachkommen"
     },
     {
       "id": "s2-035",
-      "front": "mira",
+      "front": "consultar / mirar",
       "back": "nachschauen"
     },
     {
@@ -187,7 +187,7 @@
     },
     {
       "id": "s2-037",
-      "front": "mira (nachsehen)",
+      "front": "comprobar / ir a ver",
       "back": "nachsehen"
     },
     {
@@ -232,12 +232,12 @@
     },
     {
       "id": "s2-046",
-      "front": "señorita",
+      "front": "perder (un transporte, una cita)",
       "back": "verpassen"
     },
     {
       "id": "s2-047",
-      "front": "cuarto",
+      "front": "dividir en cuartos",
       "back": "vierteln"
     },
     {
@@ -267,7 +267,7 @@
     },
     {
       "id": "s2-053",
-      "front": "guardia",
+      "front": "vigilar",
       "back": "wachen"
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "id": "s2-055",
-      "front": "despierta (wecken)",
+      "front": "despertar (a alguien)",
       "back": "wecken"
     },
     {

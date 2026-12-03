@@ -1,0 +1,43 @@
+- main [ref=f2e4]:
+  - generic [ref=f2e5]:
+    - link "← Libros de inglés" [ref=f2e6] [cursor=pointer]:
+      - /url: /?idioma=ingles
+    - heading "Vaughan Intensive English — Libro 6" [level=1] [ref=f2e7]
+    - paragraph [ref=f2e8]: 3 niveles
+  - list [ref=f2e9]:
+    - listitem [ref=f2e10]:
+      - link "Nivel básico 90 tarjetas · 0 ✓ · 0 ✗ · 90 pend." [ref=f2e11] [cursor=pointer]:
+        - /url: /buch/vaughan-intensive-english-06/nivel/nivel-basico
+        - generic [ref=f2e12]: Nivel básico
+        - generic [ref=f2e13]:
+          - generic [ref=f2e14]: 90 tarjetas
+          - generic [ref=f2e15]: ·
+          - generic [ref=f2e16]: 0 ✓
+          - generic [ref=f2e17]: ·
+          - generic [ref=f2e18]: 0 ✗
+          - generic [ref=f2e19]: ·
+          - generic [ref=f2e20]: 90 pend.
+    - listitem [ref=f2e22]:
+      - link "Nivel intermedio 90 tarjetas · 0 ✓ · 0 ✗ · 90 pend." [ref=f2e23] [cursor=pointer]:
+        - /url: /buch/vaughan-intensive-english-06/nivel/nivel-intermedio
+        - generic [ref=f2e24]: Nivel intermedio
+        - generic [ref=f2e25]:
+          - generic [ref=f2e26]: 90 tarjetas
+          - generic [ref=f2e27]: ·
+          - generic [ref=f2e28]: 0 ✓
+          - generic [ref=f2e29]: ·
+          - generic [ref=f2e30]: 0 ✗
+          - generic [ref=f2e31]: ·
+          - generic [ref=f2e32]: 90 pend.
+    - listitem [ref=f2e34]:
+      - link "Nivel avanzado 90 tarjetas · 0 ✓ · 0 ✗ · 90 pend." [ref=f2e35] [cursor=pointer]:
+        - /url: /buch/vaughan-intensive-english-06/nivel/nivel-avanzado
+        - generic [ref=f2e36]: Nivel avanzado
+        - generic [ref=f2e37]:
+          - generic [ref=f2e38]: 90 tarjetas
+          - generic [ref=f2e39]: ·
+          - generic [ref=f2e40]: 0 ✓
+          - generic [ref=f2e41]: ·
+          - generic [ref=f2e42]: 0 ✗
+          - generic [ref=f2e43]: ·
+          - generic [ref=f2e44]: 90 pend.
