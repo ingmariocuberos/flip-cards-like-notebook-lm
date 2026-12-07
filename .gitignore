@@ -59,3 +59,16 @@ drive-download-*.zip
 # --- Notas internas (workflow privado, no compartir) ---
 sources/WORKFLOW.md
 tools/.cache/
+
+# --- Añadido tras un `git add -A` accidental (dic 2026) ---
+# Material de estudio personal y libros con copyright: NO van a un repo público.
+materiales/
+*.epub
+epub.css
+# Copia duplicada de src/data (redundante)
+didactic-cards/
+# Scratch de automatización del navegador
+.playwright-mcp/
+# Cualquier OCR/artefacto de sources, no solo el de sources/english
+sources/**/*.ocr*.txt
+sources/**/*__sample/
