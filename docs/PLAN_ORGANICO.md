@@ -97,15 +97,39 @@ propio vocabulario.
 - Al acabar *Gleis fünf*, **reléelo entero de un tirón** una noche. Entenderás casi todo, y esa
   sensación —«esto lo leo»— es lo que va a sostener los próximos seis meses.
 
-### Pendiente técnico: el audio nunca se produjo
+### El audio ya existe (15/12/2026)
 
-Las **15 pistas de shadowing** y los **6 episodios de listening** no son audio: son *guiones*
-con indicaciones de montaje (`[GANCHO, SUSURRO]`, `[PAUSA 3 s]`, «85 palabras por minuto»).
-Por eso llevan meses muertos — no es pereza, es que falta un paso de producción.
+Generado con `tools/audio/make-audio.py`, que interpreta las indicaciones del propio guion
+(`/` pausa corta, `//` larga, `[PAUSA 3 s]`, `[LENTO]`, `[SUSURRO]`) y sintetiza con la voz
+alemana **Anna** de macOS. Todo local, sin servicios externos.
 
-**Ya tienes `TutorAudioPilot` con TTS en la app.** Generar ese audio desbloquea de golpe los
-huecos de ducha, cocina y paseo. Es la construcción con mejor relación coste/beneficio de
-todo este documento.
+```
+materiales/audio/shadowing/   15 pistas  (versión lenta + versión natural en el mismo fichero)
+materiales/audio/listening/    6 episodios de terror
+```
+
+Para regenerarlo, o probar otra voz (`say -v '?'` lista las disponibles):
+
+```bash
+python3 tools/audio/make-audio.py --voice Anna
+python3 tools/audio/make-audio.py --dry-run   # ver qué haría sin escribir nada
+```
+
+El audio no se versiona (está bajo `materiales/`, que está en `.gitignore`): se regenera
+en un minuto desde los guiones, que sí son la fuente.
+
+**Pásalo al móvil y haz la playlist offline hoy.** Es la fricción que hay que eliminar antes
+de que los huecos de ducha, cocina y paseo sirvan para algo.
+
+### Por qué llevaban meses muertos
+
+No eran audio: eran *guiones* con indicaciones de montaje (`[GANCHO, SUSURRO]`, `[PAUSA 3 s]`,
+«85 palabras por minuto»). No se podían escuchar. Por eso llevaban meses sin tocarse — no era
+pereza, es que faltaba un paso de producción que nunca ocurrió.
+
+Nota sobre la duración: los guiones indican 3–5 minutos por episodio, pero eso contaba con
+efectos de sonido y varias voces. La síntesis sale más corta (~1,5 min por episodio). Es el
+mismo contenido, sin el montaje.
 
 Los **12 roleplays** sí están listos tal cual, y traen variaciones deliberadas
 (*Berlin/Bonn*, *cinco/diez minutos*) con la nota: «el objetivo es producir frases, no
