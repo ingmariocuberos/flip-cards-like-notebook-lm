@@ -1119,3 +1119,120 @@ kbd {
   font-size: clamp(1.2rem, 3vw, 1.6rem);
   line-height: 1.5;
 }
+
+/* --- Modo producción (opcional): escribir la respuesta antes de voltear --- */
+button.toggle-on {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.production {
+  width: 100%;
+  max-width: 640px;
+  margin: 1rem auto 0;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.production-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.production-input {
+  width: 100%;
+  padding: 0.6rem 0.7rem;
+  font: inherit;
+  font-size: 1.05rem;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  resize: vertical;
+}
+
+.production-input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.production-input:disabled {
+  opacity: 0.6;
+}
+
+.production-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 0.6rem;
+}
+
+.production-result {
+  margin-top: 0.75rem;
+}
+
+.production-score {
+  margin: 0 0 0.5rem;
+  font-weight: 600;
+}
+
+.production-score.ok {
+  color: var(--ok);
+}
+
+.production-score.warn {
+  color: #d97706;
+}
+
+.production-score.bad {
+  color: var(--warn);
+}
+
+.production-diff {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.production-diff .hit,
+.production-diff .miss {
+  padding: 0.1rem 0.4rem;
+  border-radius: 6px;
+}
+
+.production-diff .hit {
+  color: var(--ok);
+  background: color-mix(in srgb, var(--ok) 14%, transparent);
+}
+
+.production-diff .miss {
+  color: var(--warn);
+  background: color-mix(in srgb, var(--warn) 14%, transparent);
+  text-decoration: underline wavy currentColor;
+  text-underline-offset: 3px;
+}
+
+.production-extra {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.production-retry {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .production {
+    padding: 0.75rem;
+  }
+}

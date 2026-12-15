@@ -2,12 +2,15 @@ import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { getSektion } from '../utils/loadCards.js';
 import { useDeck } from '../hooks/useDeck.js';
+import { useLocalStorage } from '../hooks/useLocalStorage.js';
 import Card from './Card.jsx';
+import ProductionInput from './ProductionInput.jsx';
 
 export default function CardDeck() {
   const { bookId, sektionId } = useParams();
   const found = getSektion(bookId, sektionId);
   const [flipped, setFlipped] = useState(false);
+  const [productionMode, setProductionMode] = useLocalStorage('flashcards:production:v1', false);
 
   const deck = useDeck({
     bookId,
@@ -103,6 +106,14 @@ export default function CardDeck() {
         </div>
 
         <div className="deck-actions">
+          <button
+            className={productionMode ? 'toggle-on' : ''}
+            aria-pressed={productionMode}
+            onClick={() => setProductionMode((on) => !on)}
+            title="Escribe la respuesta antes de voltear. Voltear sigue estando disponible."
+          >
+            Modo producción: {productionMode ? 'sí' : 'no'}
+          </button>
           <button onClick={deck.shuffle}>Mezclar</button>
           <button className="danger" onClick={handleReset}>Reiniciar</button>
         </div>
@@ -133,6 +144,15 @@ export default function CardDeck() {
             flipped={flipped}
             onClick={() => setFlipped((f) => !f)}
           />
+
+          {productionMode && (
+            <ProductionInput
+              cardId={deck.currentCard.id}
+              expected={deck.currentCard.back}
+              language={book.language}
+              onChecked={() => setFlipped(true)}
+            />
+          )}
 
           <div className="deck-buttons">
             <button className="warn-btn" onClick={deck.markNotUnderstood}>
