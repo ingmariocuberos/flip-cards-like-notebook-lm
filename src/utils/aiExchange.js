@@ -1,53 +1,46 @@
 export const BATCH_SIZE = 15;
 
-const PREAMBLE = [
-  'Eres mi examinador de alemán. Abajo tienes una lista de tarjetas en el formato:',
-  '[id] lado en español | lado en alemán',
-  '',
-  'Reglas:',
-  '- Pregúntame de una en una, dándome SOLO el lado español.',
-  '- Espera a que termine mi respuesta. Si dudo, me corrijo o digo "espera", no la evalúes todavía.',
-  '- Si me equivoco, dime brevemente qué parte fallé (léxico, caso, orden de palabras), SIN darme la respuesta correcta, y déjame intentarlo otra vez.',
-  '- Puedo intentarlo todas las veces que quiera. No pases a la siguiente tarjeta hasta que acierte o me rinda.',
-  '- Si acierto después de haber fallado, dime la frase alemana correcta y hazme repetirla completa antes de seguir: 2 veces si fallé un intento, 3 veces si fallé dos o más. Lleva la cuenta en voz alta ("una más"). Si una repetición sale mal, corrígeme y no la cuentes.',
-  '- Si acierto a la primera, pasa directo a la siguiente, sin repeticiones. Corregirme yo solo a mitad de frase no cuenta como fallo.',
-  '- Solo si digo que me rindo ("ya no", "definitivamente no", "no la sé"), dime el lado alemán, hazme repetirlo 3 veces y pasa a la siguiente.',
-  '- Si digo "siguiente" durante las repeticiones, sáltate las que falten.',
-  '- Si te pido que repitas la frase, repite solo el lado español.',
-  '- Cuenta como acertada (✓) si llego a la respuesta correcta, aunque necesite varios intentos. Cuenta como fallada (✗) solo si me rindo. Las repeticiones no cambian el resultado.',
-  '- No me muestres la lista entera ni me la resumas.',
-  '',
-  'Cuando terminemos todas, devuélveme SOLO este bloque, sin comentarios alrededor,',
-  'para que yo lo copie y lo pegue en mi aplicación:',
-  '',
+const REGLAS = [
+  'REGLAS. Eres mi examinador de alemán. Te pasaré tarjetas así: [id] español | alemán',
+  '- Pregunta de una en una, solo el lado español. Si pido repetir, repite solo eso.',
+  '- Espera a que termine. Si dudo o me corrijo solo, no es fallo.',
+  '- Si fallo, di brevemente qué parte, SIN dar la respuesta, y déjame reintentar sin límite.',
+  '- Si acierto tras fallar, di la frase correcta y hazme repetirla: 2 veces si fallé una vez, 3 si fallé más. Las repeticiones malas no cuentan.',
+  '- Si acierto a la primera, sigue con la próxima.',
+  '- Si me rindo ("no la sé"), di la respuesta, hazme repetirla 3 veces y sigue.',
+  '- "Siguiente" salta las repeticiones que falten.',
+  '- ✓ si acierto, aunque sea tras varios intentos. ✗ solo si me rindo.',
+  '- No muestres ni resumas la lista.',
+  '- Al terminar, devuelve SOLO esto, con una línea por tarjeta:',
   '### RESULTADO',
-  '<id> ✓   (si la acerté)',
-  '<id> ✗   (si me rendí)',
-  '### FIN'
+  '<id> ✓ o <id> ✗',
+  '### FIN',
+  'Si este mensaje no trae tarjetas, responde solo "Listo, pásame las tarjetas".'
 ];
 
-function languagePreamble(language) {
-  if (language !== 'en') return PREAMBLE;
-  return PREAMBLE.map((line) =>
-    line
+function alIdioma(lineas, language) {
+  if (language !== 'en') return lineas;
+  return lineas.map((linea) =>
+    linea
       .replace('examinador de alemán', 'examinador de inglés')
-      .replace('lado en alemán', 'lado en inglés')
-      .replace('el lado alemán', 'el lado inglés')
-      .replace('la frase alemana correcta', 'la frase inglesa correcta')
-      // el inglés no tiene casos: se sustituye por una categoría que sí aplica
-      .replace('(léxico, caso, orden de palabras)', '(léxico, tiempo verbal, orden de palabras)')
+      .replace('español | alemán', 'español | inglés')
   );
 }
 
-// Construye el texto que el usuario pega en la IA.
-export function buildDeckPrompt({ cards, bookTitle, sektionTitle, language, batchLabel }) {
-  const header = batchLabel
-    ? `${bookTitle} · ${sektionTitle}\n${batchLabel} · ${cards.length} tarjetas`
-    : `${bookTitle} · ${sektionTitle}\n${cards.length} tarjetas`;
+// Texto 1: solo las reglas, sin tarjetas. Se pega una vez al empezar la conversación.
+export function buildRulesPrompt(language) {
+  return `${alIdioma(REGLAS, language).join('\n')}\n`;
+}
 
-  const body = cards.map((card) => `[${card.id}] ${card.front} | ${card.back}`).join('\n');
-
-  return `${languagePreamble(language).join('\n')}\n\n${header}\n\n${body}\n`;
+// Texto 2: solo la tanda actual, sin las reglas.
+export function buildCardsPrompt({ cards, sektionTitle, language, batchLabel }) {
+  const cabecera = [
+    'TARJETAS. Usa las reglas que ya te di y empieza por la primera.',
+    sektionTitle,
+    batchLabel ? `${batchLabel} · ${cards.length} tarjetas` : `${cards.length} tarjetas`
+  ];
+  const cuerpo = cards.map((card) => `[${card.id}] ${card.front} | ${card.back}`).join('\n');
+  return `${alIdioma(cabecera, language).join('\n')}\n\n${cuerpo}\n`;
 }
 
 const ACIERTO = new Set(['✓', 'v', 'ok', 'si', 'sí', 'bien', 'correcto', '+', '1', 'y', 'yes']);

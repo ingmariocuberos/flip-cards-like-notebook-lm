@@ -1333,3 +1333,14 @@ button.toggle-on {
 .exchange-close {
   font-size: 0.85rem;
 }
+
+.exchange-copy {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.exchange-copy button {
+  width: 100%;
+}

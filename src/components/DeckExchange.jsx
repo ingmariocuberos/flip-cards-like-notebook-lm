@@ -1,6 +1,12 @@
 import { useMemo, useState } from 'react';
 import { useLocalStorage } from '../hooks/useLocalStorage.js';
-import { BATCH_SIZE, buildBatches, buildDeckPrompt, parseResults } from '../utils/aiExchange.js';
+import {
+  BATCH_SIZE,
+  buildBatches,
+  buildCardsPrompt,
+  buildRulesPrompt,
+  parseResults
+} from '../utils/aiExchange.js';
 
 const MODOS = [
   { id: 'batch', etiqueta: `Tanda de ${BATCH_SIZE}` },
@@ -14,7 +20,6 @@ export default function DeckExchange({
   cards,
   status,
   currentCardId,
-  bookTitle,
   sektionTitle,
   language,
   onApply
@@ -24,6 +29,7 @@ export default function DeckExchange({
   const [tandaManual, setTandaManual] = useState(null);
   const [pegado, setPegado] = useState('');
   const [aviso, setAviso] = useState('');
+  const [copiado, setCopiado] = useState('');
   const [resumen, setResumen] = useState(null);
 
   // Las tandas sólo recorren lo que aún no has dominado: pendientes y falladas.
@@ -69,21 +75,25 @@ export default function DeckExchange({
     [cards, status, seleccion.length]
   );
 
-  async function copiar() {
-    if (seleccion.length === 0) {
+  async function copiar(tipo) {
+    if (tipo === 'cards' && seleccion.length === 0) {
       setAviso('No hay tarjetas en esta selección.');
       return;
     }
-    const texto = buildDeckPrompt({
-      cards: seleccion,
-      bookTitle,
-      sektionTitle,
-      language,
-      batchLabel: modo === 'batch' ? `Tanda ${tandaSegura + 1} de ${tandas.length}` : null
-    });
+    const texto =
+      tipo === 'rules'
+        ? buildRulesPrompt(language)
+        : buildCardsPrompt({
+            cards: seleccion,
+            sektionTitle,
+            language,
+            batchLabel: modo === 'batch' ? `Tanda ${tandaSegura + 1} de ${tandas.length}` : null
+          });
     try {
       await navigator.clipboard.writeText(texto);
-      setAviso(`Copiadas ${seleccion.length} tarjetas (${texto.length.toLocaleString('es')} caracteres). Pégalas en la IA.`);
+      setAviso('');
+      setCopiado(tipo);
+      window.setTimeout(() => setCopiado(''), 2000);
     } catch {
       setAviso('No se pudo copiar. Revisa los permisos del navegador.');
     }
@@ -167,9 +177,14 @@ export default function DeckExchange({
         </div>
       )}
 
-      <button type="button" className="exchange-primary" onClick={copiar}>
-        Copiar {seleccion.length} tarjetas
-      </button>
+      <div className="exchange-copy">
+        <button type="button" onClick={() => copiar('rules')}>
+          {copiado === 'rules' ? 'Copiado' : 'Copiar reglas'}
+        </button>
+        <button type="button" onClick={() => copiar('cards')}>
+          {copiado === 'cards' ? 'Copiado' : `Copiar tarjetas (${seleccion.length})`}
+        </button>
+      </div>
 
       <h3>2 · Pega lo que te devuelva la IA</h3>
       <textarea
