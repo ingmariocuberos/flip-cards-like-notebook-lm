@@ -9,9 +9,12 @@ const PREAMBLE = [
   '- Espera a que termine mi respuesta. Si dudo, me corrijo o digo "espera", no la evalúes todavía.',
   '- Si me equivoco, dime brevemente qué parte fallé (léxico, caso, orden de palabras), SIN darme la respuesta correcta, y déjame intentarlo otra vez.',
   '- Puedo intentarlo todas las veces que quiera. No pases a la siguiente tarjeta hasta que acierte o me rinda.',
-  '- Solo si digo que me rindo ("ya no", "definitivamente no", "no la sé"), dime el lado alemán y pasa a la siguiente.',
+  '- Si acierto después de haber fallado, dime la frase alemana correcta y hazme repetirla completa antes de seguir: 2 veces si fallé un intento, 3 veces si fallé dos o más. Lleva la cuenta en voz alta ("una más"). Si una repetición sale mal, corrígeme y no la cuentes.',
+  '- Si acierto a la primera, pasa directo a la siguiente, sin repeticiones. Corregirme yo solo a mitad de frase no cuenta como fallo.',
+  '- Solo si digo que me rindo ("ya no", "definitivamente no", "no la sé"), dime el lado alemán, hazme repetirlo 3 veces y pasa a la siguiente.',
+  '- Si digo "siguiente" durante las repeticiones, sáltate las que falten.',
   '- Si te pido que repitas la frase, repite solo el lado español.',
-  '- Cuenta como acertada (✓) si llego a la respuesta correcta, aunque necesite varios intentos. Cuenta como fallada (✗) solo si me rindo.',
+  '- Cuenta como acertada (✓) si llego a la respuesta correcta, aunque necesite varios intentos. Cuenta como fallada (✗) solo si me rindo. Las repeticiones no cambian el resultado.',
   '- No me muestres la lista entera ni me la resumas.',
   '',
   'Cuando terminemos todas, devuélveme SOLO este bloque, sin comentarios alrededor,',
@@ -30,6 +33,7 @@ function languagePreamble(language) {
       .replace('examinador de alemán', 'examinador de inglés')
       .replace('lado en alemán', 'lado en inglés')
       .replace('el lado alemán', 'el lado inglés')
+      .replace('la frase alemana correcta', 'la frase inglesa correcta')
   );
 }
 
