@@ -86,12 +86,22 @@ export function useDeck({ bookId, sektionId, cards }) {
     });
   }, [currentCard, setStatus, setSavedOrder]);
 
+  // Aplica un lote de resultados y además adelanta el mazo hasta la primera
+  // tarjeta que siga sin dominar, para no quedarse donde ya se ha practicado.
   const applyResults = useCallback(
     (resultados) => {
       if (!resultados || Object.keys(resultados).length === 0) return;
-      setStatus((s) => ({ ...s, ...resultados }));
+      const fusionado = { ...status, ...resultados };
+      setStatus(fusionado);
+
+      const visibles =
+        filter === 'not_understood'
+          ? order.filter((id) => fusionado[id] === 'not_understood')
+          : order;
+      const siguiente = visibles.findIndex((id) => fusionado[id] !== 'understood');
+      setIndex(siguiente >= 0 ? siguiente : visibles.length);
     },
-    [setStatus]
+    [status, order, filter, setStatus, setIndex]
   );
 
   const shuffleDeck = useCallback(() => {

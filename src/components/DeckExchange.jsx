@@ -190,6 +190,7 @@ export default function DeckExchange({
         <p className="exchange-note" role="status">
           Marcadas <strong className="ok">{resumen.entendidas} entendidas</strong> y{' '}
           <strong className="warn">{resumen.noEntendidas} no entendidas</strong>.
+          {' '}El mazo avanza a la primera tarjeta que sigue sin dominar.
           {resumen.desconocidos.length > 0 && ` Ignoré ${resumen.desconocidos.length} id que no son de esta Sektion.`}
         </p>
       )}
