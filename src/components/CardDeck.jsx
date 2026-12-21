@@ -124,6 +124,7 @@ export default function CardDeck() {
         storageKey={`flashcards:${bookId}:${sektionId}`}
         cards={deck.orderedCards}
         status={deck.status}
+        currentCardId={deck.currentCard?.id}
         bookTitle={book.bookTitle}
         sektionTitle={sektion.sektionTitle}
         language={book.language}

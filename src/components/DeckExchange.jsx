@@ -13,6 +13,7 @@ export default function DeckExchange({
   storageKey,
   cards,
   status,
+  currentCardId,
   bookTitle,
   sektionTitle,
   language,
@@ -20,13 +21,36 @@ export default function DeckExchange({
 }) {
   const [abierto, setAbierto] = useState(false);
   const [modo, setModo] = useLocalStorage(`${storageKey}:ai:modo`, 'batch');
-  const [tanda, setTanda] = useLocalStorage(`${storageKey}:ai:tanda`, 0);
+  const [tandaManual, setTandaManual] = useState(null);
   const [pegado, setPegado] = useState('');
   const [aviso, setAviso] = useState('');
   const [resumen, setResumen] = useState(null);
 
-  const tandas = useMemo(() => buildBatches(cards, BATCH_SIZE), [cards]);
-  const tandaSegura = Math.min(Math.max(tanda, 0), Math.max(tandas.length - 1, 0));
+  // Las tandas sólo recorren lo que aún no has dominado: pendientes y falladas.
+  const sinDominar = useMemo(
+    () => cards.filter((c) => status[c.id] !== 'understood'),
+    [cards, status]
+  );
+  const tandas = useMemo(() => buildBatches(sinDominar, BATCH_SIZE), [sinDominar]);
+
+  // Por defecto, la tanda que contiene la tarjeta en la que vas (o la siguiente sin dominar).
+  const tandaAuto = useMemo(() => {
+    if (!currentCardId || sinDominar.length === 0) return 0;
+    let indice = sinDominar.findIndex((c) => c.id === currentCardId);
+    if (indice < 0) {
+      const posicion = cards.findIndex((c) => c.id === currentCardId);
+      const siguiente = cards
+        .slice(Math.max(posicion, 0))
+        .find((c) => status[c.id] !== 'understood');
+      indice = siguiente ? sinDominar.findIndex((c) => c.id === siguiente.id) : 0;
+    }
+    return Math.floor(Math.max(indice, 0) / BATCH_SIZE);
+  }, [currentCardId, sinDominar, cards, status]);
+
+  const tandaSegura = Math.min(
+    Math.max(tandaManual ?? tandaAuto, 0),
+    Math.max(tandas.length - 1, 0)
+  );
 
   const seleccion = useMemo(() => {
     if (modo === 'all') return cards;
@@ -93,7 +117,14 @@ export default function DeckExchange({
     <section className="exchange" aria-label="Estudiar con IA">
       <header className="exchange-head">
         <h2>Estudiar con IA</h2>
-        <button type="button" className="exchange-close" onClick={() => setAbierto(false)}>
+        <button
+          type="button"
+          className="exchange-close"
+          onClick={() => {
+            setTandaManual(null);
+            setAbierto(false);
+          }}
+        >
           Cerrar
         </button>
       </header>
@@ -115,13 +146,20 @@ export default function DeckExchange({
 
       {modo === 'batch' && tandas.length > 1 && (
         <div className="exchange-batch">
-          <button type="button" onClick={() => setTanda(Math.max(tandaSegura - 1, 0))} disabled={tandaSegura === 0}>
-            ‹
-          </button>
-          <span>Tanda {tandaSegura + 1} de {tandas.length}</span>
           <button
             type="button"
-            onClick={() => setTanda(Math.min(tandaSegura + 1, tandas.length - 1))}
+            onClick={() => setTandaManual(Math.max(tandaSegura - 1, 0))}
+            disabled={tandaSegura === 0}
+          >
+            ‹
+          </button>
+          <span>
+            Tanda {tandaSegura + 1} de {tandas.length} · {sinDominar.length} sin dominar
+            {tandaManual === null && ' · desde donde vas'}
+          </span>
+          <button
+            type="button"
+            onClick={() => setTandaManual(Math.min(tandaSegura + 1, tandas.length - 1))}
             disabled={tandaSegura >= tandas.length - 1}
           >
             ›
