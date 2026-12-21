@@ -86,6 +86,14 @@ export function useDeck({ bookId, sektionId, cards }) {
     });
   }, [currentCard, setStatus, setSavedOrder]);
 
+  const applyResults = useCallback(
+    (resultados) => {
+      if (!resultados || Object.keys(resultados).length === 0) return;
+      setStatus((s) => ({ ...s, ...resultados }));
+    },
+    [setStatus]
+  );
+
   const shuffleDeck = useCallback(() => {
     setSavedOrder(shuffleArray(cardIds));
     setIndex(0);
@@ -106,8 +114,16 @@ export function useDeck({ bookId, sektionId, cards }) {
     [setFilterRaw, setIndex]
   );
 
+  const orderedCards = useMemo(
+    () => order.map((id) => cardsById[id]).filter(Boolean),
+    [order, cardsById]
+  );
+
   return {
     currentCard,
+    orderedCards,
+    status,
+    applyResults,
     position: safeIndex,
     totalVisible: visibleOrder.length,
     totalAll: cardIds.length,

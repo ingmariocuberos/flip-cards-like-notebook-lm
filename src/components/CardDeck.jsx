@@ -5,6 +5,7 @@ import { useDeck } from '../hooks/useDeck.js';
 import { useLocalStorage } from '../hooks/useLocalStorage.js';
 import Card from './Card.jsx';
 import ProductionInput from './ProductionInput.jsx';
+import DeckExchange from './DeckExchange.jsx';
 
 export default function CardDeck() {
   const { bookId, sektionId } = useParams();
@@ -118,6 +119,16 @@ export default function CardDeck() {
           <button className="danger" onClick={handleReset}>Reiniciar</button>
         </div>
       </div>
+
+      <DeckExchange
+        storageKey={`flashcards:${bookId}:${sektionId}`}
+        cards={deck.orderedCards}
+        status={deck.status}
+        bookTitle={book.bookTitle}
+        sektionTitle={sektion.sektionTitle}
+        language={book.language}
+        onApply={deck.applyResults}
+      />
 
       <div className="deck-counter">
         {deck.totalVisible === 0

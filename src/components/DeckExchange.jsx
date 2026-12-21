@@ -1,0 +1,160 @@
+import { useMemo, useState } from 'react';
+import { useLocalStorage } from '../hooks/useLocalStorage.js';
+import { BATCH_SIZE, buildBatches, buildDeckPrompt, parseResults } from '../utils/aiExchange.js';
+
+const MODOS = [
+  { id: 'batch', etiqueta: `Tanda de ${BATCH_SIZE}` },
+  { id: 'not_understood', etiqueta: 'No entendidas' },
+  { id: 'pending', etiqueta: 'Pendientes' },
+  { id: 'all', etiqueta: 'Todas' }
+];
+
+export default function DeckExchange({
+  storageKey,
+  cards,
+  status,
+  bookTitle,
+  sektionTitle,
+  language,
+  onApply
+}) {
+  const [abierto, setAbierto] = useState(false);
+  const [modo, setModo] = useLocalStorage(`${storageKey}:ai:modo`, 'batch');
+  const [tanda, setTanda] = useLocalStorage(`${storageKey}:ai:tanda`, 0);
+  const [pegado, setPegado] = useState('');
+  const [aviso, setAviso] = useState('');
+  const [resumen, setResumen] = useState(null);
+
+  const tandas = useMemo(() => buildBatches(cards, BATCH_SIZE), [cards]);
+  const tandaSegura = Math.min(Math.max(tanda, 0), Math.max(tandas.length - 1, 0));
+
+  const seleccion = useMemo(() => {
+    if (modo === 'all') return cards;
+    if (modo === 'not_understood') return cards.filter((c) => status[c.id] === 'not_understood');
+    if (modo === 'pending') return cards.filter((c) => !status[c.id]);
+    return tandas[tandaSegura] ?? [];
+  }, [modo, cards, status, tandas, tandaSegura]);
+
+  const conteos = useMemo(
+    () => ({
+      all: cards.length,
+      not_understood: cards.filter((c) => status[c.id] === 'not_understood').length,
+      pending: cards.filter((c) => !status[c.id]).length,
+      batch: seleccion.length
+    }),
+    [cards, status, seleccion.length]
+  );
+
+  async function copiar() {
+    if (seleccion.length === 0) {
+      setAviso('No hay tarjetas en esta selección.');
+      return;
+    }
+    const texto = buildDeckPrompt({
+      cards: seleccion,
+      bookTitle,
+      sektionTitle,
+      language,
+      batchLabel: modo === 'batch' ? `Tanda ${tandaSegura + 1} de ${tandas.length}` : null
+    });
+    try {
+      await navigator.clipboard.writeText(texto);
+      setAviso(`Copiadas ${seleccion.length} tarjetas (${texto.length.toLocaleString('es')} caracteres). Pégalas en la IA.`);
+    } catch {
+      setAviso('No se pudo copiar. Revisa los permisos del navegador.');
+    }
+  }
+
+  function aplicar() {
+    const ids = new Set(cards.map((c) => c.id));
+    const lectura = parseResults(pegado, ids);
+    if (lectura.total === 0) {
+      setResumen(null);
+      setAviso('No encontré ningún resultado. Pega el bloque entre ### RESULTADO y ### FIN.');
+      return;
+    }
+    onApply(lectura.resultados);
+    setResumen(lectura);
+    setPegado('');
+    setAviso('');
+  }
+
+  if (!abierto) {
+    return (
+      <div className="exchange-launcher">
+        <button type="button" onClick={() => setAbierto(true)}>
+          Estudiar con IA
+        </button>
+      </div>
+    );
+  }
+
+  return (
+    <section className="exchange" aria-label="Estudiar con IA">
+      <header className="exchange-head">
+        <h2>Estudiar con IA</h2>
+        <button type="button" className="exchange-close" onClick={() => setAbierto(false)}>
+          Cerrar
+        </button>
+      </header>
+
+      <h3>1 · Copia las tarjetas</h3>
+      <div className="exchange-modes" role="tablist">
+        {MODOS.map((m) => (
+          <button
+            key={m.id}
+            role="tab"
+            aria-selected={modo === m.id}
+            className={modo === m.id ? 'active' : ''}
+            onClick={() => setModo(m.id)}
+          >
+            {m.etiqueta} ({conteos[m.id]})
+          </button>
+        ))}
+      </div>
+
+      {modo === 'batch' && tandas.length > 1 && (
+        <div className="exchange-batch">
+          <button type="button" onClick={() => setTanda(Math.max(tandaSegura - 1, 0))} disabled={tandaSegura === 0}>
+            ‹
+          </button>
+          <span>Tanda {tandaSegura + 1} de {tandas.length}</span>
+          <button
+            type="button"
+            onClick={() => setTanda(Math.min(tandaSegura + 1, tandas.length - 1))}
+            disabled={tandaSegura >= tandas.length - 1}
+          >
+            ›
+          </button>
+        </div>
+      )}
+
+      <button type="button" className="exchange-primary" onClick={copiar}>
+        Copiar {seleccion.length} tarjetas
+      </button>
+
+      <h3>2 · Pega lo que te devuelva la IA</h3>
+      <textarea
+        className="exchange-input"
+        rows={4}
+        value={pegado}
+        placeholder={'### RESULTADO\ns1-t001 ✓\ns1-t002 ✗\n### FIN'}
+        onChange={(event) => setPegado(event.target.value)}
+        onKeyDown={(event) => event.stopPropagation()}
+      />
+      <button type="button" className="exchange-primary" onClick={aplicar} disabled={!pegado.trim()}>
+        Aplicar al mazo
+      </button>
+
+      {aviso && <p className="exchange-note" role="status">{aviso}</p>}
+
+      {resumen && (
+        <p className="exchange-note" role="status">
+          Marcadas <strong className="ok">{resumen.entendidas} entendidas</strong> y{' '}
+          <strong className="warn">{resumen.noEntendidas} no entendidas</strong>.
+          {resumen.desconocidos.length > 0 && ` Ignoré ${resumen.desconocidos.length} id que no son de esta Sektion.`}
+        </p>
+      )}
+    </section>
+  );
+}
