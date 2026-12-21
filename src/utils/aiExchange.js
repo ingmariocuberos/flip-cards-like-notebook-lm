@@ -6,8 +6,12 @@ const PREAMBLE = [
   '',
   'Reglas:',
   '- Pregúntame de una en una, dándome SOLO el lado español.',
-  '- Espera mi respuesta antes de darme la correcta. No te adelantes.',
-  '- Si fallo, dime brevemente qué parte fallé (léxico, caso, orden de palabras) y sigue.',
+  '- Espera a que termine mi respuesta. Si dudo, me corrijo o digo "espera", no la evalúes todavía.',
+  '- Si me equivoco, dime brevemente qué parte fallé (léxico, caso, orden de palabras), SIN darme la respuesta correcta, y déjame intentarlo otra vez.',
+  '- Puedo intentarlo todas las veces que quiera. No pases a la siguiente tarjeta hasta que acierte o me rinda.',
+  '- Solo si digo que me rindo ("ya no", "definitivamente no", "no la sé"), dime el lado alemán y pasa a la siguiente.',
+  '- Si te pido que repitas la frase, repite solo el lado español.',
+  '- Cuenta como acertada (✓) si llego a la respuesta correcta, aunque necesite varios intentos. Cuenta como fallada (✗) solo si me rindo.',
   '- No me muestres la lista entera ni me la resumas.',
   '',
   'Cuando terminemos todas, devuélveme SOLO este bloque, sin comentarios alrededor,',
@@ -15,7 +19,7 @@ const PREAMBLE = [
   '',
   '### RESULTADO',
   '<id> ✓   (si la acerté)',
-  '<id> ✗   (si la fallé)',
+  '<id> ✗   (si me rendí)',
   '### FIN'
 ];
 
@@ -25,6 +29,7 @@ function languagePreamble(language) {
     line
       .replace('examinador de alemán', 'examinador de inglés')
       .replace('lado en alemán', 'lado en inglés')
+      .replace('el lado alemán', 'el lado inglés')
   );
 }
 
