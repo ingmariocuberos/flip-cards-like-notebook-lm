@@ -34,6 +34,8 @@ function languagePreamble(language) {
       .replace('lado en alemán', 'lado en inglés')
       .replace('el lado alemán', 'el lado inglés')
       .replace('la frase alemana correcta', 'la frase inglesa correcta')
+      // el inglés no tiene casos: se sustituye por una categoría que sí aplica
+      .replace('(léxico, caso, orden de palabras)', '(léxico, tiempo verbal, orden de palabras)')
   );
 }
 
