@@ -3,7 +3,7 @@ import { readStatus } from './progress.js';
 import { shuffle } from './shuffle.js';
 
 export const REVIEW_KEY = 'flashcards:review:v1';
-export const REVIEW_SIZE = 10;
+export const REVIEW_SIZE = 15;
 export const reviewKey = (language = 'de') => language === 'en' ? `${REVIEW_KEY}:en` : REVIEW_KEY;
 
 export function getUnderstoodCards(language = 'de') {
@@ -16,9 +16,15 @@ export function getUnderstoodCards(language = 'de') {
       for (const card of sektion.cards) {
         if (status[card.id] !== 'understood') continue;
         const key = JSON.stringify([book.bookId, sektion.sektionId, card.id]);
+        // Los id se repiten entre libros (s1-t001 existe en casi todos), así que
+        // para el intercambio con IA hace falta uno único: b12-s1-t001.
+        const numero = book.bookId.match(/(\d+)$/);
         cards.set(key, {
           ...card,
           key,
+          promptId: numero ? `b${numero[1]}-${card.id}` : card.id,
+          bookId: book.bookId,
+          sektionId: sektion.sektionId,
           bookTitle: book.bookTitle,
           sektionTitle: sektion.sektionTitle
         });

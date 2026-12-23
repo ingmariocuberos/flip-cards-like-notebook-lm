@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import Card from './Card.jsx';
+import DeckExchange from './DeckExchange.jsx';
+import { writeStatus } from '../utils/progress.js';
 import {
   getUnderstoodCards,
   readReviewState,
@@ -25,6 +27,29 @@ export default function ReviewDeck() {
   const currentKey = session?.ids[session.index];
   const currentCard = cards.get(currentKey);
   const completed = session && session.index >= session.ids.length;
+
+  // Las tarjetas de esta sesión, para el intercambio con IA.
+  const sessionCards = useMemo(
+    () => (session ? session.ids.map((key) => cards.get(key)).filter(Boolean) : []),
+    [session, cards]
+  );
+
+  // Vienen de libros distintos, así que hay que devolver cada resultado
+  // a la Sektion de la que salió.
+  function aplicarResultados(resultados) {
+    const porSektion = new Map();
+    for (const card of sessionCards) {
+      const estado = resultados[card.promptId ?? card.id];
+      if (!estado) continue;
+      const clave = `${card.bookId}|${card.sektionId}`;
+      if (!porSektion.has(clave)) porSektion.set(clave, {});
+      porSektion.get(clave)[card.id] = estado;
+    }
+    for (const [clave, cambios] of porSektion) {
+      const [bookId, sektionId] = clave.split('|');
+      writeStatus(bookId, sektionId, cambios);
+    }
+  }
 
   useEffect(() => {
     try {
@@ -86,6 +111,14 @@ export default function ReviewDeck() {
         </div>
       ) : (
         <>
+          <DeckExchange
+            storageKey={`flashcards:review:${language}`}
+            fixedSelection={sessionCards}
+            sektionTitle={`Repaso rápido · ${language === 'en' ? 'inglés' : 'alemán'}`}
+            language={language}
+            onApply={aplicarResultados}
+          />
+
           <div className="deck-counter">{session.index + 1} / {session.ids.length}</div>
           <p className="review-source">{currentCard.bookTitle} · {currentCard.sektionTitle}</p>
           {currentCard.sourcePage && <p className="source-page">Página {currentCard.sourcePage} del PDF</p>}

@@ -39,7 +39,9 @@ export function buildCardsPrompt({ cards, sektionTitle, language, batchLabel }) 
     sektionTitle,
     batchLabel ? `${batchLabel} · ${cards.length} tarjetas` : `${cards.length} tarjetas`
   ];
-  const cuerpo = cards.map((card) => `[${card.id}] ${card.front} | ${card.back}`).join('\n');
+  const cuerpo = cards
+    .map((card) => `[${card.promptId ?? card.id}] ${card.front} | ${card.back}`)
+    .join('\n');
   return `${alIdioma(cabecera, language).join('\n')}\n\n${cuerpo}\n`;
 }
 
@@ -61,7 +63,7 @@ export function parseResults(texto, idsValidos) {
   const desconocidos = [];
   let ignoradas = 0;
 
-  const patron = /\[?\s*(s\d+-[a-z]*\d+)\s*\]?\s*[:=–—-]?\s*(\S+)/gi;
+  const patron = /\[?\s*((?:b\d+-)?s\d+-[a-z]*\d+)\s*\]?\s*[:=–—-]?\s*(\S+)/gi;
   let encontrado;
 
   while ((encontrado = patron.exec(texto)) !== null) {

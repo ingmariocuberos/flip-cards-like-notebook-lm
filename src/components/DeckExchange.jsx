@@ -17,9 +17,10 @@ const MODOS = [
 
 export default function DeckExchange({
   storageKey,
-  cards,
-  status,
+  cards = [],
+  status = {},
   currentCardId,
+  fixedSelection = null,
   sektionTitle,
   language,
   onApply
@@ -59,11 +60,12 @@ export default function DeckExchange({
   );
 
   const seleccion = useMemo(() => {
+    if (fixedSelection) return fixedSelection;
     if (modo === 'all') return cards;
     if (modo === 'not_understood') return cards.filter((c) => status[c.id] === 'not_understood');
     if (modo === 'pending') return cards.filter((c) => !status[c.id]);
     return tandas[tandaSegura] ?? [];
-  }, [modo, cards, status, tandas, tandaSegura]);
+  }, [fixedSelection, modo, cards, status, tandas, tandaSegura]);
 
   const conteos = useMemo(
     () => ({
@@ -87,7 +89,10 @@ export default function DeckExchange({
             cards: seleccion,
             sektionTitle,
             language,
-            batchLabel: modo === 'batch' ? `Tanda ${tandaSegura + 1} de ${tandas.length}` : null
+            batchLabel:
+              !fixedSelection && modo === 'batch'
+                ? `Tanda ${tandaSegura + 1} de ${tandas.length}`
+                : null
           });
     try {
       await navigator.clipboard.writeText(texto);
@@ -100,7 +105,7 @@ export default function DeckExchange({
   }
 
   function aplicar() {
-    const ids = new Set(cards.map((c) => c.id));
+    const ids = new Set((fixedSelection ?? cards).map((c) => c.promptId ?? c.id));
     const lectura = parseResults(pegado, ids);
     if (lectura.total === 0) {
       setResumen(null);
@@ -140,6 +145,7 @@ export default function DeckExchange({
       </header>
 
       <h3>1 · Copia las tarjetas</h3>
+      {!fixedSelection && (
       <div className="exchange-modes" role="tablist">
         {MODOS.map((m) => (
           <button
@@ -153,8 +159,9 @@ export default function DeckExchange({
           </button>
         ))}
       </div>
+      )}
 
-      {modo === 'batch' && tandas.length > 1 && (
+      {!fixedSelection && modo === 'batch' && tandas.length > 1 && (
         <div className="exchange-batch">
           <button
             type="button"
@@ -205,7 +212,7 @@ export default function DeckExchange({
         <p className="exchange-note" role="status">
           Marcadas <strong className="ok">{resumen.entendidas} entendidas</strong> y{' '}
           <strong className="warn">{resumen.noEntendidas} no entendidas</strong>.
-          {' '}El mazo avanza a la primera tarjeta que sigue sin dominar.
+          {!fixedSelection && ' El mazo avanza a la primera tarjeta que sigue sin dominar.'}
           {resumen.desconocidos.length > 0 && ` Ignoré ${resumen.desconocidos.length} id que no son de esta Sektion.`}
         </p>
       )}

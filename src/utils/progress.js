@@ -8,6 +8,17 @@ export function readStatus(bookId, sektionId) {
   }
 }
 
+export function writeStatus(bookId, sektionId, cambios) {
+  if (!cambios || Object.keys(cambios).length === 0) return;
+  const clave = `flashcards:${bookId}:${sektionId}:status`;
+  try {
+    const actual = readStatus(bookId, sektionId);
+    window.localStorage.setItem(clave, JSON.stringify({ ...actual, ...cambios }));
+  } catch (error) {
+    console.warn(`[progress] failed to write "${clave}":`, error);
+  }
+}
+
 export function getSektionStats(bookId, sektion) {
   const status = readStatus(bookId, sektion.sektionId);
   let understood = 0;
