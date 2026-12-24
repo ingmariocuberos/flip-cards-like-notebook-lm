@@ -811,6 +811,9 @@ code {
 
 .filter-toggle {
   display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 100%;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 999px;
@@ -1343,4 +1346,12 @@ button.toggle-on {
 
 .exchange-copy button {
   width: 100%;
+}
+
+/* Tres opciones de filtro no caben en una línea en móviles estrechos */
+@media (max-width: 420px) {
+  .filter-toggle button {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.8rem;
+  }
 }

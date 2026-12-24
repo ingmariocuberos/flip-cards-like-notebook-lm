@@ -88,22 +88,21 @@ export default function CardDeck() {
 
       <div className="deck-controls">
         <div className="filter-toggle" role="tablist" aria-label="Filtro">
-          <button
-            role="tab"
-            aria-selected={deck.filter === 'all'}
-            className={deck.filter === 'all' ? 'active' : ''}
-            onClick={() => deck.setFilter('all')}
-          >
-            Todas
-          </button>
-          <button
-            role="tab"
-            aria-selected={deck.filter === 'not_understood'}
-            className={deck.filter === 'not_understood' ? 'active' : ''}
-            onClick={() => deck.setFilter('not_understood')}
-          >
-            Solo no entendidas
-          </button>
+          {[
+            { id: 'all', etiqueta: 'Todas', total: deck.stats.total },
+            { id: 'not_understood', etiqueta: 'No entendidas', total: deck.stats.notUnderstood },
+            { id: 'pending', etiqueta: 'Pendientes', total: deck.stats.pending }
+          ].map((opcion) => (
+            <button
+              key={opcion.id}
+              role="tab"
+              aria-selected={deck.filter === opcion.id}
+              className={deck.filter === opcion.id ? 'active' : ''}
+              onClick={() => deck.setFilter(opcion.id)}
+            >
+              {opcion.etiqueta} ({opcion.total})
+            </button>
+          ))}
         </div>
 
         <div className="deck-actions">

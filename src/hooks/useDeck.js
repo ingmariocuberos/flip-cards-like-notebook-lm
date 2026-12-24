@@ -37,6 +37,9 @@ export function useDeck({ bookId, sektionId, cards }) {
     if (filter === 'not_understood') {
       return order.filter((id) => status[id] === 'not_understood');
     }
+    if (filter === 'pending') {
+      return order.filter((id) => !status[id]);
+    }
     return order;
   }, [order, status, filter]);
 
@@ -94,10 +97,12 @@ export function useDeck({ bookId, sektionId, cards }) {
       const fusionado = { ...status, ...resultados };
       setStatus(fusionado);
 
-      const visibles =
-        filter === 'not_understood'
-          ? order.filter((id) => fusionado[id] === 'not_understood')
-          : order;
+      let visibles = order;
+      if (filter === 'not_understood') {
+        visibles = order.filter((id) => fusionado[id] === 'not_understood');
+      } else if (filter === 'pending') {
+        visibles = order.filter((id) => !fusionado[id]);
+      }
       const siguiente = visibles.findIndex((id) => fusionado[id] !== 'understood');
       setIndex(siguiente >= 0 ? siguiente : visibles.length);
     },
