@@ -72,3 +72,7 @@ didactic-cards/
 # Cualquier OCR/artefacto de sources, no solo el de sources/english
 sources/**/*.ocr*.txt
 sources/**/*__sample/
+
+# Servidor de progreso
+server/node_modules/
+server/data/
