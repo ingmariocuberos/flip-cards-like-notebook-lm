@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tarjetas · administración</title>
+<style>
+  :root { --fondo:#15161a; --panel:#1e2027; --borde:#32353f; --texto:#e8e8ea; --suave:#9ba1ad; --acento:#4c8dff; --rojo:#ff6b6b; --verde:#3ddc84; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:1.5rem; background:var(--fondo); color:var(--texto);
+         font:15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  h1 { font-size:1.3rem; margin:0 0 .25rem; }
+  .sub { color:var(--suave); margin:0 0 1.5rem; font-size:.9rem; }
+  .panel { background:var(--panel); border:1px solid var(--borde); border-radius:10px; padding:1rem 1.1rem; margin-bottom:1rem; }
+  label { display:block; font-size:.75rem; text-transform:uppercase; letter-spacing:.04em; color:var(--suave); margin-bottom:.3rem; }
+  input { background:#121318; border:1px solid var(--borde); color:var(--texto); border-radius:7px; padding:.5rem .65rem; font:inherit; }
+  button { background:var(--acento); color:#fff; border:none; border-radius:7px; padding:.45rem .8rem; font:inherit; font-size:.88rem; cursor:pointer; }
+  button:disabled { opacity:.45; cursor:default; }
+  button.gris { background:transparent; border:1px solid var(--borde); color:var(--texto); }
+  button.rojo { background:transparent; border:1px solid var(--rojo); color:var(--rojo); }
+  table { width:100%; border-collapse:collapse; }
+  th { text-align:left; font-size:.72rem; text-transform:uppercase; letter-spacing:.04em; color:var(--suave); padding:.4rem .5rem; border-bottom:1px solid var(--borde); }
+  td { padding:.6rem .5rem; border-bottom:1px solid var(--borde); vertical-align:middle; }
+  tr:last-child td { border-bottom:none; }
+  .barra { background:#2a2d36; border-radius:4px; height:6px; width:120px; overflow:hidden; margin-top:.3rem; }
+  .barra i { display:block; height:100%; background:var(--verde); }
+  .barra i.lleno { background:var(--rojo); }
+  .barra i.alto { background:#ffb020; }
+  .acciones { display:flex; gap:.35rem; flex-wrap:wrap; }
+  .pastilla { font-size:.75rem; padding:.15rem .5rem; border-radius:99px; border:1px solid var(--borde); }
+  .pastilla.ok { color:var(--verde); border-color:var(--verde); }
+  .pastilla.no { color:var(--rojo); border-color:var(--rojo); }
+  .aviso { margin-top:.8rem; font-size:.88rem; }
+  .aviso.error { color:var(--rojo); }
+  .token { font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:.8rem; word-break:break-all;
+           background:#121318; border:1px dashed var(--acento); border-radius:7px; padding:.6rem; margin-top:.6rem; }
+  .fila { display:flex; gap:.6rem; align-items:flex-end; flex-wrap:wrap; }
+  .oculto { display:none; }
+</style>
+</head>
+<body>
+<h1>Tarjetas didácticas · administración</h1>
+<p class="sub">Usuarios, cupos y accesos. El token no se guarda al cerrar la pestaña.</p>
+
+<div class="panel" id="entrar">
+  <div class="fila">
+    <div><label for="admin">Token de administración</label><input id="admin" type="password" size="40" autocomplete="off"></div>
+    <button id="btn-entrar">Entrar</button>
+  </div>
+  <p class="aviso" id="aviso-entrar"></p>
+</div>
+
+<div id="consola" class="oculto">
+  <div class="panel">
+    <div class="fila">
+      <div><label for="nuevo">Nombre</label><input id="nuevo" placeholder="p. ej. laura" autocomplete="off"></div>
+      <div><label for="limite-nuevo">Cupo semanal</label><input id="limite-nuevo" type="number" value="1500" min="0" size="8"></div>
+      <div><label for="nota">Nota</label><input id="nota" placeholder="opcional" autocomplete="off"></div>
+      <button id="btn-crear">Crear acceso</button>
+    </div>
+    <div class="token oculto" id="token-nuevo"></div>
+    <p class="aviso" id="aviso-crear"></p>
+  </div>
+
+  <div class="panel">
+    <table>
+      <thead><tr><th>Usuario</th><th>Estado</th><th>Consumo (7 días)</th><th>Cupo</th><th>Acciones</th></tr></thead>
+      <tbody id="filas"></tbody>
+    </table>
+    <p class="aviso" id="aviso-lista"></p>
+  </div>
+</div>
+
+<script>
+let TOKEN = sessionStorage.getItem('admin') || '';
+
+async function api(ruta, opciones = {}) {
+  const r = await fetch(ruta, {
+    ...opciones,
+    headers: { Authorization: 'Bearer ' + TOKEN, ...(opciones.body ? { 'Content-Type': 'application/json' } : {}) }
+  });
+  if (r.status === 401) throw new Error('Token de administración no válido.');
+  const datos = await r.json();
+  if (!r.ok) throw new Error(datos.error || ('El servidor respondió ' + r.status));
+  return datos;
+}
+
+function escapar(t) {
+  return String(t).replace(/[&<>"]/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+}
+
+function pintar(usuarios) {
+  document.getElementById('filas').innerHTML = usuarios.map((u) => {
+    const sinLimite = u.limite === null;
+    const pct = sinLimite ? 0 : Math.min(100, Math.round((u.consumidas / Math.max(u.limite, 1)) * 100));
+    const clase = pct >= 100 ? 'lleno' : pct >= 80 ? 'alto' : '';
+    const consumo = sinLimite
+      ? escapar(u.consumidas) + ' tarjetas'
+      : escapar(u.consumidas) + ' / ' + escapar(u.limite) +
+        '<div class="barra"><i class="' + clase + '" style="width:' + pct + '%"></i></div>';
+    return '<tr data-u="' + escapar(u.usuario) + '">' +
+      '<td><strong>' + escapar(u.usuario) + '</strong>' + (u.nota ? '<br><span class="sub">' + escapar(u.nota) + '</span>' : '') + '</td>' +
+      '<td><span class="pastilla ' + (u.activo ? 'ok' : 'no') + '">' + (u.activo ? 'activo' : 'revocado') + '</span></td>' +
+      '<td>' + consumo + '</td>' +
+      '<td>' + (sinLimite ? 'sin límite' : escapar(u.limite)) + '</td>' +
+      '<td><div class="acciones">' +
+        '<button class="gris" data-a="' + (u.activo ? 'revocar' : 'activar') + '">' + (u.activo ? 'Revocar' : 'Activar') + '</button>' +
+        '<button class="gris" data-a="rotar">Rotar token</button>' +
+        '<button class="gris" data-a="limite">Cupo</button>' +
+        '<button class="rojo" data-a="borrar">Borrar</button>' +
+      '</div></td></tr>';
+  }).join('');
+}
+
+async function refrescar() {
+  const aviso = document.getElementById('aviso-lista');
+  try {
+    pintar(await api('/admin/usuarios'));
+    aviso.textContent = '';
+  } catch (e) {
+    aviso.textContent = e.message;
+    aviso.className = 'aviso error';
+  }
+}
+
+document.getElementById('btn-entrar').onclick = async () => {
+  TOKEN = document.getElementById('admin').value.trim();
+  const aviso = document.getElementById('aviso-entrar');
+  try {
+    await api('/admin/usuarios');
+    sessionStorage.setItem('admin', TOKEN);
+    document.getElementById('entrar').classList.add('oculto');
+    document.getElementById('consola').classList.remove('oculto');
+    refrescar();
+  } catch (e) {
+    aviso.textContent = e.message;
+    aviso.className = 'aviso error';
+  }
+};
+
+document.getElementById('btn-crear').onclick = async () => {
+  const usuario = document.getElementById('nuevo').value.trim();
+  const limite = Number(document.getElementById('limite-nuevo').value);
+  const nota = document.getElementById('nota').value.trim();
+  const aviso = document.getElementById('aviso-crear');
+  const caja = document.getElementById('token-nuevo');
+  if (!usuario) return;
+  try {
+    const r = await api('/admin/usuarios', { method: 'POST', body: JSON.stringify({ usuario, nota, limite }) });
+    caja.textContent = r.token;
+    caja.classList.remove('oculto');
+    aviso.textContent = 'Acceso creado para ' + r.usuario + '. Cópiale este token: no se vuelve a mostrar.';
+    aviso.className = 'aviso';
+    document.getElementById('nuevo').value = '';
+    document.getElementById('nota').value = '';
+    refrescar();
+  } catch (e) {
+    aviso.textContent = e.message;
+    aviso.className = 'aviso error';
+  }
+};
+
+document.getElementById('filas').onclick = async (evento) => {
+  const boton = evento.target.closest('button');
+  if (!boton) return;
+  const usuario = boton.closest('tr').dataset.u;
+  const accion = boton.dataset.a;
+  const aviso = document.getElementById('aviso-lista');
+  aviso.className = 'aviso';
+
+  try {
+    if (accion === 'borrar') {
+      if (!confirm('Se borrará el acceso de "' + usuario + '" y TODO su progreso. Esto no se puede deshacer.')) return;
+      await api('/admin/usuarios/' + encodeURIComponent(usuario), { method: 'DELETE' });
+      aviso.textContent = 'Borrado ' + usuario + '.';
+    } else if (accion === 'limite') {
+      const valor = prompt('Cupo semanal para "' + usuario + '". Escribe un número, o deja vacío para quitar el límite.');
+      if (valor === null) return;
+      const limite = valor.trim() === '' ? null : Number(valor);
+      await api('/admin/usuarios/' + encodeURIComponent(usuario) + '/limite', { method: 'POST', body: JSON.stringify({ limite }) });
+      aviso.textContent = 'Cupo actualizado.';
+    } else {
+      const r = await api('/admin/usuarios/' + encodeURIComponent(usuario) + '/' + accion, { method: 'POST' });
+      aviso.textContent = r.token ? 'Token nuevo de ' + usuario + ': ' + r.token : 'Hecho.';
+    }
+    refrescar();
+  } catch (e) {
+    aviso.textContent = e.message;
+    aviso.className = 'aviso error';
+  }
+};
+
+if (TOKEN) document.getElementById('btn-entrar').click();
+</script>
+</body>
+</html>

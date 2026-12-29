@@ -1,4 +1,6 @@
 import express from 'express';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/streamableHttp.js';
@@ -284,11 +286,17 @@ app.use((req, res, next) => {
     res.set('Access-Control-Allow-Origin', '*');
   }
   res.set('Access-Control-Allow-Headers', 'Authorization, Content-Type');
-  res.set('Access-Control-Allow-Methods', 'GET, POST, PUT, OPTIONS');
+  res.set('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
   res.set('Access-Control-Max-Age', '86400');
   if (req.method === 'OPTIONS') return res.sendStatus(204);
   next();
 });
+
+const PUBLICO = join(dirname(fileURLToPath(import.meta.url)), 'publico');
+
+// El panel es una pagina estatica: todo lo que muestra exige el token de
+// administracion, que se pide dentro y solo vive mientras la pestana este abierta.
+app.get('/admin', (_req, res) => res.sendFile(join(PUBLICO, 'admin.html')));
 
 app.get('/salud', (_req, res) => {
   res.json({ ok: true, libros: libros.length, tarjetas: totalTarjetas, base: conexion.base });
@@ -342,6 +350,15 @@ app.post('/admin/usuarios', soloAdmin, async (req, res) => {
   try {
     const tope = limite === undefined ? LIMITE_SEMANAL : limite;
     res.json({ usuario, limite: tope, token: await store.crearUsuario(usuario, nota ?? '', tope) });
+  } catch (error) {
+    res.status(400).json({ error: error.message });
+  }
+});
+
+app.delete('/admin/usuarios/:usuario', soloAdmin, async (req, res) => {
+  try {
+    await store.borrarUsuario(req.params.usuario);
+    res.json({ usuario: req.params.usuario, borrado: true });
   } catch (error) {
     res.status(400).json({ error: error.message });
   }

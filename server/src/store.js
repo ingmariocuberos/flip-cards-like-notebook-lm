@@ -95,6 +95,15 @@ export class Store {
     return { limite, consumidas, restantes: Math.max(limite - consumidas, 0) };
   }
 
+  // Borra a una persona y todo lo suyo. No hay vuelta atras.
+  async borrarUsuario(usuario) {
+    const r = await this.usuarios.deleteOne({ usuario });
+    if (r.deletedCount === 0) throw new Error(`No existe el usuario "${usuario}".`);
+    await this.progreso.deleteMany({ usuario });
+    await this.sesiones.deleteMany({ usuario });
+    await this.consumo.deleteMany({ usuario });
+  }
+
   async fijarLimite(usuario, limite) {
     const r = await this.usuarios.updateOne({ usuario }, { $set: { limite } });
     if (r.matchedCount === 0) throw new Error(`No existe el usuario "${usuario}".`);
