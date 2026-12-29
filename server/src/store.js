@@ -1,98 +1,126 @@
-import { mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
-import { dirname, join, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { MongoClient } from 'mongodb';
+import { randomBytes } from 'node:crypto';
 
-const AQUI = dirname(fileURLToPath(import.meta.url));
-export const FICHERO = resolve(process.env.PROGRESS_FILE ?? join(AQUI, '..', 'data', 'progress.json'));
-
-const PREFIJO = 'flashcards:';
+const ESTADOS = new Set(['understood', 'not_understood']);
 const FORMATO = 'tarjetas-didacticas-progress';
 const VERSION = 1;
-const ESTADOS = new Set(['understood', 'not_understood']);
+const PREFIJO = 'flashcards:';
 
-function vacio() {
-  return { version: VERSION, actualizado: null, progreso: {}, sesion: {} };
-}
-
-function leerDisco() {
-  try {
-    const datos = JSON.parse(readFileSync(FICHERO, 'utf8'));
-    return {
-      version: VERSION,
-      actualizado: datos.actualizado ?? null,
-      progreso: datos.progreso && typeof datos.progreso === 'object' ? datos.progreso : {},
-      sesion: datos.sesion && typeof datos.sesion === 'object' ? datos.sesion : {}
-    };
-  } catch (error) {
-    if (error.code !== 'ENOENT') {
-      console.warn(`[store] no se pudo leer ${FICHERO}: ${error.message} — se empieza vacio`);
-    }
-    return vacio();
-  }
+export function nuevoToken() {
+  return randomBytes(32).toString('hex');
 }
 
 export class Store {
-  constructor() {
-    this.datos = leerDisco();
-    this.pendiente = null;
+  constructor(uri) {
+    this.cliente = new MongoClient(uri, { serverSelectionTimeoutMS: 8000 });
+    this.db = null;
   }
 
-  // Escritura atomica: fichero temporal y rename, para que un corte de luz no
-  // deje el progreso a medias.
-  guardar() {
-    this.datos.actualizado = new Date().toISOString();
-    mkdirSync(dirname(FICHERO), { recursive: true });
-    const temporal = `${FICHERO}.tmp`;
-    writeFileSync(temporal, JSON.stringify(this.datos, null, 2), 'utf8');
-    renameSync(temporal, FICHERO);
+  async conectar() {
+    await this.cliente.connect();
+    this.db = this.cliente.db();
+    this.progreso = this.db.collection('progreso');
+    this.usuarios = this.db.collection('usuarios');
+    this.sesiones = this.db.collection('sesiones');
+    // Una tarjeta pertenece a un usuario, un libro y una sektion: ese trio es
+    // la clave. El indice unico evita duplicados si dos peticiones compiten.
+    await this.progreso.createIndex({ usuario: 1, bookId: 1, sektionId: 1 }, { unique: true });
+    await this.usuarios.createIndex({ token: 1 }, { unique: true });
+    const ping = await this.db.admin().ping();
+    return { ok: ping?.ok === 1, base: this.db.databaseName };
   }
 
-  // Varias marcas seguidas se agrupan en una sola escritura.
-  guardarPronto() {
-    if (this.pendiente) return;
-    this.pendiente = setTimeout(() => {
-      this.pendiente = null;
-      try {
-        this.guardar();
-      } catch (error) {
-        console.error(`[store] fallo al guardar: ${error.message}`);
-      }
-    }, 300);
-    this.pendiente.unref?.();
+  async cerrar() {
+    await this.cliente.close();
   }
 
-  estadoDe(bookId, sektionId) {
-    return this.datos.progreso[bookId]?.[sektionId] ?? {};
+  // ------------------------------------------------------------ usuarios
+
+  async resolverToken(token) {
+    if (!token) return null;
+    const encontrado = await this.usuarios.findOne({ token, activo: true });
+    return encontrado ? encontrado.usuario : null;
   }
 
-  marcar(bookId, sektionId, cambios) {
+  async listarUsuarios() {
+    return this.usuarios
+      .find({}, { projection: { _id: 0, usuario: 1, activo: 1, nota: 1, creado: 1 } })
+      .sort({ creado: 1 })
+      .toArray();
+  }
+
+  async crearUsuario(usuario, nota = '') {
+    const token = nuevoToken();
+    try {
+      await this.usuarios.insertOne({
+        usuario, token, activo: true, nota, creado: new Date().toISOString()
+      });
+    } catch (error) {
+      if (error.code === 11000) throw new Error(`El usuario "${usuario}" ya existe.`);
+      throw error;
+    }
+    return token;
+  }
+
+  async cambiarActivo(usuario, activo) {
+    const r = await this.usuarios.updateOne({ usuario }, { $set: { activo } });
+    if (r.matchedCount === 0) throw new Error(`No existe el usuario "${usuario}".`);
+  }
+
+  async rotarToken(usuario) {
+    const token = nuevoToken();
+    const r = await this.usuarios.updateOne({ usuario }, { $set: { token, activo: true } });
+    if (r.matchedCount === 0) throw new Error(`No existe el usuario "${usuario}".`);
+    return token;
+  }
+
+  // ------------------------------------------------------------ progreso
+
+  async estadoDe(usuario, bookId, sektionId) {
+    const doc = await this.progreso.findOne({ usuario, bookId, sektionId });
+    return doc?.status ?? {};
+  }
+
+  // Todo el progreso de una persona. Son pocos kilobytes y hace falta entero
+  // para saber por donde continuar.
+  async todoDe(usuario) {
+    const docs = await this.progreso.find({ usuario }).toArray();
+    const salida = {};
+    for (const doc of docs) {
+      salida[doc.bookId] ??= {};
+      salida[doc.bookId][doc.sektionId] = doc.status ?? {};
+    }
+    return salida;
+  }
+
+  async marcar(usuario, bookId, sektionId, cambios) {
     const limpios = Object.entries(cambios).filter(([, valor]) => ESTADOS.has(valor));
     if (limpios.length === 0) return 0;
-    this.datos.progreso[bookId] ??= {};
-    this.datos.progreso[bookId][sektionId] = {
-      ...this.datos.progreso[bookId][sektionId],
-      ...Object.fromEntries(limpios)
-    };
-    this.guardarPronto();
+    // $set por tarjeta: dos tandas simultaneas no se pisan entre si.
+    const set = Object.fromEntries(limpios.map(([id, valor]) => [`status.${id}`, valor]));
+    await this.progreso.updateOne(
+      { usuario, bookId, sektionId },
+      { $set: { ...set, actualizado: new Date() } },
+      { upsert: true }
+    );
     return limpios.length;
   }
 
-  leerSesion(clave) {
-    return this.datos.sesion[clave] ?? null;
+  async leerSesion(usuario, clave) {
+    const doc = await this.sesiones.findOne({ usuario });
+    return doc?.[clave] ?? null;
   }
 
-  escribirSesion(clave, valor) {
-    this.datos.sesion[clave] = valor;
-    this.guardarPronto();
+  async escribirSesion(usuario, clave, valor) {
+    await this.sesiones.updateOne({ usuario }, { $set: { [clave]: valor } }, { upsert: true });
   }
 
-  // --- Compatibilidad con el export/import que ya trae la aplicacion ---
+  // --------------------------------------------- compatibilidad con la app
 
-  // Devuelve exactamente el formato de createProgressBackup, para que la app
-  // pueda restaurarlo con el codigo que ya tiene.
-  exportar() {
+  async exportar(usuario) {
+    const todo = await this.todoDe(usuario);
     const entries = {};
-    for (const [bookId, sektionen] of Object.entries(this.datos.progreso)) {
+    for (const [bookId, sektionen] of Object.entries(todo)) {
       for (const [sektionId, status] of Object.entries(sektionen)) {
         if (Object.keys(status).length === 0) continue;
         entries[`${PREFIJO}${bookId}:${sektionId}:status`] = JSON.stringify(status);
@@ -106,22 +134,16 @@ export class Store {
     };
   }
 
-  // Lee una copia de la aplicacion. Solo mira las claves ":status"; el resto
-  // (orden, indice, filtro) es estado de interfaz y no viaja al servidor.
-  importar(copia, { reemplazar = false } = {}) {
+  async importar(usuario, copia, { reemplazar = false } = {}) {
     if (copia?.format !== FORMATO || copia.version !== VERSION || !copia.entries ||
         typeof copia.entries !== 'object' || Array.isArray(copia.entries)) {
       throw new Error('Esta copia no tiene el formato de progreso esperado.');
     }
 
-    const nuevo = reemplazar ? {} : structuredClone(this.datos.progreso);
-    let tarjetas = 0;
-    let sektionen = 0;
-
+    const porSektion = [];
     for (const [clave, valor] of Object.entries(copia.entries)) {
       const partes = clave.startsWith(PREFIJO) ? clave.slice(PREFIJO.length).split(':') : [];
       if (partes.length !== 3 || partes[2] !== 'status') continue;
-      const [bookId, sektionId] = partes;
 
       let status;
       try {
@@ -134,16 +156,17 @@ export class Store {
       const filtrado = Object.fromEntries(
         Object.entries(status).filter(([, estado]) => ESTADOS.has(estado))
       );
-      if (Object.keys(filtrado).length === 0) continue;
-
-      nuevo[bookId] ??= {};
-      nuevo[bookId][sektionId] = { ...nuevo[bookId][sektionId], ...filtrado };
-      sektionen++;
-      tarjetas += Object.keys(filtrado).length;
+      if (Object.keys(filtrado).length > 0) {
+        porSektion.push({ bookId: partes[0], sektionId: partes[1], status: filtrado });
+      }
     }
 
-    this.datos.progreso = nuevo;
-    this.guardar();
-    return { sektionen, tarjetas };
+    if (reemplazar) await this.progreso.deleteMany({ usuario });
+
+    let tarjetas = 0;
+    for (const { bookId, sektionId, status } of porSektion) {
+      tarjetas += await this.marcar(usuario, bookId, sektionId, status);
+    }
+    return { sektionen: porSektion.length, tarjetas };
   }
 }

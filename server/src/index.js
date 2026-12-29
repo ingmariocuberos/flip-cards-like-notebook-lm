@@ -6,60 +6,139 @@ import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/
 import { cargarCorpus, indexar } from './corpus.js';
 import { Store } from './store.js';
 import { reglas } from './reglas.js';
-import { buscarSektion, estadisticas, registrar, tandaSiguiente, TAMANO_TANDA } from './estudio.js';
+import {
+  agruparResultados, buscarSektion, estadisticas, idiomaDe, porDondeSigo,
+  resumenIdioma, tandaSiguiente, TAMANO_TANDA
+} from './estudio.js';
 
 const PUERTO = Number(process.env.PORT ?? 4200);
 const HOST = process.env.HOST ?? '127.0.0.1';
-const TOKEN = process.env.TOKEN ?? '';
+const ADMIN = process.env.ADMIN_TOKEN ?? '';
+const URI = process.env.MONGODB_URI ?? '';
 
-if (!TOKEN) {
-  console.error('[inicio] falta la variable TOKEN; el servicio no arranca sin ella');
+if (!URI) {
+  console.error('[inicio] falta MONGODB_URI; el servicio no arranca sin ella');
+  process.exit(1);
+}
+if (!ADMIN) {
+  console.error('[inicio] falta ADMIN_TOKEN; el servicio no arranca sin ella');
   process.exit(1);
 }
 
 const libros = cargarCorpus();
 const indice = indexar(libros);
-const store = new Store();
 const totalTarjetas = libros.reduce(
   (n, libro) => n + libro.sektionen.reduce((m, sektion) => m + sektion.cards.length, 0), 0
 );
+
+const store = new Store(URI);
+const conexion = await store.conectar();
 console.log(`[inicio] ${libros.length} libros, ${totalTarjetas} tarjetas`);
+console.log(`[inicio] mongo conectado a la base "${conexion.base}"`);
 
 const CLAVE_SEKTION = 'sektionActual';
+const NOMBRES = { de: 'alemán', en: 'inglés' };
 
-function sektionActual() {
-  const guardada = store.leerSesion(CLAVE_SEKTION);
-  if (!guardada) return null;
-  return indice.porSektion.get(guardada) ?? null;
-}
-
-function resumen(libro, sektion) {
-  const stats = estadisticas(store, libro, sektion);
+function resumenSektion(libro, sektion, status) {
+  const stats = estadisticas(status, sektion);
   return `${libro.bookTitle} · ${sektion.sektionTitle} — ${stats.entendidas}/${stats.total} dominadas, ` +
     `${stats.pendientes} sin tocar, ${stats.noEntendidas} falladas.`;
 }
 
+function textoTanda(libro, sektion, tarjetas) {
+  return [
+    reglas(libro.language),
+    '',
+    `TANDA · ${libro.bookTitle} · ${sektion.sektionTitle} · ${tarjetas.length} tarjetas`,
+    '',
+    ...tarjetas.map((card) => `[${card.promptId}] ${card.front} => ${card.back}`)
+  ].join('\n');
+}
+
+async function sektionActual(usuario) {
+  const guardada = await store.leerSesion(usuario, CLAVE_SEKTION);
+  return guardada ? indice.porSektion.get(guardada) ?? null : null;
+}
+
+function texto(contenido, error = false) {
+  return { isError: error || undefined, content: [{ type: 'text', text: contenido }] };
+}
+
 // ---------------------------------------------------------------- MCP
 
-function construirMcp() {
+function construirMcp(usuario) {
   const servidor = new McpServer(
-    { name: 'tarjetas-vaughan', version: '1.0.0' },
+    { name: 'tarjetas-vaughan', version: '2.0.0' },
     { capabilities: { tools: {} } }
+  );
+
+  servidor.registerTool(
+    'estudiar',
+    {
+      title: 'Empezar a estudiar',
+      description: 'Empieza o continua el estudio de un idioma sin tener que saber que libro toca. ' +
+        'Busca el primer punto sin dominar y sirve directamente la primera tanda. Usa esta herramienta ' +
+        'cuando el usuario diga algo como "quiero estudiar ingles" o "vamos con el aleman".',
+      inputSchema: {
+        idioma: z.string().describe('"ingles" o "aleman"')
+      }
+    },
+    async ({ idioma: dicho }) => {
+      const idioma = idiomaDe(dicho);
+      if (!idioma) return texto(`No se que idioma es "${dicho}". Di "ingles" o "aleman".`, true);
+
+      const todo = await store.todoDe(usuario);
+
+      // Si hay una sesion abierta en este idioma y aun le quedan tarjetas, se
+      // continua por ahi. El "primer hueco sin dominar" solo sirve para quien
+      // empieza: a quien ya tiene progreso suelto en libros viejos lo mandaria
+      // hacia atras en vez de a donde estaba estudiando.
+      let punto = null;
+      const abierta = await sektionActual(usuario);
+      if (abierta && abierta.libro.language === idioma) {
+        const status = todo[abierta.libro.bookId]?.[abierta.sektion.sektionId] ?? {};
+        if (abierta.sektion.cards.some((card) => status[card.id] !== 'understood')) {
+          punto = { libro: abierta.libro, sektion: abierta.sektion, status };
+        }
+      }
+      punto ??= porDondeSigo(libros, todo, idioma);
+      if (!punto) return texto(`Has dominado todas las tarjetas de ${NOMBRES[idioma]}. No queda nada por estudiar.`);
+
+      const { libro, sektion, status } = punto;
+      await store.escribirSesion(usuario, CLAVE_SEKTION, `${libro.bookId}|${sektion.sektionId}`);
+
+      const visto = resumenIdioma(libros, todo, idioma);
+      const tarjetas = tandaSiguiente(status, sektion);
+      const cabecera = visto.entendidas === 0
+        ? `Empezamos ${NOMBRES[idioma]} desde el principio: ${libro.bookTitle}, ${sektion.sektionTitle}.`
+        : `Seguimos en ${libro.bookTitle}, ${sektion.sektionTitle}. ` +
+          `Llevas ${visto.entendidas} de ${visto.total} tarjetas y ${visto.librosCompletos} libros completos.`;
+
+      return texto(`${cabecera}\n\n${textoTanda(libro, sektion, tarjetas)}`);
+    }
   );
 
   servidor.registerTool(
     'estado_estudio',
     {
       title: 'Estado del estudio',
-      description: 'Dice en que Sektion esta el estudio ahora mismo y cuanto queda por dominar.',
+      description: 'Resume cuanto lleva estudiado el usuario en cada idioma y donde esta ahora.',
       inputSchema: {}
     },
     async () => {
-      const actual = sektionActual();
-      if (!actual) {
-        return { content: [{ type: 'text', text: 'No hay ninguna Sektion elegida. Usa elegir_sektion, por ejemplo "Buch 12 Sektion 1".' }] };
+      const todo = await store.todoDe(usuario);
+      const lineas = ['de', 'en'].map((idioma) => {
+        const r = resumenIdioma(libros, todo, idioma);
+        const punto = porDondeSigo(libros, todo, idioma);
+        const donde = punto ? `${punto.libro.bookTitle} · ${punto.sektion.sektionTitle}` : 'completado';
+        return `${NOMBRES[idioma]}: ${r.entendidas}/${r.total} tarjetas, ${r.librosCompletos}/${r.libros} libros completos. Siguiente: ${donde}.`;
+      });
+      const actual = await sektionActual(usuario);
+      if (actual) {
+        const status = await store.estadoDe(usuario, actual.libro.bookId, actual.sektion.sektionId);
+        lineas.push(`Sesion abierta en ${resumenSektion(actual.libro, actual.sektion, status)}`);
       }
-      return { content: [{ type: 'text', text: resumen(actual.libro, actual.sektion) }] };
+      return texto(lineas.join('\n'));
     }
   );
 
@@ -67,17 +146,17 @@ function construirMcp() {
     'elegir_sektion',
     {
       title: 'Elegir Sektion',
-      description: 'Fija la Sektion que se va a estudiar. Acepta lenguaje natural: "Buch 12 Sektion 2", "libro 12 seccion 2", "ingles 7".',
-      inputSchema: { sektion: z.string().describe('Libro y Sektion a estudiar') }
+      description: 'Fija una Sektion concreta. Solo hace falta si el usuario pide un libro determinado; ' +
+        'para estudiar sin mas, usa "estudiar".',
+      inputSchema: { sektion: z.string().describe('Por ejemplo "Buch 12 Sektion 2" o "ingles libro 3"') }
     },
-    async ({ sektion: texto }) => {
-      const encontrado = buscarSektion(libros, texto);
-      if (!encontrado) {
-        return { isError: true, content: [{ type: 'text', text: `No encuentro "${texto}". Di el libro y la Sektion, por ejemplo "Buch 12 Sektion 1".` }] };
-      }
+    async ({ sektion: dicho }) => {
+      const encontrado = buscarSektion(libros, dicho);
+      if (!encontrado) return texto(`No encuentro "${dicho}". Di el libro y la seccion, por ejemplo "Buch 12 Sektion 1".`, true);
       const { libro, sektion } = encontrado;
-      store.escribirSesion(CLAVE_SEKTION, `${libro.bookId}|${sektion.sektionId}`);
-      return { content: [{ type: 'text', text: `Elegida: ${resumen(libro, sektion)}` }] };
+      await store.escribirSesion(usuario, CLAVE_SEKTION, `${libro.bookId}|${sektion.sektionId}`);
+      const status = await store.estadoDe(usuario, libro.bookId, sektion.sektionId);
+      return texto(`Elegida: ${resumenSektion(libro, sektion, status)}`);
     }
   );
 
@@ -91,32 +170,29 @@ function construirMcp() {
         tamano: z.number().int().min(1).max(50).optional().describe(`Cuantas tarjetas, por defecto ${TAMANO_TANDA}`)
       }
     },
-    async ({ sektion: texto, tamano }) => {
-      let actual = texto ? buscarSektion(libros, texto) : sektionActual();
-      if (texto && !actual) {
-        return { isError: true, content: [{ type: 'text', text: `No encuentro "${texto}".` }] };
-      }
-      if (!actual) {
-        return { isError: true, content: [{ type: 'text', text: 'No hay Sektion elegida. Usa elegir_sektion primero.' }] };
-      }
+    async ({ sektion: dicho, tamano }) => {
+      let actual = dicho ? buscarSektion(libros, dicho) : await sektionActual(usuario);
+      if (dicho && !actual) return texto(`No encuentro "${dicho}".`, true);
+      if (!actual) return texto('No hay nada abierto. Usa "estudiar" con el idioma que quieras.', true);
+
       const { libro, sektion } = actual;
-      store.escribirSesion(CLAVE_SEKTION, `${libro.bookId}|${sektion.sektionId}`);
+      await store.escribirSesion(usuario, CLAVE_SEKTION, `${libro.bookId}|${sektion.sektionId}`);
+      const status = await store.estadoDe(usuario, libro.bookId, sektion.sektionId);
+      const tarjetas = tandaSiguiente(status, sektion, tamano ?? TAMANO_TANDA);
 
-      const tarjetas = tandaSiguiente(store, libro, sektion, tamano ?? TAMANO_TANDA);
       if (tarjetas.length === 0) {
-        return { content: [{ type: 'text', text: `${libro.bookTitle} · ${sektion.sektionTitle}: no queda ninguna tarjeta sin dominar. Elige otra Sektion.` }] };
+        const todo = await store.todoDe(usuario);
+        const punto = porDondeSigo(libros, todo, libro.language);
+        if (!punto) return texto(`${libro.bookTitle} · ${sektion.sektionTitle} completada. No queda nada en ${NOMBRES[libro.language]}.`);
+        await store.escribirSesion(usuario, CLAVE_SEKTION, `${punto.libro.bookId}|${punto.sektion.sektionId}`);
+        const siguientes = tandaSiguiente(punto.status, punto.sektion);
+        return texto(
+          `${libro.bookTitle} · ${sektion.sektionTitle} completada. Seguimos con ${punto.libro.bookTitle} · ${punto.sektion.sektionTitle}.\n\n` +
+          textoTanda(punto.libro, punto.sektion, siguientes)
+        );
       }
 
-      const lineas = tarjetas.map((card) => `[${card.promptId}] ${card.front} => ${card.back}`);
-      const texto_salida = [
-        reglas(libro.language),
-        '',
-        `TANDA · ${libro.bookTitle} · ${sektion.sektionTitle} · ${tarjetas.length} tarjetas`,
-        '',
-        ...lineas
-      ].join('\n');
-
-      return { content: [{ type: 'text', text: texto_salida }] };
+      return texto(textoTanda(libro, sektion, tarjetas));
     }
   );
 
@@ -133,15 +209,24 @@ function construirMcp() {
       }
     },
     async ({ resultados }) => {
-      const { aplicadas, desconocidos } = registrar(
-        store,
+      const { porSektion, desconocidos } = agruparResultados(
         indice,
         resultados.map(({ id, acierto }) => ({ id, estado: acierto ? 'understood' : 'not_understood' }))
       );
-      const actual = sektionActual();
-      const cola = actual ? ` ${resumen(actual.libro, actual.sektion)}` : '';
+
+      let aplicadas = 0;
+      for (const { encontrado, cambios } of porSektion.values()) {
+        aplicadas += await store.marcar(usuario, encontrado.libro.bookId, encontrado.sektion.sektionId, cambios);
+      }
+
+      const actual = await sektionActual(usuario);
+      let cola = '';
+      if (actual) {
+        const status = await store.estadoDe(usuario, actual.libro.bookId, actual.sektion.sektionId);
+        cola = ` ${resumenSektion(actual.libro, actual.sektion, status)}`;
+      }
       const aviso = desconocidos.length ? ` No reconoci estos id: ${desconocidos.join(', ')}.` : '';
-      return { content: [{ type: 'text', text: `Guardadas ${aplicadas} tarjetas.${aviso}${cola}` }] };
+      return texto(`Guardadas ${aplicadas} tarjetas.${aviso}${cola}`);
     }
   );
 
@@ -155,51 +240,78 @@ app.set('trust proxy', true);
 app.use(express.json({ limit: '8mb' }));
 
 app.get('/salud', (_req, res) => {
-  res.json({ ok: true, libros: libros.length, tarjetas: totalTarjetas, actualizado: store.datos.actualizado });
+  res.json({ ok: true, libros: libros.length, tarjetas: totalTarjetas, base: conexion.base });
 });
 
-function autorizado(req) {
+function tokenDe(req) {
   const cabecera = req.get('authorization') ?? '';
-  const porCabecera = cabecera.startsWith('Bearer ') && cabecera.slice(7) === TOKEN;
-  const porRuta = req.params.token === TOKEN;
-  return porCabecera || porRuta;
+  if (cabecera.startsWith('Bearer ')) return cabecera.slice(7);
+  return req.params.token ?? null;
 }
 
-function exigirToken(req, res, next) {
-  if (autorizado(req)) return next();
-  res.status(401).json({ error: 'token invalido' });
+async function conUsuario(req, res, next) {
+  const usuario = await store.resolverToken(tokenDe(req));
+  if (!usuario) return res.status(401).json({ error: 'token invalido' });
+  req.usuario = usuario;
+  next();
 }
 
-// API para la aplicacion React.
-app.get('/api/progreso', exigirToken, (_req, res) => res.json(store.exportar()));
+function soloAdmin(req, res, next) {
+  if (tokenDe(req) !== ADMIN) return res.status(401).json({ error: 'token de administracion invalido' });
+  next();
+}
 
-app.put('/api/progreso', exigirToken, (req, res) => {
+app.get('/api/progreso', conUsuario, async (req, res) => res.json(await store.exportar(req.usuario)));
+
+app.put('/api/progreso', conUsuario, async (req, res) => {
   try {
-    res.json(store.importar(req.body, { reemplazar: req.query.reemplazar === '1' }));
+    res.json(await store.importar(req.usuario, req.body, { reemplazar: req.query.reemplazar === '1' }));
   } catch (error) {
     res.status(400).json({ error: error.message });
   }
 });
 
-app.post('/api/estado', exigirToken, (req, res) => {
+app.post('/api/estado', conUsuario, async (req, res) => {
   const { bookId, sektionId, cambios } = req.body ?? {};
   if (!bookId || !sektionId || !cambios || typeof cambios !== 'object') {
     return res.status(400).json({ error: 'faltan bookId, sektionId o cambios' });
   }
-  res.json({ aplicadas: store.marcar(bookId, sektionId, cambios) });
+  res.json({ aplicadas: await store.marcar(req.usuario, bookId, sektionId, cambios) });
 });
 
-// Endpoint MCP, sin estado: un servidor y un transporte por peticion.
+// Administracion de tokens.
+app.get('/admin/usuarios', soloAdmin, async (_req, res) => res.json(await store.listarUsuarios()));
+
+app.post('/admin/usuarios', soloAdmin, async (req, res) => {
+  const { usuario, nota } = req.body ?? {};
+  if (!usuario) return res.status(400).json({ error: 'falta usuario' });
+  try {
+    res.json({ usuario, token: await store.crearUsuario(usuario, nota ?? '') });
+  } catch (error) {
+    res.status(400).json({ error: error.message });
+  }
+});
+
+app.post('/admin/usuarios/:usuario/:accion', soloAdmin, async (req, res) => {
+  const { usuario, accion } = req.params;
+  try {
+    if (accion === 'revocar') { await store.cambiarActivo(usuario, false); return res.json({ usuario, activo: false }); }
+    if (accion === 'activar') { await store.cambiarActivo(usuario, true); return res.json({ usuario, activo: true }); }
+    if (accion === 'rotar') return res.json({ usuario, token: await store.rotarToken(usuario) });
+    res.status(400).json({ error: 'accion desconocida: revocar, activar o rotar' });
+  } catch (error) {
+    res.status(400).json({ error: error.message });
+  }
+});
+
 async function atenderMcp(req, res) {
-  if (!autorizado(req)) {
+  const usuario = await store.resolverToken(tokenDe(req));
+  if (!usuario) {
     return res.status(401).json({ jsonrpc: '2.0', error: { code: -32001, message: 'token invalido' }, id: null });
   }
-  const servidor = construirMcp();
+  const servidor = construirMcp(usuario);
   const transporte = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined });
-  res.on('close', () => {
-    transporte.close();
-    servidor.close();
-  });
+  res.on('close', () => { transporte.close(); servidor.close(); });
   try {
     await servidor.connect(transporte);
     await transporte.handleRequest(req, res, req.body);
@@ -214,6 +326,4 @@ app.post('/mcp/:token', atenderMcp);
 app.get('/mcp', atenderMcp);
 app.get('/mcp/:token', atenderMcp);
 
-app.listen(PUERTO, HOST, () => {
-  console.log(`[inicio] escuchando en http://${HOST}:${PUERTO}`);
-});
+app.listen(PUERTO, HOST, () => console.log(`[inicio] escuchando en http://${HOST}:${PUERTO}`));

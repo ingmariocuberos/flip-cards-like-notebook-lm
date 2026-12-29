@@ -1,7 +1,18 @@
 export const TAMANO_TANDA = 15;
 
-export function estadisticas(store, libro, sektion) {
-  const status = store.estadoDe(libro.bookId, sektion.sektionId);
+export function esWords(bookId) {
+  return /-words$/.test(bookId);
+}
+
+export function idiomaDe(texto) {
+  if (!texto) return null;
+  const limpio = texto.toLowerCase();
+  if (/(ingl|english)/.test(limpio)) return 'en';
+  if (/(alem|german|deutsch)/.test(limpio)) return 'de';
+  return null;
+}
+
+export function estadisticas(status, sektion) {
   let entendidas = 0;
   let noEntendidas = 0;
   for (const card of sektion.cards) {
@@ -29,11 +40,13 @@ export function buscarSektion(libros, texto) {
     }
   }
 
-  const ingles = /(ingl|english)/.test(limpio);
+  const idioma = idiomaDe(limpio) ?? 'de';
   const numeros = limpio.match(/\d+/g);
   if (!numeros || numeros.length === 0) return null;
 
-  const candidatos = libros.filter((libro) => (libro.language === 'en') === ingles);
+  const candidatos = libros.filter(
+    (libro) => libro.language === idioma && !esWords(libro.bookId)
+  );
   const numeroLibro = Number(numeros[0]);
   const libro = candidatos.find((item) => Number(item.bookId.match(/(\d+)$/)?.[1]) === numeroLibro);
   if (!libro) return null;
@@ -46,14 +59,54 @@ export function buscarSektion(libros, texto) {
   return sektion ? { libro, sektion } : { libro, sektion: libro.sektionen[0] };
 }
 
-// Las tarjetas ya dominadas no vuelven a salir. Se respeta el orden del libro:
-// no hay barajado, porque el usuario estudia la sektion que acaba de ver.
-export function tandaSiguiente(store, libro, sektion, tamano = TAMANO_TANDA) {
-  const status = store.estadoDe(libro.bookId, sektion.sektionId);
+// Recorre los libros del idioma en orden y devuelve la primera sektion que aun
+// tenga tarjetas sin dominar. Es lo que permite decir solo "quiero estudiar
+// ingles" sin saber como esta organizado el material.
+export function porDondeSigo(libros, todo, idioma, { incluirWords = false } = {}) {
+  const candidatos = libros.filter(
+    (libro) => libro.language === idioma && (incluirWords || !esWords(libro.bookId))
+  );
+
+  for (const libro of candidatos) {
+    for (const sektion of libro.sektionen) {
+      const status = todo[libro.bookId]?.[sektion.sektionId] ?? {};
+      const sinDominar = sektion.cards.some((card) => status[card.id] !== 'understood');
+      if (sinDominar) return { libro, sektion, status };
+    }
+  }
+  return null;
+}
+
+export function resumenIdioma(libros, todo, idioma, { incluirWords = false } = {}) {
+  const candidatos = libros.filter(
+    (libro) => libro.language === idioma && (incluirWords || !esWords(libro.bookId))
+  );
+  let total = 0;
+  let entendidas = 0;
+  let librosCompletos = 0;
+
+  for (const libro of candidatos) {
+    let totalLibro = 0;
+    let entendidasLibro = 0;
+    for (const sektion of libro.sektionen) {
+      const status = todo[libro.bookId]?.[sektion.sektionId] ?? {};
+      totalLibro += sektion.cards.length;
+      for (const card of sektion.cards) if (status[card.id] === 'understood') entendidasLibro++;
+    }
+    total += totalLibro;
+    entendidas += entendidasLibro;
+    if (totalLibro > 0 && totalLibro === entendidasLibro) librosCompletos++;
+  }
+
+  return { libros: candidatos.length, librosCompletos, total, entendidas };
+}
+
+// Las tarjetas ya dominadas no vuelven a salir. Se respeta el orden del libro.
+export function tandaSiguiente(status, sektion, tamano = TAMANO_TANDA) {
   return sektion.cards.filter((card) => status[card.id] !== 'understood').slice(0, tamano);
 }
 
-export function registrar(store, indice, resultados) {
+export function agruparResultados(indice, resultados) {
   const porSektion = new Map();
   const desconocidos = [];
 
@@ -68,10 +121,5 @@ export function registrar(store, indice, resultados) {
     porSektion.get(clave).cambios[encontrado.card.id] = estado;
   }
 
-  let aplicadas = 0;
-  for (const { encontrado, cambios } of porSektion.values()) {
-    aplicadas += store.marcar(encontrado.libro.bookId, encontrado.sektion.sektionId, cambios);
-  }
-
-  return { aplicadas, desconocidos, sektionen: porSektion.size };
+  return { porSektion, desconocidos };
 }
