@@ -113,10 +113,6 @@ export default function ConexionServidor() {
         </>
       ) : (
         <form className="conexion-form" onSubmit={conectar}>
-          <p className="conexion-estado">
-            Sin conectar: el progreso solo vive en este navegador. Pega tu token para compartirlo
-            con Claude y con tus otros dispositivos.
-          </p>
           <label htmlFor="token-servidor">Token de acceso</label>
           <input
             id="token-servidor"
