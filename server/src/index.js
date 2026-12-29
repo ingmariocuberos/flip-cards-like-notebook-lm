@@ -1,4 +1,5 @@
 import express from 'express';
+import { timingSafeEqual } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
@@ -8,6 +9,7 @@ import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/
 import { cargarCorpus, indexar } from './corpus.js';
 import { Store, LIMITE_SEMANAL } from './store.js';
 import { reglas, explicacion } from './reglas.js';
+import { Freno } from './freno.js';
 import {
   agruparResultados, buscarSektion, estadisticas, idiomaDe, porDondeSigo,
   resumenIdioma, tandaSiguiente, TAMANO_TANDA
@@ -311,15 +313,50 @@ function tokenDe(req) {
   return req.params.token ?? null;
 }
 
+// Comparacion de tiempo constante: con == el tiempo de respuesta delata cuantos
+// caracteres iniciales ha acertado quien prueba. A traves de internet medirlo es
+// inviable, pero el token de administracion abre todos los accesos y la
+// comparacion segura no cuesta nada.
+function mismoToken(a, b) {
+  if (typeof a !== 'string' || typeof b !== 'string' || a.length !== b.length) return false;
+  return timingSafeEqual(Buffer.from(a), Buffer.from(b));
+}
+
+const freno = new Freno();
+
+// Devuelve true si ya ha contestado 429: quien llama debe parar ahi.
+function frenado(req, res, formato = 'json') {
+  const espera = freno.esperaDe(req.ip);
+  if (!espera) return false;
+  res.set('Retry-After', String(espera));
+  const mensaje = `demasiados intentos fallidos, reintenta en ${espera} s`;
+  if (formato === 'mcp') {
+    res.status(429).json({ jsonrpc: '2.0', error: { code: -32002, message: mensaje }, id: null });
+  } else {
+    res.status(429).json({ error: mensaje });
+  }
+  return true;
+}
+
 async function conUsuario(req, res, next) {
+  if (frenado(req, res)) return;
   const usuario = await store.resolverToken(tokenDe(req));
-  if (!usuario) return res.status(401).json({ error: 'token invalido' });
+  if (!usuario) {
+    freno.fallo(req.ip);
+    return res.status(401).json({ error: 'token invalido' });
+  }
+  freno.acierto(req.ip);
   req.usuario = usuario;
   next();
 }
 
 function soloAdmin(req, res, next) {
-  if (tokenDe(req) !== ADMIN) return res.status(401).json({ error: 'token de administracion invalido' });
+  if (frenado(req, res)) return;
+  if (!mismoToken(tokenDe(req) ?? '', ADMIN)) {
+    freno.fallo(req.ip);
+    return res.status(401).json({ error: 'token de administracion invalido' });
+  }
+  freno.acierto(req.ip);
   next();
 }
 
@@ -394,10 +431,13 @@ app.post('/admin/usuarios/:usuario/:accion', soloAdmin, async (req, res) => {
 });
 
 async function atenderMcp(req, res) {
+  if (frenado(req, res, 'mcp')) return;
   const usuario = await store.resolverToken(tokenDe(req));
   if (!usuario) {
+    freno.fallo(req.ip);
     return res.status(401).json({ jsonrpc: '2.0', error: { code: -32001, message: 'token invalido' }, id: null });
   }
+  freno.acierto(req.ip);
   const servidor = construirMcp(usuario);
   const transporte = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined });
   res.on('close', () => { transporte.close(); servidor.close(); });
