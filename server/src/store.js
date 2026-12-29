@@ -56,12 +56,13 @@ export class Store {
 
   async listarUsuarios() {
     const lista = await this.usuarios
-      .find({}, { projection: { _id: 0, usuario: 1, activo: 1, nota: 1, limite: 1, creado: 1 } })
+      .find({}, { projection: { _id: 0, usuario: 1, activo: 1, nota: 1, limite: 1, explicacion: 1, creado: 1 } })
       .sort({ creado: 1 })
       .toArray();
     return Promise.all(lista.map(async (item) => ({
       ...item,
       limite: item.limite === undefined ? LIMITE_SEMANAL : item.limite,
+      explicacion: item.explicacion === true,
       consumidas: await this.consumoSemana(item.usuario)
     })));
   }
@@ -104,16 +105,27 @@ export class Store {
     await this.consumo.deleteMany({ usuario });
   }
 
+  // Nadie recibe la apertura teorica salvo que se encienda expresamente.
+  async quiereExplicacion(usuario) {
+    const doc = await this.usuarios.findOne({ usuario }, { projection: { explicacion: 1 } });
+    return doc?.explicacion === true;
+  }
+
+  async fijarExplicacion(usuario, explicacion) {
+    const r = await this.usuarios.updateOne({ usuario }, { $set: { explicacion } });
+    if (r.matchedCount === 0) throw new Error(`No existe el usuario "${usuario}".`);
+  }
+
   async fijarLimite(usuario, limite) {
     const r = await this.usuarios.updateOne({ usuario }, { $set: { limite } });
     if (r.matchedCount === 0) throw new Error(`No existe el usuario "${usuario}".`);
   }
 
-  async crearUsuario(usuario, nota = '', limite = LIMITE_SEMANAL) {
+  async crearUsuario(usuario, nota = '', limite = LIMITE_SEMANAL, explicacion = false) {
     const token = nuevoToken();
     try {
       await this.usuarios.insertOne({
-        usuario, token, activo: true, nota, limite, creado: new Date().toISOString()
+        usuario, token, activo: true, nota, limite, explicacion, creado: new Date().toISOString()
       });
     } catch (error) {
       if (error.code === 11000) throw new Error(`El usuario "${usuario}" ya existe.`);

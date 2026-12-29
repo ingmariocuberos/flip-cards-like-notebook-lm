@@ -7,7 +7,7 @@ import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/
 
 import { cargarCorpus, indexar } from './corpus.js';
 import { Store, LIMITE_SEMANAL } from './store.js';
-import { reglas } from './reglas.js';
+import { reglas, explicacion } from './reglas.js';
 import {
   agruparResultados, buscarSektion, estadisticas, idiomaDe, porDondeSigo,
   resumenIdioma, tandaSiguiente, TAMANO_TANDA
@@ -47,9 +47,10 @@ function resumenSektion(libro, sektion, status) {
     `${stats.pendientes} sin tocar, ${stats.noEntendidas} falladas.`;
 }
 
-function textoTanda(libro, sektion, tarjetas) {
+function textoTanda(libro, sektion, tarjetas, conExplicacion = false) {
   return [
     reglas(libro.language),
+    ...(conExplicacion ? [explicacion()] : []),
     '',
     `TANDA · ${libro.bookTitle} · ${sektion.sektionTitle} · ${tarjetas.length} tarjetas`,
     '',
@@ -135,12 +136,13 @@ function construirMcp(usuario) {
       if (cupo.permitidas === 0) return texto(cupo.aviso, true);
       const tarjetas = tandaSiguiente(status, sektion, cupo.permitidas);
       await store.registrarConsumo(usuario, tarjetas.length);
+      const conTeoria = await store.quiereExplicacion(usuario);
       const cabecera = visto.entendidas === 0
         ? `Empezamos ${NOMBRES[idioma]} desde el principio: ${libro.bookTitle}, ${sektion.sektionTitle}.`
         : `Seguimos en ${libro.bookTitle}, ${sektion.sektionTitle}. ` +
           `Llevas ${visto.entendidas} de ${visto.total} tarjetas y ${visto.librosCompletos} libros completos.`;
 
-      return texto(`${cabecera}\n\n${textoTanda(libro, sektion, tarjetas)}${cupo.aviso}`);
+      return texto(`${cabecera}\n\n${textoTanda(libro, sektion, tarjetas, conTeoria)}${cupo.aviso}`);
     }
   );
 
@@ -210,6 +212,7 @@ function construirMcp(usuario) {
       const status = await store.estadoDe(usuario, libro.bookId, sektion.sektionId);
       const cupo = await aplicarCupo(usuario, tamano ?? TAMANO_TANDA);
       if (cupo.permitidas === 0) return texto(cupo.aviso, true);
+      const conTeoria = await store.quiereExplicacion(usuario);
       const tarjetas = tandaSiguiente(status, sektion, cupo.permitidas);
 
       if (tarjetas.length === 0) {
@@ -221,12 +224,12 @@ function construirMcp(usuario) {
         await store.registrarConsumo(usuario, siguientes.length);
         return texto(
           `${libro.bookTitle} · ${sektion.sektionTitle} completada. Seguimos con ${punto.libro.bookTitle} · ${punto.sektion.sektionTitle}.\n\n` +
-          textoTanda(punto.libro, punto.sektion, siguientes) + cupo.aviso
+          textoTanda(punto.libro, punto.sektion, siguientes, conTeoria) + cupo.aviso
         );
       }
 
       await store.registrarConsumo(usuario, tarjetas.length);
-      return texto(textoTanda(libro, sektion, tarjetas) + cupo.aviso);
+      return texto(textoTanda(libro, sektion, tarjetas, conTeoria) + cupo.aviso);
     }
   );
 
@@ -349,7 +352,8 @@ app.post('/admin/usuarios', soloAdmin, async (req, res) => {
   if (!usuario) return res.status(400).json({ error: 'falta usuario' });
   try {
     const tope = limite === undefined ? LIMITE_SEMANAL : limite;
-    res.json({ usuario, limite: tope, token: await store.crearUsuario(usuario, nota ?? '', tope) });
+    const teoria = req.body?.explicacion === true;
+    res.json({ usuario, limite: tope, explicacion: teoria, token: await store.crearUsuario(usuario, nota ?? '', tope, teoria) });
   } catch (error) {
     res.status(400).json({ error: error.message });
   }
@@ -370,6 +374,11 @@ app.post('/admin/usuarios/:usuario/:accion', soloAdmin, async (req, res) => {
     if (accion === 'revocar') { await store.cambiarActivo(usuario, false); return res.json({ usuario, activo: false }); }
     if (accion === 'activar') { await store.cambiarActivo(usuario, true); return res.json({ usuario, activo: true }); }
     if (accion === 'rotar') return res.json({ usuario, token: await store.rotarToken(usuario) });
+    if (accion === 'explicacion') {
+      const { explicacion } = req.body ?? {};
+      await store.fijarExplicacion(usuario, explicacion === true);
+      return res.json({ usuario, explicacion: explicacion === true });
+    }
     if (accion === 'limite') {
       const { limite } = req.body ?? {};
       if (limite !== null && (!Number.isInteger(limite) || limite < 0)) {
@@ -378,7 +387,7 @@ app.post('/admin/usuarios/:usuario/:accion', soloAdmin, async (req, res) => {
       await store.fijarLimite(usuario, limite);
       return res.json({ usuario, limite });
     }
-    res.status(400).json({ error: 'accion desconocida: revocar, activar, rotar o limite' });
+    res.status(400).json({ error: 'accion desconocida: revocar, activar, rotar, limite o explicacion' });
   } catch (error) {
     res.status(400).json({ error: error.message });
   }

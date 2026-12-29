@@ -14,6 +14,18 @@ const REGLAS = [
   '- Despues llama a siguiente_tanda para continuar, sin preguntarme si quiero seguir.'
 ];
 
+// Apertura teorica opcional. Va antes de la primera tarjeta para que nadie
+// llegue en frio al tema, pero sin adelantar ninguna frase ni respuesta.
+const EXPLICACION = [
+  '- Antes de la primera tarjeta, explica en dos o tres frases la estructura que comparten estas tarjetas: por que se construyen asi y cuando se usa. Teoria breve, nada de clase magistral.',
+  '- En esa explicacion NO digas ninguna de las frases ni las palabras concretas que van a salir: es una apertura del tema, no un adelanto de las respuestas. Si necesitas un ejemplo, invéntate uno que no este en la lista.',
+  '- Si esta tanda sigue la misma estructura que la anterior, no repitas la explicacion: basta un recordatorio de una linea.'
+];
+
+export function explicacion() {
+  return EXPLICACION.join('\n');
+}
+
 export function reglas(language) {
   const texto = REGLAS.join('\n');
   return language === 'en'

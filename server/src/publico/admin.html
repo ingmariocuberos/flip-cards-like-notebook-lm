@@ -57,6 +57,7 @@
       <div><label for="nuevo">Nombre</label><input id="nuevo" placeholder="p. ej. laura" autocomplete="off"></div>
       <div><label for="limite-nuevo">Cupo semanal</label><input id="limite-nuevo" type="number" value="1500" min="0" size="8"></div>
       <div><label for="nota">Nota</label><input id="nota" placeholder="opcional" autocomplete="off"></div>
+      <div><label for="teoria-nueva">Teoría previa</label><input id="teoria-nueva" type="checkbox" style="width:auto"></div>
       <button id="btn-crear">Crear acceso</button>
     </div>
     <div class="token oculto" id="token-nuevo"></div>
@@ -65,7 +66,7 @@
 
   <div class="panel">
     <table>
-      <thead><tr><th>Usuario</th><th>Estado</th><th>Consumo (7 días)</th><th>Cupo</th><th>Acciones</th></tr></thead>
+      <thead><tr><th>Usuario</th><th>Estado</th><th>Consumo (7 días)</th><th>Cupo</th><th>Teoría</th><th>Acciones</th></tr></thead>
       <tbody id="filas"></tbody>
     </table>
     <p class="aviso" id="aviso-lista"></p>
@@ -104,10 +105,12 @@ function pintar(usuarios) {
       '<td><span class="pastilla ' + (u.activo ? 'ok' : 'no') + '">' + (u.activo ? 'activo' : 'revocado') + '</span></td>' +
       '<td>' + consumo + '</td>' +
       '<td>' + (sinLimite ? 'sin límite' : escapar(u.limite)) + '</td>' +
+      '<td><span class="pastilla ' + (u.explicacion ? 'ok' : '') + '">' + (u.explicacion ? 'sí' : 'no') + '</span></td>' +
       '<td><div class="acciones">' +
         '<button class="gris" data-a="' + (u.activo ? 'revocar' : 'activar') + '">' + (u.activo ? 'Revocar' : 'Activar') + '</button>' +
         '<button class="gris" data-a="rotar">Rotar token</button>' +
         '<button class="gris" data-a="limite">Cupo</button>' +
+        '<button class="gris" data-a="teoria">' + (u.explicacion ? 'Quitar teoría' : 'Dar teoría') + '</button>' +
         '<button class="rojo" data-a="borrar">Borrar</button>' +
       '</div></td></tr>';
   }).join('');
@@ -147,7 +150,8 @@ document.getElementById('btn-crear').onclick = async () => {
   const caja = document.getElementById('token-nuevo');
   if (!usuario) return;
   try {
-    const r = await api('/admin/usuarios', { method: 'POST', body: JSON.stringify({ usuario, nota, limite }) });
+    const explicacion = document.getElementById('teoria-nueva').checked;
+    const r = await api('/admin/usuarios', { method: 'POST', body: JSON.stringify({ usuario, nota, limite, explicacion }) });
     caja.textContent = r.token;
     caja.classList.remove('oculto');
     aviso.textContent = 'Acceso creado para ' + r.usuario + '. Cópiale este token: no se vuelve a mostrar.';
@@ -174,6 +178,14 @@ document.getElementById('filas').onclick = async (evento) => {
       if (!confirm('Se borrará el acceso de "' + usuario + '" y TODO su progreso. Esto no se puede deshacer.')) return;
       await api('/admin/usuarios/' + encodeURIComponent(usuario), { method: 'DELETE' });
       aviso.textContent = 'Borrado ' + usuario + '.';
+    } else if (accion === 'teoria') {
+      const fila = boton.closest('tr');
+      const activar = boton.textContent.indexOf('Dar') === 0;
+      await api('/admin/usuarios/' + encodeURIComponent(usuario) + '/explicacion',
+        { method: 'POST', body: JSON.stringify({ explicacion: activar }) });
+      aviso.textContent = activar
+        ? usuario + ' recibirá una apertura teórica breve antes de cada tanda.'
+        : usuario + ' ya no recibirá explicaciones.';
     } else if (accion === 'limite') {
       const valor = prompt('Cupo semanal para "' + usuario + '". Escribe un número, o deja vacío para quitar el límite.');
       if (valor === null) return;
