@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import ConexionServidor from './ConexionServidor.jsx';
 import { createProgressBackup, parseProgressBackup, readProgressEntries, restoreProgressEntries } from '../utils/progressTransfer.js';
 
 export default function ProgressTransfer() {
@@ -53,6 +54,8 @@ export default function ProgressTransfer() {
         <h1>Guardar y recuperar progreso</h1>
         <p className="muted">Lleva tus tarjetas y repasos a otro navegador o computadora.</p>
       </header>
+
+      <ConexionServidor />
 
       <section className="transfer-panel">
         <h2>1. Exportar</h2>

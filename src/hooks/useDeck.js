@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo } from 'react';
 import { useLocalStorage } from './useLocalStorage.js';
 import { shuffle as shuffleArray } from '../utils/shuffle.js';
+import { empujarEstado } from '../utils/servidor.js';
 
 function reconcileOrder(savedOrder, cardIds) {
   const cardIdSet = new Set(cardIds);
@@ -74,20 +75,22 @@ export function useDeck({ bookId, sektionId, cards }) {
     if (!currentCard) return;
     const cardId = currentCard.id;
     setStatus((s) => ({ ...s, [cardId]: 'understood' }));
+    empujarEstado(bookId, sektionId, { [cardId]: 'understood' });
     if (filter === 'all') {
       setIndex((i) => i + 1);
     }
-  }, [currentCard, filter, setStatus, setIndex]);
+  }, [currentCard, filter, setStatus, setIndex, bookId, sektionId]);
 
   const markNotUnderstood = useCallback(() => {
     if (!currentCard) return;
     const cardId = currentCard.id;
     setStatus((s) => ({ ...s, [cardId]: 'not_understood' }));
+    empujarEstado(bookId, sektionId, { [cardId]: 'not_understood' });
     setSavedOrder((ord) => {
       const without = ord.filter((id) => id !== cardId);
       return [...without, cardId];
     });
-  }, [currentCard, setStatus, setSavedOrder]);
+  }, [currentCard, setStatus, setSavedOrder, bookId, sektionId]);
 
   // Aplica un lote de resultados y además adelanta el mazo hasta la primera
   // tarjeta que siga sin dominar, para no quedarse donde ya se ha practicado.
@@ -96,6 +99,7 @@ export function useDeck({ bookId, sektionId, cards }) {
       if (!resultados || Object.keys(resultados).length === 0) return;
       const fusionado = { ...status, ...resultados };
       setStatus(fusionado);
+      empujarEstado(bookId, sektionId, resultados);
 
       let visibles = order;
       if (filter === 'not_understood') {
@@ -106,7 +110,7 @@ export function useDeck({ bookId, sektionId, cards }) {
       const siguiente = visibles.findIndex((id) => fusionado[id] !== 'understood');
       setIndex(siguiente >= 0 ? siguiente : visibles.length);
     },
-    [status, order, filter, setStatus, setIndex]
+    [status, order, filter, setStatus, setIndex, bookId, sektionId]
   );
 
   const shuffleDeck = useCallback(() => {

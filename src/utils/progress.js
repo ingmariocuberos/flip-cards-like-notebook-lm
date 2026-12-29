@@ -1,3 +1,5 @@
+import { empujarEstado } from './servidor.js';
+
 export function readStatus(bookId, sektionId) {
   try {
     const raw = window.localStorage.getItem(`flashcards:${bookId}:${sektionId}:status`);
@@ -14,6 +16,7 @@ export function writeStatus(bookId, sektionId, cambios) {
   try {
     const actual = readStatus(bookId, sektionId);
     window.localStorage.setItem(clave, JSON.stringify({ ...actual, ...cambios }));
+    empujarEstado(bookId, sektionId, cambios);
   } catch (error) {
     console.warn(`[progress] failed to write "${clave}":`, error);
   }

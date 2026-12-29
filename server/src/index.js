@@ -239,6 +239,25 @@ const app = express();
 app.set('trust proxy', true);
 app.use(express.json({ limit: '8mb' }));
 
+// La aplicacion se sirve desde otro dominio (Netlify), asi que el navegador
+// exige CORS. No se usan cookies: la credencial es el token de la cabecera,
+// que CORS no protege, de modo que permitir varios origenes no abre nada.
+const ORIGENES = (process.env.ORIGENES ?? '*').split(',').map((o) => o.trim()).filter(Boolean);
+app.use((req, res, next) => {
+  const origen = req.get('origin');
+  if (origen && (ORIGENES.includes('*') || ORIGENES.includes(origen))) {
+    res.set('Access-Control-Allow-Origin', origen);
+    res.set('Vary', 'Origin');
+  } else if (ORIGENES.includes('*')) {
+    res.set('Access-Control-Allow-Origin', '*');
+  }
+  res.set('Access-Control-Allow-Headers', 'Authorization, Content-Type');
+  res.set('Access-Control-Allow-Methods', 'GET, POST, PUT, OPTIONS');
+  res.set('Access-Control-Max-Age', '86400');
+  if (req.method === 'OPTIONS') return res.sendStatus(204);
+  next();
+});
+
 app.get('/salud', (_req, res) => {
   res.json({ ok: true, libros: libros.length, tarjetas: totalTarjetas, base: conexion.base });
 });
@@ -260,6 +279,9 @@ function soloAdmin(req, res, next) {
   if (tokenDe(req) !== ADMIN) return res.status(401).json({ error: 'token de administracion invalido' });
   next();
 }
+
+// Permite a la aplicacion comprobar el token y saber de quien es.
+app.get('/api/yo', conUsuario, (req, res) => res.json({ usuario: req.usuario }));
 
 app.get('/api/progreso', conUsuario, async (req, res) => res.json(await store.exportar(req.usuario)));
 

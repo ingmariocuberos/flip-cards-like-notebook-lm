@@ -1355,3 +1355,76 @@ button.toggle-on {
     font-size: 0.8rem;
   }
 }
+
+/* Conexión con el servidor de progreso */
+.conexion {
+  background: var(--surface, #fff);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  margin-bottom: 1.25rem;
+}
+
+.conexion h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.conexion-estado {
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.conexion-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.conexion-form label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  opacity: 0.7;
+}
+
+.conexion-form input {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.conexion-form button,
+.conexion-botones button {
+  align-self: flex-start;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.conexion-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.conexion-botones .secundario {
+  background: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.conexion-aviso {
+  margin: 0.75rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.conexion-aviso.error {
+  color: #b3261e;
+}
