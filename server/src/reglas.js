@@ -32,3 +32,25 @@ export function reglas(language) {
     ? texto.replace('Eres mi examinador.', 'Eres mi examinador de ingles.')
     : texto.replace('Eres mi examinador.', 'Eres mi examinador de aleman.');
 }
+
+// El estudiante solo quiere estudiar: si no ha pedido un libro ni un nivel
+// concretos, oir "seguimos en el libro 1, nivel basico" no le aporta nada y le
+// recuerda por donde va. Cuando sí los pide, nombrarlos es lo correcto.
+const DISCRECION = [
+  '- No menciones el libro ni el nivel: no los he pedido. Arranca directamente con el tema y la primera tarjeta.',
+  '- Si te pregunto por donde voy, entonces si dimelo.'
+];
+
+export function discrecion() {
+  return DISCRECION.join('\n');
+}
+
+// Quita del titulo la etiqueta de nivel o de numero de seccion y deja solo el
+// tema gramatical, que si sirve para abrir la tanda.
+export function temaDe(sektionTitle) {
+  const limpio = (sektionTitle ?? '')
+    .replace(/^Sektion\s*\d+\s*[:·-]?\s*/i, '')
+    .replace(/^Nivel\s+\S+\s*[:·-]?\s*/i, '')
+    .trim();
+  return limpio;
+}

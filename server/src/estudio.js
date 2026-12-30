@@ -9,6 +9,23 @@ export function idiomaDe(texto) {
   const limpio = texto.toLowerCase();
   if (/(ingl|english)/.test(limpio)) return 'en';
   if (/(alem|german|deutsch)/.test(limpio)) return 'de';
+  // Sin nombrar el idioma, el vocabulario lo delata: solo el ingles se organiza
+  // por niveles, y solo el aleman llama "Sektion" a sus secciones.
+  if (/\bnivel\b|\bnivel(es)?\b/.test(limpio)) return 'en';
+  if (/\b(buch|sektion)\b/.test(limpio)) return 'de';
+  return null;
+}
+
+// Nivel pedido de palabra, para la coleccion de ingles, que no numera secciones.
+const NIVELES = [
+  [/\b(basico|básico|bajo|principiante)\b/, 'nivel-basico'],
+  [/\b(intermedio|medio)\b/, 'nivel-intermedio'],
+  [/\b(avanzado|alto)\b/, 'nivel-avanzado']
+];
+
+export function nivelDe(texto) {
+  const limpio = (texto ?? '').toLowerCase();
+  for (const [patron, id] of NIVELES) if (patron.test(limpio)) return id;
   return null;
 }
 
@@ -50,6 +67,13 @@ export function buscarSektion(libros, texto) {
   const numeroLibro = Number(numeros[0]);
   const libro = candidatos.find((item) => Number(item.bookId.match(/(\d+)$/)?.[1]) === numeroLibro);
   if (!libro) return null;
+
+  // "libro 22 nivel intermedio" no trae un segundo numero: el nivel va dicho.
+  const nivel = nivelDe(limpio);
+  if (nivel) {
+    const porNivel = libro.sektionen.find((item) => item.sektionId === nivel);
+    if (porNivel) return { libro, sektion: porNivel };
+  }
 
   if (numeros.length === 1) return { libro, sektion: libro.sektionen[0] };
   const numeroSektion = Number(numeros[1]);

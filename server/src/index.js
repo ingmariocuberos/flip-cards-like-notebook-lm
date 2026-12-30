@@ -8,7 +8,7 @@ import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/
 
 import { cargarCorpus, indexar } from './corpus.js';
 import { Store, LIMITE_SEMANAL } from './store.js';
-import { reglas, explicacion } from './reglas.js';
+import { reglas, explicacion, discrecion, temaDe } from './reglas.js';
 import { Freno } from './freno.js';
 import {
   agruparResultados, buscarSektion, estadisticas, idiomaDe, porDondeSigo,
@@ -49,12 +49,21 @@ function resumenSektion(libro, sektion, status) {
     `${stats.pendientes} sin tocar, ${stats.noEntendidas} falladas.`;
 }
 
-function textoTanda(libro, sektion, tarjetas, conExplicacion = false) {
+// nombrar = el estudiante pidio ese libro o ese nivel, asi que se pueden decir.
+// Cuando no los pidio, el titulo ni siquiera viaja en la cabecera: lo que no
+// esta escrito no se puede mencionar por descuido. El tema gramatical si va,
+// porque sirve para abrir la tanda sin delatar por donde va el estudiante.
+function textoTanda(libro, sektion, tarjetas, { conExplicacion = false, nombrar = false } = {}) {
+  const tema = temaDe(sektion.sektionTitle);
+  const cabecera = nombrar
+    ? `TANDA · ${libro.bookTitle} · ${sektion.sektionTitle} · ${tarjetas.length} tarjetas`
+    : `TANDA · ${tarjetas.length} tarjetas${tema ? ` · tema: ${tema}` : ''}`;
   return [
     reglas(libro.language),
+    ...(nombrar ? [] : [discrecion()]),
     ...(conExplicacion ? [explicacion()] : []),
     '',
-    `TANDA · ${libro.bookTitle} · ${sektion.sektionTitle} · ${tarjetas.length} tarjetas`,
+    cabecera,
     '',
     ...tarjetas.map((card) => `[${card.promptId}] ${card.front} => ${card.back}`)
   ].join('\n');
@@ -140,11 +149,12 @@ function construirMcp(usuario) {
       await store.registrarConsumo(usuario, tarjetas.length);
       const conTeoria = await store.quiereExplicacion(usuario);
       const cabecera = visto.entendidas === 0
-        ? `Empezamos ${NOMBRES[idioma]} desde el principio: ${libro.bookTitle}, ${sektion.sektionTitle}.`
-        : `Seguimos en ${libro.bookTitle}, ${sektion.sektionTitle}. ` +
-          `Llevas ${visto.entendidas} de ${visto.total} tarjetas y ${visto.librosCompletos} libros completos.`;
+        ? `Empezamos ${NOMBRES[idioma]} desde el principio.`
+        : `Seguimos donde lo dejaste en ${NOMBRES[idioma]}.`;
 
-      return texto(`${cabecera}\n\n${textoTanda(libro, sektion, tarjetas, conTeoria)}${cupo.aviso}`);
+      return texto(
+        `${cabecera}\n\n${textoTanda(libro, sektion, tarjetas, { conExplicacion: conTeoria })}${cupo.aviso}`
+      );
     }
   );
 
@@ -224,14 +234,22 @@ function construirMcp(usuario) {
         await store.escribirSesion(usuario, CLAVE_SEKTION, `${punto.libro.bookId}|${punto.sektion.sektionId}`);
         const siguientes = tandaSiguiente(punto.status, punto.sektion, cupo.permitidas);
         await store.registrarConsumo(usuario, siguientes.length);
+        const paso = dicho
+          ? `${libro.bookTitle} · ${sektion.sektionTitle} completada. Seguimos con ${punto.libro.bookTitle} · ${punto.sektion.sektionTitle}.`
+          : 'Seccion completada. Seguimos con la siguiente.';
         return texto(
-          `${libro.bookTitle} · ${sektion.sektionTitle} completada. Seguimos con ${punto.libro.bookTitle} · ${punto.sektion.sektionTitle}.\n\n` +
-          textoTanda(punto.libro, punto.sektion, siguientes, conTeoria) + cupo.aviso
+          `${paso}\n\n` +
+          textoTanda(punto.libro, punto.sektion, siguientes, { conExplicacion: conTeoria, nombrar: Boolean(dicho) }) +
+          cupo.aviso
         );
       }
 
       await store.registrarConsumo(usuario, tarjetas.length);
-      return texto(textoTanda(libro, sektion, tarjetas, conTeoria) + cupo.aviso);
+      // Si en esta llamada el estudiante nombro la sektion, se le puede confirmar;
+      // si solo esta encadenando tandas, se sigue sin mencionar libro ni nivel.
+      return texto(
+        textoTanda(libro, sektion, tarjetas, { conExplicacion: conTeoria, nombrar: Boolean(dicho) }) + cupo.aviso
+      );
     }
   );
 
@@ -258,11 +276,14 @@ function construirMcp(usuario) {
         aplicadas += await store.marcar(usuario, encontrado.libro.bookId, encontrado.sektion.sektionId, cambios);
       }
 
+      // Aqui el recuento va sin nombrar libro ni nivel: esta llamada ocurre al
+      // cerrar cada tanda, sin que el estudiante haya preguntado nada.
       const actual = await sektionActual(usuario);
       let cola = '';
       if (actual) {
         const status = await store.estadoDe(usuario, actual.libro.bookId, actual.sektion.sektionId);
-        cola = ` ${resumenSektion(actual.libro, actual.sektion, status)}`;
+        const stats = estadisticas(status, actual.sektion);
+        cola = ` Vas ${stats.entendidas} de ${stats.total} en esta seccion.`;
       }
       const aviso = desconocidos.length ? ` No reconoci estos id: ${desconocidos.join(', ')}.` : '';
       return texto(`Guardadas ${aplicadas} tarjetas.${aviso}${cola}`);
